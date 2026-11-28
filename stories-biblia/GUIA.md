@@ -93,6 +93,16 @@ As cartas na manga combinam: "em 2 stories com traço" faz cada imagem no jeito 
 
 Resultado: `saida/2026-11-19-salmos-140-7-8.png` (um arquivo para as 3 redes).
 
+## Continuidade entre posts do mesmo capítulo
+
+Quando o novo trecho é do mesmo capítulo de um post anterior, a página mostra **as marcas antigas** (grifos e traço na margem) no lugar delas, desfocadas, e o foco abre no trecho novo, como se fosse a mesma Bíblia alguns dias depois.
+
+Exemplo: Salmos 147:3 em foco, com os grifos do v. 6 e dos v. 10-11 e o traço do post de Salmos 147:6-11 mais abaixo (`pedidos/2026-11-28-salmos-147-3.json`).
+
+**Como pedir:** "esse é do mesmo capítulo do anterior, mantém o anterior grifado e desfocado".
+
+Quando o trecho fica no alto da página e não sobra veludo do lado, a caixinha vai **acima da Bíblia** e a seta desce até a borda de cima da página, apontando para o trecho. Nesse caso a Bíblia desce um pouco na foto (`"focoY": .66`) para sobrar veludo em cima.
+
 ## Paleta
 
 | Cor | Grifo (sobre o papel, em multiplicação) |

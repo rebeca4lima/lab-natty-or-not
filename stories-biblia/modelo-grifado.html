@@ -161,6 +161,7 @@
 <script>
 // Gerador pseudoaleatório fixo (o mesmo pedido gera sempre a mesma imagem)
 function rnd(seed) { let s = seed >>> 0 || 1; return () => (s = (s * 1664525 + 1013904223) >>> 0) / 4294967296; }
+const semMarcas = h => h.replace(/ class="(mt-anterior|traco-anterior)"/g, '');
 const senhor = h => h.replace(/\bSENHOR\b/g, '<span class="sc">Senhor</span>').replace(/\bDEUS\b/g, '<span class="sc">Deus</span>');
 
 // Monta o HTML do trecho conforme o "jeito":
@@ -205,7 +206,7 @@ window.montar = async (cfg, MAX, MIN, PISO) => {
   c1.innerHTML = senhor(cfg.outraColuna || cfg.antes || '');
   const cabCap = citacao === 'cabecalho' && ref[1] ? `<div class="cabeco-cap"><div class="nome"><span>${ref[1]}</span><span class="versao">${cfg.versao || ''}</span></div><div class="num">${ref[2]}</div></div>` : '';
   c2.innerHTML = cabCap + senhor((cfg.antes || '') + (cfg.titulo ? `<p class="titulo-secao">${cfg.titulo}</p>` : '') + cfg.texto + (cfg.depois || ''));
-  for (const c of [c1, c2]) for (let i = 0; i < 10 && c.scrollHeight < pag.clientHeight * 1.1; i++) c.insertAdjacentHTML('beforeend', senhor((c === c2 ? cfg.depois || cfg.outraColuna : cfg.outraColuna || cfg.depois) || cfg.antes || ''));
+  for (const c of [c1, c2]) for (let i = 0; i < 10 && c.scrollHeight < pag.clientHeight * 1.1; i++) c.insertAdjacentHTML('beforeend', semMarcas(senhor((c === c2 ? cfg.depois || cfg.outraColuna : cfg.outraColuna || cfg.depois) || cfg.antes || '')));
   document.querySelector('.transparencia').innerHTML = `<div class="colunas"><div class="col">${c2.innerHTML.replace(/<div class="cabeco-cap">[\s\S]*?<\/div><\/div>/, '')}</div><div class="col">${c1.innerHTML}</div></div>`;
 
   // espessura do miolo (corte avermelhado)
@@ -227,6 +228,10 @@ window.montar = async (cfg, MAX, MIN, PISO) => {
   const rz = cfg.giro ?? -16, rx = cfg.inclinacao ?? 24, ry = cfg.lado ?? -9;
   const mts = () => [...document.querySelectorAll('.c2 .foco, .c2 .mt')];   // define o foco e o enquadramento
   const grifos = () => [...document.querySelectorAll('.c2 .mt')];            // só estes recebem marca-texto
+  // marcas de posts anteriores (continuidade): <span class="mt-anterior"> = grifo, <span class="traco-anterior"> = traço na margem.
+  // São desenhadas como as outras, mas não entram no enquadramento nem no foco (ficam desfocadas onde estiverem).
+  const grifosAnt = () => [...document.querySelectorAll('.c2 .mt-anterior')];
+  const tracosAnt = () => [...document.querySelectorAll('.c2 .traco-anterior')];
   const alvos = () => [...document.querySelectorAll('.c2 .cabeco-cap'), ...mts()];  // enquadramento e foco (inclui o cabeçalho do capítulo)
   await document.fonts.ready;
 
@@ -255,6 +260,7 @@ window.montar = async (cfg, MAX, MIN, PISO) => {
     const rs = mts().flatMap(m => [...m.getClientRects()]);
     const ra = alvos().flatMap(m => [...m.getClientRects()]);
     const rg = grifos().flatMap(m => [...m.getClientRects()]);
+    const rga = grifosAnt().flatMap(e => [...e.getClientRects()]), rta = tracosAnt().map(e => [...e.getClientRects()]);   // medidos com a página reta
     const x0 = Math.min(...ra.map(r => r.left)), x1 = Math.max(...ra.map(r => r.right));
     const y0 = Math.min(...ra.map(r => r.top)), y1 = Math.max(...ra.map(r => r.bottom));
     const o = { x: (x0 + x1) / 2 - P.left, y: (y0 + y1) / 2 - P.top };
@@ -265,7 +271,8 @@ window.montar = async (cfg, MAX, MIN, PISO) => {
     const bx = alvos().map(m => m.getBoundingClientRect());
     const b = { l: Math.min(...bx.map(r => r.left)), r: Math.max(...bx.map(r => r.right)), t: Math.min(...bx.map(r => r.top)), b: Math.max(...bx.map(r => r.bottom)) };
     const loc = r => ({ l: r.left - P.left, t: r.top - P.top, w: r.width, h: r.height });
-    return { rs: rg.map(loc), rf: rs.map(loc), textoEsq, b,
+    return { rs: [...rg, ...rga].map(loc), rf: rs.map(loc), textoEsq, b,
+             tracosAnt: rta.map(rr => rr.map(loc)),
              cabe: b.l >= safe.left - 2 && b.r <= safe.right + 2 && b.t >= safe.top - 2 && b.b <= safe.bottom + 2 };
   };
   let f = MAX, m = posicionar(f);
@@ -310,8 +317,8 @@ window.montar = async (cfg, MAX, MIN, PISO) => {
 
   // traço na margem (padrão quando há <span class="foco">; ou com "traco": true): caneta vinho no vão entre as colunas,
   // do começo ao fim do trecho em foco. Feito com segmentos de <div> (SVG grande desalinha dentro da página em 3D).
-  if (cfg.traco ?? !!document.querySelector('.c2 .foco')) {
-    const top = Math.min(...m.rf.map(r => r.t)) + f * .3, bot = Math.max(...m.rf.map(r => r.t + r.h)) - f * .55;
+  const desenharTraco = (rects) => {
+    const top = Math.min(...rects.map(r => r.t)) + f * .3, bot = Math.max(...rects.map(r => r.t + r.h)) - f * .55;
     const x = m.textoEsq - f * .6, n = Math.max(2, Math.round((bot - top) / (f * 4)));
     const pts = Array.from({ length: n + 1 }, (_, k) => ({ x: x + (R() - .5) * f * .07, y: top + (bot - top) * k / n }));
     const esp = f * .1;
@@ -321,7 +328,9 @@ window.montar = async (cfg, MAX, MIN, PISO) => {
       d.style.cssText = `left:${p0.x - esp / 2}px;top:${p0.y - esp * .3}px;width:${esp}px;height:${L}px;transform-origin:50% 0;transform:rotate(${-ang}rad)`;
       mk.appendChild(d);
     }
-  }
+  };
+  if (cfg.traco ?? !!document.querySelector('.c2 .foco')) desenharTraco(m.rf);
+  for (const rects of m.tracosAnt) if (rects.length) desenharTraco(rects);
 
   document.getElementById('cena').style.display = '';
   document.getElementById('foto').innerHTML = '';
@@ -416,14 +425,40 @@ function desenharCitacao() {
     const M = 24, toca = r => { for (let x = r.l - M; x <= r.r + M; x += 12) for (let y = r.t - M; y <= r.b + M; y += 12) if (dentro(x, y)) return true; return false; };
     const sobreTrecho = r => F.linhasFoco.some(C => !(r.r < C.l - 20 || r.l > C.r + 20 || r.b < C.t - 20 || r.t > C.b + 20));
     const gap = r => Math.hypot(Math.max(T.l - r.r, 0, r.l - T.r), Math.max(T.t - r.b, 0, r.t - T.b));
+    // Trecho no alto da página: na altura do trecho a Bíblia ocupa a lateral até a borda da tela, então não há veludo do lado.
+    // Nesse caso a caixinha vai ACIMA da Bíblia e a seta desce até a borda de cima da página, apontando para o trecho.
+    const LF0 = F.linhasFoco, bb0 = { l: Math.min(...LF0.map(q => q.l)), r: Math.max(...LF0.map(q => q.r)), t: Math.min(...LF0.map(q => q.t)), b: Math.max(...LF0.map(q => q.b)) };
+    const Cc0 = { x: (bb0.l + bb0.r) / 2, y: (bb0.t + bb0.b) / 2 };
+    const bordaDireita = yy => { const xs = []; for (let i = 0; i < 4; i++) { const p = poly[i], q = poly[(i + 1) % 4]; if (p.y !== q.y && (p.y - yy) * (q.y - yy) <= 0) xs.push(p.x + (yy - p.y) * (q.x - p.x) / (q.y - p.y)); } return xs.length ? Math.max(...xs) : -Infinity; };
+    F.tipTopo = null;
+    // existe um lugar válido para a ponta ao lado do trecho (no veludo, dentro da tela e longe dos botões)? Testa da altura
+    // padrão até o começo do trecho, como faz a seta no caso normal.
+    const pontaLadoOk = (() => { const fol = F.setaFolga ?? 46;
+      for (let alt = F.setaAltura ?? .32; alt >= 0; alt -= .03) {
+        const yy = bb0.t + (bb0.b - bb0.t) * alt, ex = bordaDireita(yy), ux = ex - Cc0.x, uy = yy - Cc0.y, ul = Math.hypot(ux, uy) || 1;
+        const zx = ex + ux / ul * fol, zy = yy + uy / ul * fol;
+        if (zx > W - 40) return false;
+        if (!(F.plataforma === 'universal' && naZonaBotoes({ l: zx - 30, r: zx + 30, t: zy - 30, b: zy + 30 }))) return true;
+      } return false; })();
+    if (F.setaSaida === 'fluida' && !pontaLadoOk) {
+      // borda de cima = lado do contorno mais alto; a ponta fica "acima" do trecho no sentido da página (normal da borda)
+      let topo = null;
+      for (let i = 0; i < 4; i++) { const p = poly[i], q = poly[(i + 1) % 4], my = (p.y + q.y) / 2; if (!topo || my < topo.my) topo = { p, q, my }; }
+      const ex = topo.q.x - topo.p.x, ey = topo.q.y - topo.p.y, el = Math.hypot(ex, ey) || 1;
+      let n = { x: -ey / el, y: ex / el }; if (n.y > 0) n = { x: -n.x, y: -n.y };
+      const tt = (topo.p.x - Cc0.x) * n.x + (topo.p.y - Cc0.y) * n.y, folgaT = F.setaFolga ?? 46;
+      const tip = { x: Cc0.x + n.x * (tt + folgaT), y: Cc0.y + n.y * (tt + folgaT) };
+      if (tip.y > S.top + 90 && tip.x > 40 && tip.x < W - 40) F.tipTopo = tip;
+    }
     // sempre em uma linha ("Salmos 139:7-14 · NVI"); se não couber no veludo, a letra diminui (40 até 28)
     let melhor = null;
     el.innerHTML = F.textoCita;
     // testa todos os tamanhos (40 a 28) e escolhe o melhor lugar; letra menor tem uma pequena penalidade
     // padrão: para no primeiro tamanho que cabe; com "etiquetaAcima", testa todos e aceita letra menor para descer
     // letra da caixinha: no máximo 32 (tamanho aprovado), diminuindo até 28 se o veludo não tiver espaço
-    for (let fs = F.letraCaixinha; fs >= 28 && (F.etiquetaAcima != null || !(melhor && melhor.pts < 3000)); fs -= 2) {
-      if (F.etiquetaAcima == null) melhor = null;
+    const todos = F.etiquetaAcima != null || F.tipTopo;
+    for (let fs = F.letraCaixinha; fs >= 28 && (todos || !(melhor && melhor.pts < 3000)); fs -= 2) {
+      if (!todos) melhor = null;
       el.style.fontSize = fs + 'px'; el.style.left = '0px'; el.style.top = '0px';
       const { width: w, height: h } = el.getBoundingClientRect();
       for (let x = 24; x <= W - w - 24; x += 12) for (let y = S.top + 6; y <= S.bottom - h; y += 12) {
@@ -431,8 +466,15 @@ function desenharCitacao() {
         if (sobreTrecho(r)) continue;
         let pts = Math.abs(gap(r) - 120) + (toca(r) ? 3000 : 0) + (Math.max(0, S.left - x) + Math.max(0, x + w - S.right)) * 1.2;
         if (F.plataforma === 'universal' && naZonaBotoes(r)) pts += 3000;
+        if (F.tipTopo) {   // acima da Bíblia: seta com ~240 px até a ponta, saindo de lado (para a seta curvar)
+          const bc = { x: x + w / 2, y: y + h }, Z = F.tipTopo;
+          pts = Math.abs(Math.hypot(Z.x - bc.x, Z.y - bc.y) - 240) + (toca(r) ? 3000 : 0) + (Math.max(0, S.left - x) + Math.max(0, x + w - S.right)) * 1.2
+              + (bc.y > Z.y - 50 ? 3000 : 0) + (Math.abs(bc.x - Z.x) < 110 ? 250 : 0) + (F.letraCaixinha - fs) * 22;
+          if (F.plataforma === 'universal' && naZonaBotoes(r)) pts += 3000;
+        } else {
         if (F.etiquetaAcima != null) pts += Math.abs(((T.t + T.b) / 2 - (y + h / 2)) - F.etiquetaAcima) * 1.5;   // caixinha mais alta ou mais baixa
         if (F.etiquetaAcima != null) pts += (F.letraCaixinha - fs) * 22;   // prefere letra maior
+        }
         if (!melhor || pts < melhor.pts) melhor = { pts, x, y, fs };
       }
     }
@@ -479,12 +521,14 @@ function desenharCitacao() {
       const ux = Ex - Cc.x, uy = yt - Cc.y, ul = Math.hypot(ux, uy) || 1;
       return { x: Math.min(W - 30, Math.max(30, Ex + ux / ul * folga)), y: yt + uy / ul * folga };
     };
-    let alt = F.setaAltura ?? .32; z = pontaEm(alt);
-    if (F.plataforma === 'universal') while (alt > 0 && naZonaBotoes({ l: z.x - 30, r: z.x + 30, t: z.y - 30, b: z.y + 30 })) { alt -= .03; z = pontaEm(Math.max(0, alt)); }
+    let alt = F.setaAltura ?? .32; z = F.tipTopo || pontaEm(alt);
+    if (F.plataforma === 'universal' && !F.tipTopo) while (alt > 0 && naZonaBotoes({ l: z.x - 30, r: z.x + 30, t: z.y - 30, b: z.y + 30 })) { alt -= .03; z = pontaEm(Math.max(0, alt)); }
     const D = Math.hypot(z.x - a0.x, z.y - a0.y);
     // curva pelos ângulos: sai descendo (um pouco para o lado do veludo) e chega ao trecho vindo do veludo -> "S" aberto
     const rad = g => g * Math.PI / 180, h = D * (F.setaS ?? .5);
-    const ang0 = F.setaAbre ?? 48, t0 = sx > 0 ? rad(ang0) : rad(180 - ang0), t1 = Math.atan2(Cc.y - z.y, Cc.x - z.x);   // chega apontando para o centro do trecho
+    let t0 = sx > 0 ? rad(F.setaAbre ?? 48) : rad(180 - (F.setaAbre ?? 48));
+    const t1 = Math.atan2(Cc.y - z.y, Cc.x - z.x);   // chega apontando para o centro do trecho
+    if (F.tipTopo) { const d = Math.atan2(z.y - a0.y, z.x - a0.x); t0 = d + (z.x < a0.x ? 1 : -1) * .75; }   // acima da Bíblia: arco que abre para fora
     const P1 = { x: a0.x + h * Math.cos(t0), y: a0.y + h * Math.sin(t0) };
     const hb = D * (F.setaChega ?? .46), P2 = { x: Math.min(W - 40, Math.max(40, z.x - hb * Math.cos(t1))), y: z.y - hb * Math.sin(t1) };
     const B = t => { const u = 1 - t; return { x: u*u*u*a0.x + 3*u*u*t*P1.x + 3*u*t*t*P2.x + t*t*t*z.x, y: u*u*u*a0.y + 3*u*u*t*P1.y + 3*u*t*t*P2.y + t*t*t*z.y }; };

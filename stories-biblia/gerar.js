@@ -35,6 +35,9 @@
 //                (com esquerda/meio/direita a seta desce da base da caixinha e faz a curva até o trecho, mais longa)
 //   etiquetaAcima: quantos px a caixinha fica acima da ponta da seta (padrão no veludo: 330; ex.: 80 = mais baixa);
 //                aceita letra menor para caber, mas prefere a maior
+//   Continuidade (posts do mesmo capítulo): dentro de "antes"/"depois", <span class="mt-anterior"> desenha um grifo
+//                e <span class="traco-anterior"> um traço na margem de posts anteriores. Eles ficam onde estão na página,
+//                desfocados, e não puxam o foco nem o enquadramento.
 //   antes      : versículos que vêm antes do trecho, na mesma coluna (ficam desfocados)
 //   depois     : versículos que vêm depois do trecho
 //   outraColuna: texto da coluna da esquerda (desfocada)
@@ -101,7 +104,9 @@ const parte = (saida, n) => saida.replace(/\.png$/, `-parte${n}.png`);
   };
 
   const gerarDividido = async (cfg) => {
-    const [t1, t2] = dividirTexto(cfg.texto);
+    let t1, t2;
+    try { [t1, t2] = dividirTexto(cfg.texto); }
+    catch (e) { console.log('→ ' + e.message + ': fica em 1 imagem'); return gerarUm({ ...cfg, dividir: false }); }
     const jeito = cfg.jeitoDividido || cfg.jeito || 'tudo';
     const base = { ...cfg, dividir: false, jeito };
     // cada story mostra na caixinha só os versículos dele (ex.: "Salmos 139:7-10" e "Salmos 139:11-14")
