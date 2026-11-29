@@ -1,0 +1,15 @@
+{
+  "texto": "<p><sup>4</sup>O SENHOR agrada-se do seu povo; ele coroa de vitória os oprimidos. <sup>5</sup>Regozijem-se os seus fiéis nessa glória e em seu leito cantem alegremente! <sup>6</sup>Altos louvores estejam nos seus lábios e uma espada de dois gumes nas suas mãos,</p>",
+  "grifo": [
+    "O SENHOR agrada-se do seu povo; ele coroa de vitória os oprimidos.",
+    "Altos louvores estejam nos seus lábios e uma espada de dois gumes nas suas mãos,"
+  ],
+  "antes": "<p class=\"titulo-secao\">Salmo 149</p><p><span class=\"cap\">149</span>Aleluia! Cantem ao SENHOR uma nova canção, louvem-no na assembleia dos fiéis. <sup>2</sup>Alegre-se Israel no seu Criador, exulte o povo de Sião no seu Rei! <sup>3</sup>Louvem eles o seu nome com danças; ofereçam-lhe música com tamborim e harpa.</p>",
+  "depois": "<p><sup>7</sup>para impor vingança às nações e trazer castigo aos povos; <sup>8</sup>para prender os seus reis com grilhões e seus nobres com algemas de ferro; <sup>9</sup>para executar a sentença escrita contra eles. Esta é a glória de todos os seus fiéis. Aleluia!</p><p class=\"titulo-secao\">Salmo 150</p><p><span class=\"cap\">150</span>Aleluia! Louvem a Deus no seu santuário, louvem-no em seu magnífico firmamento. <sup>2</sup>Louvem-no pelos seus feitos poderosos, louvem-no segundo a imensidão de sua grandeza!</p><p><sup>3</sup>Louvem-no ao som de trombeta, louvem-no com a lira e a harpa, <sup>4</sup>louvem-no com tamborins e danças, louvem-no com instrumentos de cordas e com flautas, <sup>5</sup>louvem-no com címbalos sonoros, louvem-no com címbalos ressonantes. <sup>6</sup>Tudo o que tem vida louve o SENHOR! Aleluia!</p>",
+  "outraColuna": "<p><sup>7</sup>Louvem o SENHOR, vocês que estão na terra, serpentes marinhas e todas as profundezas, <sup>8</sup>relâmpagos e granizo, neve e neblina, vendavais que cumprem o que ele determina, <sup>9</sup>todas as montanhas e colinas, árvores frutíferas e todos os cedros, <sup>10</sup>todos os animais selvagens e os rebanhos domésticos, todos os demais seres vivos e as aves,</p><p><sup>11</sup>todos os reis da terra e todas as nações, todos os governantes e juízes da terra, <sup>12</sup>moços e moças, velhos e crianças.</p><p><sup>13</sup>Louvem todos o nome do SENHOR, pois somente o seu nome é exaltado; a sua majestade está acima da terra e dos céus. <sup>14</sup>Ele concedeu poder ao seu povo e recebeu louvor de todos os seus fiéis, dos israelitas, povo a ele chegado. Aleluia!</p>",
+  "cabecalho": "Salmos 148, 149",
+  "pagina": "906",
+  "referencia": "Salmos 149:4-6",
+  "versao": "NVI",
+  "saida": "saida/2026-11-29-salmos-149-4-6.png"
+}
