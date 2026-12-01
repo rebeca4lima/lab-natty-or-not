@@ -230,8 +230,8 @@ window.montar = async (cfg, MAX, MIN, PISO) => {
   const grifos = () => [...document.querySelectorAll('.c2 .mt')];            // só estes recebem marca-texto
   // marcas de posts anteriores (continuidade): <span class="mt-anterior"> = grifo, <span class="traco-anterior"> = traço na margem.
   // São desenhadas como as outras, mas não entram no enquadramento nem no foco (ficam desfocadas onde estiverem).
-  const grifosAnt = () => [...document.querySelectorAll('.c2 .mt-anterior')];
-  const tracosAnt = () => [...document.querySelectorAll('.c2 .traco-anterior')];
+  const grifosAnt = () => [...document.querySelectorAll('.pagina > .colunas .mt-anterior')];   // nas duas colunas
+  const tracosAnt = () => [...document.querySelectorAll('.pagina > .colunas .traco-anterior')];
   const alvos = () => [...document.querySelectorAll('.c2 .cabeco-cap'), ...mts()];  // enquadramento e foco (inclui o cabeçalho do capítulo)
   await document.fonts.ready;
 
@@ -260,7 +260,7 @@ window.montar = async (cfg, MAX, MIN, PISO) => {
     const rs = mts().flatMap(m => [...m.getClientRects()]);
     const ra = alvos().flatMap(m => [...m.getClientRects()]);
     const rg = grifos().flatMap(m => [...m.getClientRects()]);
-    const rga = grifosAnt().flatMap(e => [...e.getClientRects()]), rta = tracosAnt().map(e => [...e.getClientRects()]);   // medidos com a página reta
+    const rga = grifosAnt().flatMap(e => [...e.getClientRects()]), rta = Object.values(tracosAnt().reduce((acc, e, i) => { const k = e.dataset.g || ('_' + i); (acc[k] = acc[k] || []).push(...e.getClientRects()); return acc; }, {}));   // medidos com a página reta
     const x0 = Math.min(...ra.map(r => r.left)), x1 = Math.max(...ra.map(r => r.right));
     const y0 = Math.min(...ra.map(r => r.top)), y1 = Math.max(...ra.map(r => r.bottom));
     const o = { x: (x0 + x1) / 2 - P.left, y: (y0 + y1) / 2 - P.top };
@@ -307,7 +307,7 @@ window.montar = async (cfg, MAX, MIN, PISO) => {
   const R = rnd([...cfg.texto].reduce((a, c) => a * 31 + c.charCodeAt(0), 7));
   const mk = document.querySelector('.marcas'); mk.innerHTML = '';
   const linhas = [];
-  for (const r of m.rs) { const l = linhas.find(x => Math.abs(x.t - r.t) < r.h * .5); if (l) { l.r = Math.max(l.r, r.l + r.w); l.l = Math.min(l.l, r.l); } else linhas.push({ l: r.l, r: r.l + r.w, t: r.t, h: r.h }); }
+  for (const r of m.rs) { const l = linhas.find(x => Math.abs(x.t - r.t) < r.h * .5 && r.l <= x.r + f * 1.5 && r.l + r.w >= x.l - f * 1.5); if (l) { l.r = Math.max(l.r, r.l + r.w); l.l = Math.min(l.l, r.l); } else linhas.push({ l: r.l, r: r.l + r.w, t: r.t, h: r.h }); }
   for (const l of linhas) {
     const d = document.createElement('div'); d.className = 'risco';
     const ex = f * (.08 + R() * .12), al = l.h * .80;
@@ -317,9 +317,9 @@ window.montar = async (cfg, MAX, MIN, PISO) => {
 
   // traço na margem (padrão quando há <span class="foco">; ou com "traco": true): caneta vinho no vão entre as colunas,
   // do começo ao fim do trecho em foco. Feito com segmentos de <div> (SVG grande desalinha dentro da página em 3D).
-  const desenharTraco = (rects) => {
+  const desenharTraco = (rects, xm) => {
     const top = Math.min(...rects.map(r => r.t)) + f * .3, bot = Math.max(...rects.map(r => r.t + r.h)) - f * .55;
-    const x = m.textoEsq - f * .6, n = Math.max(2, Math.round((bot - top) / (f * 4)));
+    const x = (xm ?? m.textoEsq) - f * .6, n = Math.max(2, Math.round((bot - top) / (f * 4)));
     const pts = Array.from({ length: n + 1 }, (_, k) => ({ x: x + (R() - .5) * f * .07, y: top + (bot - top) * k / n }));
     const esp = f * .1;
     for (let k = 0; k < n; k++) {
@@ -330,7 +330,7 @@ window.montar = async (cfg, MAX, MIN, PISO) => {
     }
   };
   if (cfg.traco ?? !!document.querySelector('.c2 .foco')) desenharTraco(m.rf);
-  for (const rects of m.tracosAnt) if (rects.length) desenharTraco(rects);
+  for (const rects of m.tracosAnt) if (rects.length) { const xl = Math.min(...rects.map(r => r.l)); desenharTraco(rects, xl > m.textoEsq - f * 2 ? m.textoEsq : xl); }   // coluna da direita: mesma margem do trecho
 
   document.getElementById('cena').style.display = '';
   document.getElementById('foto').innerHTML = '';

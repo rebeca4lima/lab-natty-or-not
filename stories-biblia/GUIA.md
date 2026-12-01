@@ -101,6 +101,8 @@ Exemplo: Salmos 147:3 em foco, com os grifos do v. 6 e dos v. 10-11 e o traço d
 
 **Como pedir:** "esse é do mesmo capítulo do anterior, mantém o anterior grifado e desfocado".
 
+As marcas antigas podem ficar acima, abaixo ou na **outra coluna** da página (ex.: Amós 2:4-6 com os grifos de Amós 1:9-11 na coluna da esquerda). Quando o trecho anterior empurraria o novo para o pé da página, o capítulo anterior vai para a coluna da esquerda, como numa Bíblia de duas colunas.
+
 Quando o trecho fica no alto da página e não sobra veludo do lado, a caixinha vai **acima da Bíblia** e a seta desce até a borda de cima da página, apontando para o trecho. Nesse caso a Bíblia desce um pouco na foto (`"focoY": .66`) para sobrar veludo em cima.
 
 ## Paleta
