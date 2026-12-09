@@ -25,14 +25,20 @@ Modelo para transformar minhas anotações, pensamentos, teorias, filosofias, fr
 2. **Rascunhos:** 3 ou mais caminhos diferentes, lado a lado numa folha de comparação.
 3. **Escolha:** você escolhe um ou mais caminhos, e a gente ajusta cor, fonte, destaque e detalhes, com novas folhas de teste quando precisar.
 4. **Texto curto × texto longo:** como no "jeito B" da Bíblia, testamos o que acontece com uma frase de uma linha e com uma reflexão de vários parágrafos.
-5. **Redes e formatos:** área livre de cada rede e mapa.
+5. **Redes:** mapa da área livre comum às 3 redes no 9:16, como na Bíblia.
 6. **Oficializar:** `GUIA.md` com o padrão, as opções ("é só pedir") e a paleta, mais os exemplos em `referencias/`.
 
 O histórico de cada etapa fica em `referencias/historico/`, como no modelo da Bíblia.
 
+## Decisões já tomadas
+
+| Item | Decisão |
+|---|---|
+| Formato | Só a **tela cheia 9:16** (1080 × 1920) por enquanto: story do Instagram, TikTok e Pinterest vertical. Outros formatos (feed 4:5, carrossel) talvez depois |
+| Assinatura | **Nenhuma** por enquanto: sem nome e sem @ na imagem |
+| Etiqueta | **Só interna**, nunca na imagem: fica no pedido (`"etiqueta": "pensamento"`, `"teoria"`, `"anotação"`, `"filosofia"`, `"frase"`…) para organizar os posts |
+| Texto longo | O máximo possível em **1 imagem**, como nos outros modelos. Só se não couber com a letra mínima, vira uma **sequência de stories**, pela regra dos outros modelos (corte no fim de um parágrafo ou de uma frase) |
+
 ## Perguntas em aberto
 
-- [ ] **Formatos:** só a tela cheia 9:16 (stories, TikTok, Pinterest vertical, status do WhatsApp), ou também o **feed 4:5** (1080 × 1350: post e carrossel do Instagram, Facebook, Threads, LinkedIn)?
-- [ ] **Assinatura:** os modelos anteriores não têm assinatura nem @. Aqui o texto é seu: entra o seu nome ou o seu @?
-- [ ] **Título ou categoria:** cada post leva uma etiqueta (ex.: "pensamento", "teoria", "anotação"), data, ou nada?
-- [ ] **Texto longo:** reflexão grande vira carrossel ou sequência de stories (1/3, 2/3, 3/3)?
+- [ ] As que surgirem das referências.
