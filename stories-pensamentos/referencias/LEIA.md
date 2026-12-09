@@ -6,19 +6,22 @@ Cada referência tem um número fixo (`ref-NN`) e fica na pasta do seu **estilo*
 
 Folha com as miniaturas de tudo, já separadas: [indice.png](indice.png)
 
-## Os 7 estilos
+## Os 8 estilos
 
-| Estilo | Papel | Escrita | Pasta | Referências |
-|---|---|---|---|---|
-| **1 · Blueprint tradicional** | Azul | Clara (branco, creme, ciano) | `1-blueprint-azul/` | 25 |
-| **2 · Papel preto** | Preto / grafite | Clara | `2-papel-preto/` | 1 |
-| **3 · Caderno, tinta preta** | Claro | Preta | `3-caderno-claro-tinta-preta/` | 0 |
-| **4 · Caderno, preto com cor** | Claro | Maioria preta, com alguma cor | `4-caderno-claro-preto-e-cor/` | 0 |
-| **5 · Caderno, caneta azul** | Claro | Azul, como caneta | `5-caderno-claro-caneta-azul/` | 0 |
-| **6 · Caderno, azul e vermelho** | Claro | Azul, com detalhes em caneta Bic vermelha | `6-caderno-claro-azul-e-vermelho/` | 0 |
-| **7 · Caderno, caneta vermelha** | Claro | Só caneta vermelha | `7-caderno-claro-caneta-vermelha/` | 0 |
+Os estilos 1 a 7 são os que você definiu. O **8** eu criei no lote 4 (veja abaixo).
 
-As pastas dos estilos 3 a 7 são criadas quando chegar a primeira referência de cada um.
+| Estilo | Papel | Escrita | Pasta | Subcategorias | Referências |
+|---|---|---|---|---|---|
+| **1 · Blueprint tradicional** | Azul | Clara (branco, creme, ciano) | `1-blueprint-azul/` | 1A a 1E | 25 |
+| **2 · Papel preto** | Preto / grafite | Clara | `2-papel-preto/` | 2A a 2E | 14 |
+| **3 · Caderno, tinta preta** | Claro | Preta | `3-caderno-claro-tinta-preta/` | 3A, 3B | 3 |
+| **4 · Caderno, preto com cor** | Claro | Maioria preta, com alguma cor | `4-caderno-claro-preto-e-cor/` | 4A a 4C | 11 |
+| **5 · Caderno, caneta azul** | Claro | Azul, como caneta | `5-caderno-claro-caneta-azul/` | 5A a 5D | 10 |
+| **6 · Caderno, azul e vermelho** | Claro | Azul, com detalhes em caneta Bic vermelha | `6-caderno-claro-azul-e-vermelho/` | — | **0** |
+| **7 · Caderno, caneta vermelha** | Claro | Só caneta vermelha | `7-caderno-claro-caneta-vermelha/` | 7A, 7B | 3 |
+| **8 · Caderno, várias cores** (novo) | Claro | Várias canetas coloridas, sem uma cor principal | `8-caderno-claro-varias-cores/` | 8A | 1 |
+
+A pasta do estilo 6 é criada quando chegar a primeira referência dele.
 
 ## Como eu classifico
 
@@ -27,7 +30,7 @@ Além do estilo (a cor do papel e da escrita), cada referência leva 2 marcaçõ
 | Marcação | Opções | Para que serve |
 |---|---|---|
 | **Linguagem** | **À mão** (anotação solta, letra manuscrita) · **Técnica** (ficha, carimbo, tabelas, cotas, letra de projeto) · **Mista** (base técnica com rabiscos à mão por cima) | Uma ficha técnica pode ser azul, preta ou em caderno claro; o jeito de escrever é independente da cor |
-| **Apresentação** | **Chapada** (a imagem é a própria página) · **Fotografada** (caderno aberto, caderno espiral, quadro na parede) | A fotografada é o mesmo espírito do modelo da Bíblia (a Bíblia fotografada no veludo) |
+| **Apresentação** | **Chapada** (a imagem é a própria página) · **Fotografada** (caderno aberto, caderno espiral, quadro na parede, mão segurando a caneta) · **Sobre foto** (desenho e anotações por cima de uma foto, novo no lote 4) | A fotografada é o mesmo espírito do modelo da Bíblia (a Bíblia fotografada no veludo) |
 
 ## Estilo 1 · Blueprint tradicional (papel azul, escrita clara)
 
@@ -101,9 +104,156 @@ Azul acinzentado ou manchado, com cara de papel antigo e desenhos sobrepostos: `
 
 As referências 1C (azul-noite) também servem de modelo de layout para o estilo 2.
 
-## Estilos 3 a 7 · Caderno de papel claro
+### 2B · Preto técnico (`2-papel-preto/2B-preto-tecnico/`)
 
-Ainda sem referências. Quando chegarem, entram aqui, com subcategorias se precisar (por exemplo: papel liso, pautado, quadriculado ou pontilhado; papel branco ou amarelado).
+O blueprint no preto: preto quase puro, grade fina, traço branco e letra técnica.
+
+| Nº | Arquivo | Linguagem | Apresentação | O que vamos usar |
+|---|---|---|---|---|
+| 28 | [ref-28](2-papel-preto/2B-preto-tecnico/ref-28-porsche-gt3-vistas-preto-tecnico.jpg) | Técnica | Chapada | Preto `#0D0D0D`, grade quase invisível, títulos sublinhados ("FRONT VIEW"), cotas, tabela com linhas, caixa "NOTE:" |
+| 29 | [ref-29](2-papel-preto/2B-preto-tecnico/ref-29-caca-f16-preto-com-grade.jpg) | Técnica | Chapada | Grade mais aparente, moldura dupla, "Fig. 1, Fig. 2" soltos em letra miúda, título grande centralizado, tabela de 3 colunas no pé |
+
+### 2C · Preto vintage, traço creme (`2-papel-preto/2C-preto-vintage-traco-creme/`)
+
+Preto (ou azul-noite quase preto) com traço e letras **creme / dourado**, cara de pôster antigo.
+
+| Nº | Arquivo | Linguagem | Apresentação | O que vamos usar |
+|---|---|---|---|---|
+| 30 | [ref-30](2-papel-preto/2C-preto-vintage-traco-creme/ref-30-airbus-a320-noite-traco-creme.jpg) | Técnica | Chapada | Fundo `#111922` (na fronteira com 1C), título serifado grande, painéis com moldura, listas numeradas com pontilhado |
+| 61 | [ref-61](2-papel-preto/2C-preto-vintage-traco-creme/ref-61-porsche-911-vintage-traco-creme.jpg) | Técnica | Chapada | Papel gasto com dobras, frase entre filetes ("— TIMELESS MACHINE —"), **bloco de texto curto no canto** como uma reflexão ("…is an enduring philosophy") |
+
+### 2D · Papel preto, caneta branca à mão (`2-papel-preto/2D-papel-preto-caneta-branca/`)
+
+Esboço solto com caneta gel branca no papel preto. A maioria é **fotografada** com a mão, as canetas e a mesa: é o "em construção" literal.
+
+| Nº | Arquivo | Linguagem | Apresentação | O que vamos usar |
+|---|---|---|---|---|
+| 46 | [ref-46](2-papel-preto/2D-papel-preto-caneta-branca/ref-46-papel-preto-caneta-branca-na-mesa.jpg) | À mão | Fotografada (mesa com canetas) | Traço branco rápido, linhas que escorrem para baixo |
+| 47 | [ref-47](2-papel-preto/2D-papel-preto-caneta-branca/ref-47-florenca-papel-preto-caneta-branca.jpg) | À mão | Fotografada (luz de abajur) | Traço denso com hachuras, luz quente e baixa, como na Bíblia |
+| 48 | [ref-48](2-papel-preto/2D-papel-preto-caneta-branca/ref-48-esbocos-preto-com-anotacoes-brancas.jpg) | Mista | Chapada | **A mais útil do 2D:** esboços com **anotações à mão**, círculos ligados, setas e listas: pensamento anotado no papel preto |
+| 49 | [ref-49](2-papel-preto/2D-papel-preto-caneta-branca/ref-49-caderno-preto-mao-com-caneta-branca.jpg) | À mão | Fotografada (mão desenhando, estojo de couro, esquadros) | A cena de "em construção": a mão ainda escrevendo |
+| 51 | [ref-51](2-papel-preto/2D-papel-preto-caneta-branca/ref-51-rua-papel-preto-caneta-gel-branca.jpg) | À mão | Fotografada (mão com caneta gel) | Traço limpo, hachuras de sombra |
+| 52 | [ref-52](2-papel-preto/2D-papel-preto-caneta-branca/ref-52-arvore-e-casa-papel-preto.jpg) | À mão | Chapada | Traço fino e detalhado, legenda e data à mão no pé |
+| 56 | [ref-56](2-papel-preto/2D-papel-preto-caneta-branca/ref-56-igreja-papel-preto-na-mesa.jpg) | À mão | Fotografada (papel na mão, mesa) | Traço solto com linhas de construção vazando |
+
+### 2E · Preto com alguma cor (`2-papel-preto/2E-preto-com-cor/`)
+
+O equivalente do estilo 4 no papel preto: branco com um toque de cor.
+
+| Nº | Arquivo | Linguagem | Apresentação | O que vamos usar |
+|---|---|---|---|---|
+| 50 | [ref-50](2-papel-preto/2E-preto-com-cor/ref-50-caderno-preto-circuito-vermelho.jpg) | Técnica | Fotografada (caderno sobre um livro) | Linhas e círculos em **vermelho-laranja brilhante** sobre preto |
+| 55 | [ref-55](2-papel-preto/2E-preto-com-cor/ref-55-skyline-caderno-preto-dourado.jpg) | À mão | Fotografada (flat lay preto: caderno, tesoura, caneta branca) | Traço branco fino com **toques de dourado**, linhas curvas longas |
+
+## Estilo 3 · Caderno claro, tinta preta
+
+### 3A · Tinta preta (`3-caderno-claro-tinta-preta/3A-tinta-preta/`)
+
+| Nº | Arquivo | Linguagem | Apresentação | O que vamos usar |
+|---|---|---|---|---|
+| 38 | [ref-38](3-caderno-claro-tinta-preta/3A-tinta-preta/ref-38-frauenkirche-texto-a-mao-em-volta.jpg) | Mista | Chapada | Papel de aquarela texturizado; **blocos de texto à mão contornando o desenho**: modelo para um pensamento longo escrito em volta de um esboço |
+| 41 | [ref-41](3-caderno-claro-tinta-preta/3A-tinta-preta/ref-41-rainha-do-xadrez-caderno-tinta-preta.jpg) | Mista | Fotografada (caderno de couro, canetas-tinteiro, fundo escuro) | Título gótico, data no canto, parágrafos à mão em colunas, **linhas-guia com rótulos** ao lado do desenho |
+
+### 3B · Tinta sépia (`3-caderno-claro-tinta-preta/3B-tinta-sepia/`)
+
+Tinta marrom em vez de preta: mais quente e mais antiga.
+
+| Nº | Arquivo | Linguagem | Apresentação | O que vamos usar |
+|---|---|---|---|---|
+| 33 | [ref-33](3-caderno-claro-tinta-preta/3B-tinta-sepia/ref-33-estudos-da-lua-tinta-sepia.jpg) | À mão | Fotografada (caderno gasto na mesa de madeira, lápis e caneta) | Data no canto, rótulos à mão com setas, **manchas de tinta e marca de xícara**: um papel vivido |
+
+## Estilo 4 · Caderno claro, preto com alguma cor
+
+### 4A · Preto e vermelho (`4-caderno-claro-preto-e-cor/4A-preto-e-vermelho/`)
+
+| Nº | Arquivo | Linguagem | Apresentação | O que vamos usar |
+|---|---|---|---|---|
+| 37 | [ref-37](4-caderno-claro-preto-e-cor/4A-preto-e-vermelho/ref-37-cadernos-texto-preto-desenho-vermelho.jpg) | Mista | Fotografada (cadernos abertos, caneta, tom sépia) | Texto corrido preto bem denso, títulos e desenhos em vermelho |
+| 54 | [ref-54](4-caderno-claro-preto-e-cor/4A-preto-e-vermelho/ref-54-padroes-quadriculado-preto-e-vermelho.jpg) | Mista | Fotografada (régua, canetas, clipes) | **Papel kraft quadriculado**, passo a passo numerado, legendas miúdas, vermelho só no que importa |
+| 63 | [ref-63](4-caderno-claro-preto-e-cor/4A-preto-e-vermelho/ref-63-anotacoes-preto-e-vermelho-espanhol.jpg) | À mão | Fotografada | **Anotação pessoal de aula:** palavras-chave em vermelho entre colchetes, data em carimbo, setas, chaves, bonequinhos e ":O" |
+
+### 4B · Preto e amarelo (`4-caderno-claro-preto-e-cor/4B-preto-e-amarelo/`)
+
+| Nº | Arquivo | Linguagem | Apresentação | O que vamos usar |
+|---|---|---|---|---|
+| 31 | [ref-31](4-caderno-claro-preto-e-cor/4B-preto-e-amarelo/ref-31-sketchbook-arquitetura-ideias-processo.jpg) | À mão | Fotografada (cadernos abertos, sombra de folhas) | **Palavras soltas empilhadas com pergunta** ("light / void / movement / connection?"): um jeito de escrever pensamento. Toques e fitas amarelas |
+| 35 | [ref-35](4-caderno-claro-preto-e-cor/4B-preto-e-amarelo/ref-35-predio-com-anotacoes-e-linhas-amarelas.jpg) | Mista | **Sobre foto** | Linhas de construção e parágrafos à mão em volta do prédio, traços amarelos marcando pontos |
+| 36 | [ref-36](4-caderno-claro-preto-e-cor/4B-preto-e-amarelo/ref-36-petit-palais-texto-a-mao-e-papel-amarelo.jpg) | À mão | Fotografada (na mão) | Texto à mão corrido em colunas, desenhos em papel amarelo colado |
+| 67 | [ref-67](4-caderno-claro-preto-e-cor/4B-preto-e-amarelo/ref-67-mapa-do-metro-preto-e-amarelo.jpg) | À mão | Fotografada | Diagrama de percurso com setas e horários, desenhos soltos, toques de amarelo |
+
+### 4C · Preto e aquarela / cores (`4-caderno-claro-preto-e-cor/4C-preto-e-aquarela/`)
+
+| Nº | Arquivo | Linguagem | Apresentação | O que vamos usar |
+|---|---|---|---|---|
+| 32 | [ref-32](4-caderno-claro-preto-e-cor/4C-preto-e-aquarela/ref-32-dicas-de-desenho-com-aquarela.jpg) | Mista | Chapada (caderno aberto) | Títulos em caixa alta à mão, números em quadradinho, tópicos, etapas com setas (→), aquarela leve, frase final ("KEEP SKETCHING…") |
+| 34 | [ref-34](4-caderno-claro-preto-e-cor/4C-preto-e-aquarela/ref-34-caderno-de-couro-predio-aquarela.jpg) | Mista | Fotografada (mão com caneta, caderno de couro) | **Anotações miúdas com linhas de chamada** em volta do desenho colorido |
+| 39 | [ref-39](4-caderno-claro-preto-e-cor/4C-preto-e-aquarela/ref-39-roma-antiga-texto-e-desenho-colorido.jpg) | Mista | Fotografada (na mão) | Blocos de texto à mão em caixa alta, etapas numeradas, desenhos coloridos |
+| 40 | [ref-40](4-caderno-claro-preto-e-cor/4C-preto-e-aquarela/ref-40-hagia-sophia-texto-e-desenho-colorido.jpg) | Mista | Fotografada (na mão) | Mesmo caderno da 39: texto denso em caixa alta com cor nos desenhos |
+
+## Estilo 5 · Caderno claro, caneta azul
+
+### 5A · Caneta azul (`5-caderno-claro-caneta-azul/5A-caneta-azul/`)
+
+| Nº | Arquivo | Linguagem | Apresentação | O que vamos usar |
+|---|---|---|---|---|
+| 43 | [ref-43](5-caderno-claro-caneta-azul/5A-caneta-azul/ref-43-arquitetura-caneta-azul-papel-creme.jpg) | À mão | Chapada | Papel creme, vários esboços em azul com linhas de perspectiva |
+| 44 | [ref-44](5-caderno-claro-caneta-azul/5A-caneta-azul/ref-44-interior-caneta-bic-azul.jpg) | À mão | Chapada | **Caneta Bic azul de verdade:** traço com falhas, hachuras, linhas que passam do ponto |
+| 59 | [ref-59](5-caderno-claro-caneta-azul/5A-caneta-azul/ref-59-menina-com-fones-caneta-azul.jpg) | À mão | Chapada | Ilustrações com clima (chuva, noite, lua), molduras redondas e quadradas: combina com pensamento introspectivo |
+| 60 | [ref-60](5-caderno-claro-caneta-azul/5A-caneta-azul/ref-60-cidade-caneta-azul.jpg) | À mão | Chapada | Mesma linha da 59, painéis de tamanhos diferentes |
+
+### 5B · Planta clara: técnica azul no papel claro (`5-caderno-claro-caneta-azul/5B-planta-clara-tecnica/`)
+
+**Subcategoria nova:** é o blueprint ao contrário (papel branco, linhas azuis), como as antigas cópias heliográficas. Não é caneta, mas é azul no papel claro, por isso ficou no 5.
+
+| Nº | Arquivo | Linguagem | Apresentação | O que vamos usar |
+|---|---|---|---|---|
+| 27 | [ref-27](5-caderno-claro-caneta-azul/5B-planta-clara-tecnica/ref-27-poster-arquitetura-azul-no-papel-claro.jpg) | Técnica | Chapada | Título enorme condensado em marinho e azul vivo, cotas com letra à mão inclinada, carimbo de projeto, ícones em círculos |
+| 53 | [ref-53](5-caderno-claro-caneta-azul/5B-planta-clara-tecnica/ref-53-navio-planta-azul-com-anotacoes.jpg) | Mista | Chapada | Desenho azul com **muita anotação à mão** em volta, linhas-guia e rosa dos ventos (a imagem vem deitada) |
+| 62 | [ref-62](5-caderno-claro-caneta-azul/5B-planta-clara-tecnica/ref-62-garrafa-planta-azul-quadriculado.jpg) | Técnica | Chapada | Papel branco quadriculado, cotas, vistas, carimbo, cantoneiras nos cantos |
+
+### 5C · Azul com colagem (`5-caderno-claro-caneta-azul/5C-azul-com-colagem/`)
+
+| Nº | Arquivo | Linguagem | Apresentação | O que vamos usar |
+|---|---|---|---|---|
+| 57 | [ref-57](5-caderno-claro-caneta-azul/5C-azul-com-colagem/ref-57-recortes-e-texturas-azuis.jpg) | À mão | Chapada | Papel rasgado, texturas de caneta, fita adesiva |
+| 58 | [ref-58](5-caderno-claro-caneta-azul/5C-azul-com-colagem/ref-58-flor-e-fitas-azuis-colagem.jpg) | À mão | Chapada | Fitas listradas e de bolinha, papel costurado e amassado: **pedaços de papel colados onde dá para escrever uma frase** |
+
+### 5D · Azul com marca-texto (`5-caderno-claro-caneta-azul/5D-azul-com-marca-texto/`)
+
+| Nº | Arquivo | Linguagem | Apresentação | O que vamos usar |
+|---|---|---|---|---|
+| 65 | [ref-65](5-caderno-claro-caneta-azul/5D-azul-com-marca-texto/ref-65-caderno-caneta-azul-marca-texto-verde.jpg) | Mista | Chapada (caderno aberto) | Caneta azul com **marca-texto verde-água** nas frases importantes (o destaque dos outros modelos, feito à mão), títulos em caixinha, setas |
+
+## Estilo 6 · Caderno claro, azul e vermelho
+
+Ainda sem referências. As mais próximas são as de preto e vermelho (4A) e a de azul com marca-texto (65).
+
+## Estilo 7 · Caderno claro, caneta vermelha
+
+### 7A · Caneta vermelha (`7-caderno-claro-caneta-vermelha/7A-caneta-vermelha/`)
+
+| Nº | Arquivo | Linguagem | Apresentação | O que vamos usar |
+|---|---|---|---|---|
+| 66 | [ref-66](7-caderno-claro-caneta-vermelha/7A-caneta-vermelha/ref-66-caderno-caneta-vermelha-engenharia.jpg) | Mista | Fotografada (caneta vermelha ao lado) | Texto todo em **caixa alta vermelha** à mão, setas; os desenhos têm um pouco de preto |
+
+### 7B · Vermelho sobre foto (`7-caderno-claro-caneta-vermelha/7B-vermelho-sobre-foto/`)
+
+**Subcategoria nova:** o rabisco vermelho por cima de uma foto em tons de cinza.
+
+| Nº | Arquivo | Linguagem | Apresentação | O que vamos usar |
+|---|---|---|---|---|
+| 42 | [ref-42](7-caderno-claro-caneta-vermelha/7B-vermelho-sobre-foto/ref-42-restaurante-rabisco-vermelho-sobre-foto.jpg) | Mista | Sobre foto | Foto cinza com o **projeto desenhado por cima em vermelho**, esboços de detalhes embaixo |
+| 45 | [ref-45](7-caderno-claro-caneta-vermelha/7B-vermelho-sobre-foto/ref-45-loja-rabisco-vermelho-sobre-foto.jpg) | Mista | Sobre foto | Rabisco vermelho sobre concreto, com anotações à mão ("Check Materials", "← Horizon →") |
+
+## Estilo 8 · Caderno claro, várias canetas coloridas (novo)
+
+Criado porque a 64 não tem uma cor principal: mistura azul, marrom, preto e verde por igual. Não cabe no 4 (maioria preta) nem no 5 (azul).
+
+### 8A · Canetas coloridas (`8-caderno-claro-varias-cores/8A-canetas-coloridas/`)
+
+| Nº | Arquivo | Linguagem | Apresentação | O que vamos usar |
+|---|---|---|---|---|
+| 64 | [ref-64](8-caderno-claro-varias-cores/8A-canetas-coloridas/ref-64-anotacoes-coloridas-ideia-e-pensamento.jpg) | À mão | Fotografada | **A mais próxima do tema de todas:** anotações sobre a própria ideia ("La idea siempre es perfecta", "IDEA → PENSAMIENTO → ACCIÓN → PRESENCIA", "el pensamiento y todo lo que sigue lo hace imperfecto"). Palavras em caixinhas e colchetes, setas, bonequinhos, texto em diagonal |
 
 ## Elementos para testar nos rascunhos
 
@@ -122,6 +272,15 @@ Ainda sem referências. Quando chegarem, entram aqui, com subcategorias se preci
 - Lista com **pontilhado** entre rótulo e valor, como na 22.
 - **Conclusão à mão em cor quente**, como na 23.
 
+**Ideias do lote 4:**
+- **Palavras-chave empilhadas com pergunta**, como na 31 ("light / void / movement / connection?").
+- **Texto contornando um esboço**, como nas 34, 38 e 53.
+- **Fluxo com setas** entre conceitos, como na 64 (IDEIA → PENSAMENTO → AÇÃO) e na 32 (etapas).
+- **Colagem:** a frase escrita num pedaço de papel rasgado ou numa fita, como nas 57 e 58.
+- **Marca-texto feito à mão**, como na 65: o destaque dos outros modelos, mas com cara de caderno.
+- **Pensamento escrito por cima de uma foto**, como nas 35, 42 e 45.
+- **A mão ainda escrevendo** na foto, como nas 34, 49 e 51: o "em construção" literal.
+
 **Sem assinatura:** o carimbo das referências tem "DRAWN BY" (desenhado por). Fica de fora ou vazio, com traço, como na 26 ("DRAWN BY: —").
 
 ## Histórico dos lotes
@@ -132,6 +291,7 @@ Ainda sem referências. Quando chegarem, entram aqui, com subcategorias se preci
 | 2 | 09/12/2026 | 06 a 21 | Sem comentários |
 | 3 | 09/12/2026 | 22 a 26 | 20 e 21 vieram de novo (reforçadas) |
 | — | 09/12/2026 | — | Você definiu os 7 estilos; as referências foram reorganizadas por estilo e subcategoria |
+| 4 | 09/12/2026 | 27 a 67 | 41 referências misturadas, enviadas em 3 partes. Criados o **estilo 8** (várias cores), as subcategorias 2B a 2E, 3A, 3B, 4A a 4C, 5A a 5D, 7A e 7B, e a apresentação **sobre foto** |
 
 ## Decisões tiradas das referências
 

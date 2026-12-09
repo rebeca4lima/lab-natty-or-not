@@ -20,16 +20,25 @@ ESTILOS = {
     "5": "5 · Caderno claro, caneta azul",
     "6": "6 · Caderno claro, azul e detalhes em vermelho",
     "7": "7 · Caderno claro, caneta vermelha",
+    "8": "8 · Caderno claro, várias canetas coloridas",
 }
 SUBCATEGORIAS = {
     "1A": "1A · Azul royal", "1B": "1B · Azul vivo", "1C": "1C · Azul-noite",
     "1D": "1D · Caderno azul à mão", "1E": "1E · Azul envelhecido",
-    "2A": "2A · Grafite / quadro-negro",
+    "2A": "2A · Grafite / quadro-negro", "2B": "2B · Preto técnico",
+    "2C": "2C · Preto vintage, traço creme", "2D": "2D · Papel preto, caneta branca à mão",
+    "2E": "2E · Preto com alguma cor",
+    "3A": "3A · Tinta preta", "3B": "3B · Tinta sépia",
+    "4A": "4A · Preto e vermelho", "4B": "4B · Preto e amarelo", "4C": "4C · Preto e aquarela / cores",
+    "5A": "5A · Caneta azul", "5B": "5B · Planta clara (técnica azul no papel claro)",
+    "5C": "5C · Azul com colagem", "5D": "5D · Azul com marca-texto",
+    "7A": "7A · Caneta vermelha", "7B": "7B · Vermelho sobre foto",
+    "8A": "8A · Canetas coloridas",
 }
 
 LARG = 1600          # largura da folha
 MARGEM = 40
-ALT_MINI = 300       # altura de cada miniatura
+ALT_MINI = 260       # altura de cada miniatura
 VAO = 18
 FUNDO, TINTA, SUAVE = (24, 26, 30), (240, 236, 228), (150, 150, 160)
 FONTE = "/usr/share/fonts/truetype/dejavu/DejaVuSans{}.ttf"
