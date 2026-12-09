@@ -37,7 +37,7 @@ Etiquetas são só internas (não aparecem na imagem).
 
 - **Data original:** sem data na captura
 - **Etiqueta:** filosofia (sugerida)
-- **Situação:** revisão aprovada em 09/12/2026 (correções + sugestões 2A a 2D). Gerado no Canva pela IA do Canva, no modelo escolhido (FOLHA 002)
+- **Situação:** revisão aprovada em 09/12/2026 (correções + sugestões 2A a 2D). Gerado no Canva pela IA do Canva, no modelo escolhido (FOLHA 002). Versão "esboço sujo" com 7 desenhos (mapa de ideias), com 4 erros de escrita da IA corrigidos na imagem: `referencias/historico/canva-ia-v3-amor-esboco-sujo.png`
 
 **Original:**
 

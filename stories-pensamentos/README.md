@@ -49,6 +49,13 @@ Dois caminhos testados em 09/12/2026, com o Canva conectado pelo Composio:
 - **Imagem pronta no Canva** (descartado): o motor gera o PNG, ele vai para as mídias do Canva e vira um design. As imagens ficam em `canva/`. No Canva o design fica "chapado", sem texto editável.
 - **Gerado pelo Canva** (o que você pediu): a IA do Canva cria o design a partir de uma descrição detalhada do estilo escolhido (blueprint, letra Caveat, esboço que conversa com a frase, carimbo). O resultado é um design editável no Canva.
 
+Teste do esboço "sujo" (09/12/2026, *Amor é ação*, composição "mapa de ideias" de `canva/BRIEFING.md`), com 7 desenhos numerados, cada um ligado por seta à frase que ilustra:
+
+- **O design vem como uma imagem só:** o Canva não deixa o texto editável. Por isso o texto é conferido na imagem exportada, letra por letra.
+- **A IA errou 4 coisas:** escreveu "algeém" (2 vezes), "algueúm" e "exercitar..". Corrigi na própria imagem, usando letras que já estavam nela (`canva/correcoes/amor-e-acao-v3.py`). O antes e depois está em `referencias/historico/canva-ia-v3-amor-correcoes.png`, e a versão corrigida em `referencias/historico/canva-ia-v3-amor-esboco-sujo.png`. O design no Canva continua com os erros até você aprovar a troca.
+- **Cota:** a IA do Canva tem um limite de gerações. Depois desta, a segunda composição ("página de projeto") falhou com "cota de geração excedida".
+- **Carimbo:** o Canva o pôs embaixo, entre 1680 e 1835 px de altura, na faixa que a barra de resposta do Instagram cobre.
+
 ## Como vamos chegar no modelo (o mesmo caminho da Bíblia)
 
 1. **Referências:** você manda, eu guardo em `referencias/<estilo>/<subcategoria>/`, anoto o que chama atenção em cada uma e atualizo a folha de miniaturas (`python3 indice-referencias.py`).
