@@ -32,6 +32,47 @@ Tudo o que você manda como referência fica guardado nesta pasta, com o nome `r
 - Linhas de construção (guias finas) por baixo do texto.
 - Rótulo de esboço no estilo "FIG. 1" ou "Esboço nº 12" (opcional: a etiqueta continua só interna).
 
+## Lote 2 (09/12/2026)
+
+Mandado sem comentários. Aqui o estilo vira **ficha técnica / pôster de projeto**: moldura, carimbo, tabelas, cotas e letra técnica.
+
+| Nº | Arquivo | Fundo | O que vamos usar no modelo |
+|---|---|---|---|
+| 06 | [ref-06-ficha-tecnica-de-uma-pessoa.jpg](ref-06-ficha-tecnica-de-uma-pessoa.jpg) | `#032C3C` azul petróleo escuro | **A mais próxima da ideia:** uma pessoa (e não um objeto) desenhada como projeto. Frase entre cantoneiras (`⌜ ⌟`), lista "NOTES" de valores, carimbo "SHEET 01/01 · DATE", escala "1:1 (SELF)", tabela de composição, moldura com cruzes nos cantos. Letra monoespaçada em maiúsculas |
+| 07 | [ref-07-blueprint-estudante-fazendo-anotacoes.jpg](ref-07-blueprint-estudante-fazendo-anotacoes.jpg) | `#044390` azul royal | Cotas com números (930, 1200), vistas "FRONT / SIDE / TOP", carimbo de tabela no canto, caixa "NOTES" com tópicos |
+| 08 | [ref-08-blueprint-maquina-com-grade.jpg](ref-08-blueprint-maquina-com-grade.jpg) | `#104169` | Grade forte com moldura dupla, muitas linhas de chamada saindo para caixinhas de texto |
+| 09 | [ref-09-blueprint-fachadas-de-arquitetura.jpg](ref-09-blueprint-fachadas-de-arquitetura.jpg) | `#2D5988` | Desenhos sobrepostos e linhas de construção vazando pela página, anotações miúdas à mão: bom como **fundo** de textura |
+| 10 | [ref-10-blueprint-astronauta-com-esbocos.jpg](ref-10-blueprint-astronauta-com-esbocos.jpg) | `#1F416D` | Figura central com esboços pequenos em volta, papel manchado/envelhecido |
+| 11 | [ref-11-patente-traje-espacial.jpg](ref-11-patente-traje-espacial.jpg) | `#114A94` | Cabeçalho de patente com filete, "FIG. 1" grande, números de chamada, lista de nomes em letra técnica inclinada |
+| 12 | [ref-12-poster-tecnico-carro-classico.jpg](ref-12-poster-tecnico-carro-classico.jpg) | `#11243B` azul meia-noite | Título grande em letra condensada creme, subtítulo entre estrelas, tabela de especificações, legenda numerada, carimbo "DRAWN BY / DATE / SCALE / Nº" |
+| 13 | [ref-13-poster-tecnico-carro-de-corrida.jpg](ref-13-poster-tecnico-carro-de-corrida.jpg) | `#031837` quase preto | Letra fina e espaçada ("B U I L T  F O R  T H E  N E X T  C H A P T E R"), cotas na vertical, painéis no rodapé |
+| 14 | [ref-14-ficha-anatomica-olho.jpg](ref-14-ficha-anatomica-olho.jpg) | `#072D6B` | Bloco "SUBJECT / DRAWING TYPE / UNITS / SCALE", chamadas tracejadas com rótulo + explicação entre parênteses, grade de painéis |
+| 15 | [ref-15-ficha-anatomica-coracao.jpg](ref-15-ficha-anatomica-coracao.jpg) | `#07498C` | Coração como peça técnica: liga com "pensamentos e sentimentos"; chamadas alinhadas na lateral, caixa "NOTES", escala no pé |
+| 16 | [ref-16-ficha-tecnica-telefone-antigo.jpg](ref-16-ficha-tecnica-telefone-antigo.jpg) | `#062C62` | Título com ornamentos clássicos (serifa + vinhetas), lista "MODEL : …" com dois-pontos alinhados, selo no rodapé |
+| 17 | [ref-17-blueprint-cafe-com-formulas.jpg](ref-17-blueprint-cafe-com-formulas.jpg) | `#044F7F` | **Fórmulas brincalhonas** ("CAFFEINE + Zz → (AWAKE)² + Ω!") com rótulos sublinhados embaixo: dá para escrever um pensamento como equação |
+| 18 | [ref-18-blueprint-hamburguer-explodido.jpg](ref-18-blueprint-hamburguer-explodido.jpg) | `#105DA4` | Vista explodida em camadas com bolinhas numeradas ①②③ e texto explicativo ao lado de cada camada; carimbo "SCALE · REV: 01 · DATE" |
+| 19 | [ref-19-blueprint-sanduiche-letra-a-mao.jpg](ref-19-blueprint-sanduiche-letra-a-mao.jpg) | `#2C4A92` | **Técnico + letra à mão:** camadas numeradas com notas manuscritas, título em letra vazada na diagonal, papel com textura |
+| 20 | [ref-20-esboco-celular-anotacoes-a-mao.jpg](ref-20-esboco-celular-anotacoes-a-mao.jpg) | `#0B75E4` azul vivo | **Brainstorm em construção:** setas curvas, "Add this!", caixas de ideias, círculos marcando pontos, notas soltas à mão em volta do objeto |
+| 21 | [ref-21-wireframe-site-hachurado.jpg](ref-21-wireframe-site-hachurado.jpg) | `#3662B7` | Áreas com hachura diagonal fina, caixas de linha, rótulos com canto chanfrado |
+
+## O quadro até agora: 3 famílias
+
+| Família | Referências | Cara | Letra |
+|---|---|---|---|
+| **A · Caderno de esboços** | 01, 02, 04, 05 | Página de caderno, anotação solta e pessoal | À mão |
+| **B · Ficha técnica / projeto** | 03, 06, 07, 11, 12, 13, 14, 15, 16, 17, 18 | Moldura, carimbo, cotas, tabelas, notas, grade | Técnica monoespaçada, maiúsculas |
+| **C · Projeto rabiscado (mistura)** | 09, 10, 19, 20, 21 | Base técnica com anotações à mão, setas e rabiscos por cima | Técnica + à mão |
+
+Ideias que só apareceram no lote 2, para testar com os pensamentos:
+
+- O **pensamento como projeto de si**, como na 06: "ficha nº 12", "escala 1:1", notas de valores.
+- O **pensamento como fórmula**, como na 17: ideia + ideia → conclusão, com rótulos embaixo.
+- O **pensamento em camadas**, como na 18 e na 19: uma reflexão longa "explodida" em partes numeradas ①②③.
+- **Cotas e chamadas** apontando para palavras da frase, como nas 07, 14 e 15, no lugar do marca-texto.
+- Fundo do azul mais escuro (`#031837`, `#032C3C`) ao azul royal (`#044390`) e ao azul vivo (`#0B75E4`).
+
+Atenção: o carimbo das referências tem "DRAWN BY" (desenhado por), que funcionaria como assinatura. Como a decisão é **sem assinatura**, ele fica de fora ou vira outro campo.
+
 ## Decisões tiradas das referências
 
 (Preenchido conforme a gente escolhe: fundo, fonte, elementos, destaque.)

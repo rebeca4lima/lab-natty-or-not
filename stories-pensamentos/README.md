@@ -2,7 +2,7 @@
 
 Modelo para transformar minhas anotações, pensamentos, teorias, filosofias, frases e considerações em posts para o Instagram, o TikTok, o Pinterest e outras redes. Ele segue o mesmo processo dos modelos de **trechos de livros** (`stories-livros`) e de **trechos da Bíblia** (`stories-biblia`).
 
-**Fase atual: 1 · juntar as referências** (lote 1 guardado; esperando mais referências e os primeiros pensamentos para testar). As referências ficam guardadas em [`referencias/`](referencias/), com o que eu gosto em cada uma anotado em [`referencias/LEIA.md`](referencias/LEIA.md).
+**Fase atual: 1 · juntar as referências** (lotes 1 e 2 guardados, 21 referências em 3 famílias; esperando mais referências e os primeiros pensamentos para testar). As referências ficam guardadas em [`referencias/`](referencias/), com o que eu gosto em cada uma anotado em [`referencias/LEIA.md`](referencias/LEIA.md).
 
 ## O que já vem pronto dos modelos anteriores
 
