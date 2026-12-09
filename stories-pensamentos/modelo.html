@@ -8,8 +8,8 @@
   :root { --papel: #F4EFE4; --tinta: #1E1B18; --decor: #1E1B18; --guia: rgba(0,0,0,.12); --fonte: 'Kalam'; --peso: 400;
           --entrelinha: 1.6; --ruido: .22; --ruido-modo: multiply; }
   /* 1 · blueprint tradicional */
-  .e1 { --papel: #0D3F8F; --tinta: #F3F1EA; --decor: #DCE7FA; --guia: rgba(220,232,255,.22); --fonte: 'Architects Daughter';
-        --entrelinha: 1.85; --ruido: .30; --ruido-modo: overlay; }
+  .e1 { --papel: #0D3F8F; --tinta: #F3F1EA; --decor: #DCE7FA; --guia: rgba(220,232,255,.22); --fonte: 'Caveat'; --peso: 500;
+        --entrelinha: 1.5; --ruido: .30; --ruido-modo: overlay; }
   /* 2 · papel preto, caneta branca */
   .e2 { --papel: #131313; --tinta: #F2EFE8; --decor: #E9E5DC; --guia: rgba(255,255,255,.13); --fonte: 'Caveat'; --peso: 500;
         --entrelinha: 1.5; --ruido: .35; --ruido-modo: overlay; }
@@ -179,7 +179,7 @@ const caixaDe = (els) => { const rs = els.map(e => e.getBoundingClientRect()); r
 
 // ---------- montagem ----------
 const ESTILOS = {
-  1: { escala: 1.00, enfeites: ['guias-letreiro', 'cotas', 'eixo', 'cantos'], carimbo: true },
+  1: { escala: 1.30, enfeites: ['guias-letreiro', 'cotas', 'eixo', 'cantos'], carimbo: true },
   2: { escala: 1.30, enfeites: ['guias', 'elipse1', 'riscos'], data: true, envolve: true },
   3: { escala: 1.05, enfeites: ['sublinhado'], data: true },
   4: { escala: 1.15, enfeites: ['sublinhado2'], data: true },
@@ -232,7 +232,9 @@ window.montar = async function (cfg, MAX, MIN, PISO) {
   const safe = document.querySelector('.safe').getBoundingClientRect();
   const ds = [...texto.querySelectorAll('.d')].map(d => caixaDe([...d.querySelectorAll('.w')]));
   const tem = k => E.enfeites.includes(k);
-  const cap = fs * .68, larg = Math.max(2.2, fs * .045);
+  const ctx = document.createElement('canvas').getContext('2d');   // altura real da maiúscula na fonte do estilo
+  ctx.font = `${css.getPropertyValue('--peso').trim() || 400} ${fs}px ${fonte}`;
+  const cap = ctx.measureText('H').actualBoundingBoxAscent || fs * .68, larg = Math.max(2.2, fs * .045);
 
   if (tem('pauta')) {   // linhas do caderno alinhadas com a linha de base do texto
     const passo = parseFloat(getComputedStyle(texto).lineHeight), base0 = ls[0].base + 6;
