@@ -55,13 +55,35 @@ Mandado sem comentários. Aqui o estilo vira **ficha técnica / pôster de proje
 | 20 | [ref-20-esboco-celular-anotacoes-a-mao.jpg](ref-20-esboco-celular-anotacoes-a-mao.jpg) | `#0B75E4` azul vivo | **Brainstorm em construção:** setas curvas, "Add this!", caixas de ideias, círculos marcando pontos, notas soltas à mão em volta do objeto |
 | 21 | [ref-21-wireframe-site-hachurado.jpg](ref-21-wireframe-site-hachurado.jpg) | `#3662B7` | Áreas com hachura diagonal fina, caixas de linha, rótulos com canto chanfrado |
 
+## Lote 3 (09/12/2026)
+
+Vieram 7 imagens. As 2 primeiras são **as mesmas 20 e 21** do lote 2 (arquivos idênticos), então não foram duplicadas; ficam marcadas como **reforçadas** (mandadas duas vezes). As 5 novas:
+
+| Nº | Arquivo | Fundo | O que vamos usar no modelo |
+|---|---|---|---|
+| 22 | [ref-22-poster-tecnico-carro-esportivo.jpg](ref-22-poster-tecnico-carro-esportivo.jpg) | `#083978` azul royal | Cotas em cascata (várias medidas empilhadas), parágrafo de texto corrido em letra técnica pequena ("VEHICLE OVERVIEW"), tabela com **pontilhado ligando rótulo e valor** ("Engine ........ 3.3L"), carimbo com nota "DIMENSIONS AND WEIGHTS ARE APPROXIMATE" |
+| 23 | [ref-23-infografico-blueprint-arquitetura.jpg](ref-23-infografico-blueprint-arquitetura.jpg) | `#0A335F` | Título enorme em letra vazada/gasta, **citação no pé com aspas grandes** e frase final **à mão em amarelo-ouro**, ícones de linha em círculos, rolos de papel de planta |
+| 24 | [ref-24-blueprint-emoldurado-na-parede.jpg](ref-24-blueprint-emoldurado-na-parede.jpg) | `#203B5C` | A prancha **emoldurada na parede**, com passe-partout branco: um jeito de "fotografar" o post, como a Bíblia fotografada no veludo. Muitas vistas pequenas, rosa dos ventos, código de barras e coordenadas no carimbo |
+| 25 | [ref-25-ficha-tecnica-pessoa-com-tabela.jpg](ref-25-ficha-tecnica-pessoa-com-tabela.jpg) | `#071F3D` azul meia-noite | **Já está no 9:16** (o carimbo diz "FORMAT: 9:16"). Pessoa como projeto, como a 06; detalhe em **azul ciano** além do branco; cabeçalho em linha "PROJECT ID · VERSION · DATE"; fluxo de etapas com setas (→); frase de destaque espaçada entre filetes; **legenda de linhas** (objeto, medida, oculta, eixo, referência) |
+| 26 | [ref-26-blueprint-drone-vistas-ortograficas.jpg](ref-26-blueprint-drone-vistas-ortograficas.jpg) | `#094598` azul vivo com grade | Grade quadriculada nítida, cotas com "mm", chamadas em diagonal para rótulos alinhados, carimbo clássico com **"DRAWN BY: —"** (o campo existe mas está vazio: resolve a questão da assinatura) e "REV. A" |
+
 ## O quadro até agora: 3 famílias
 
 | Família | Referências | Cara | Letra |
 |---|---|---|---|
 | **A · Caderno de esboços** | 01, 02, 04, 05 | Página de caderno, anotação solta e pessoal | À mão |
-| **B · Ficha técnica / projeto** | 03, 06, 07, 11, 12, 13, 14, 15, 16, 17, 18 | Moldura, carimbo, cotas, tabelas, notas, grade | Técnica monoespaçada, maiúsculas |
-| **C · Projeto rabiscado (mistura)** | 09, 10, 19, 20, 21 | Base técnica com anotações à mão, setas e rabiscos por cima | Técnica + à mão |
+| **B · Ficha técnica / projeto** | 03, 06, 07, 11, 12, 13, 14, 15, 16, 17, 18, 22, 25, 26 | Moldura, carimbo, cotas, tabelas, notas, grade | Técnica monoespaçada, maiúsculas |
+| **C · Projeto rabiscado (mistura)** | 09, 10, 19, **20**, **21**, 23 | Base técnica com anotações à mão, setas e rabiscos por cima | Técnica + à mão |
+
+Extra, para mais tarde: a **prancha emoldurada na parede** (24) como "foto" do post, no mesmo espírito da Bíblia fotografada.
+
+Ideias do lote 3:
+
+- **Revisão como "REV. A, REV. B…"** no carimbo: o pensamento em construção ganha versão, como projeto que vai sendo revisado.
+- **"DRAWN BY: —"** com traço: mantém o carimbo autêntico sem assinatura.
+- **Pontilhado ligando rótulo e valor**, como na 22, para pensamentos em forma de lista.
+- **Frase final à mão em cor quente** (amarelo-ouro), como na 23, para destacar a conclusão.
+- **Azul ciano** como segunda cor de traço, como na 25.
 
 Ideias que só apareceram no lote 2, para testar com os pensamentos:
 
