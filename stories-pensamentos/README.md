@@ -2,7 +2,7 @@
 
 Modelo para transformar minhas anotações, pensamentos, teorias, filosofias, frases e considerações em posts para o Instagram, o TikTok, o Pinterest e outras redes. Ele segue o mesmo processo dos modelos de **trechos de livros** (`stories-livros`) e de **trechos da Bíblia** (`stories-biblia`).
 
-**Fase atual: 1 · juntar as referências.** As referências ficam guardadas em [`referencias/`](referencias/), com o que eu gosto em cada uma anotado em [`referencias/LEIA.md`](referencias/LEIA.md).
+**Fase atual: 1 · juntar as referências** (lote 1 guardado; esperando mais referências e os primeiros pensamentos para testar). As referências ficam guardadas em [`referencias/`](referencias/), com o que eu gosto em cada uma anotado em [`referencias/LEIA.md`](referencias/LEIA.md).
 
 ## O que já vem pronto dos modelos anteriores
 
@@ -15,7 +15,7 @@ Modelo para transformar minhas anotações, pensamentos, teorias, filosofias, fr
 | Letra automática | livros e Bíblia | Começa em 50 px e diminui até caber. Mínimo 24 no Instagram e 20 no TikTok e no Pinterest |
 | Divisão | livros e Bíblia | Se não couber com letra 24, o Instagram vira 2 stories (corte no fim de um parágrafo ou de uma frase) |
 | Destaques | livros e Bíblia | Marca-texto `<span class="mt">…</span>` e negrito `<b>…</b>`, só quando eu pedir |
-| Texto fiel | livros e Bíblia | Sem mudar as palavras |
+| Texto fiel | livros e Bíblia | Sem mudar as palavras (aqui com revisão de ortografia e gramática: veja as decisões abaixo) |
 | Versões por rede | livros e Bíblia | Sufixos `-1-instagram`, `-2-pinterest-vertical`, `-3-tiktok` |
 | Folha de comparação | Bíblia | Rascunhos lado a lado em uma imagem só, para escolher |
 
@@ -38,6 +38,8 @@ O histórico de cada etapa fica em `referencias/historico/`, como no modelo da B
 | Assinatura | **Nenhuma** por enquanto: sem nome e sem @ na imagem |
 | Etiqueta | **Só interna**, nunca na imagem: fica no pedido (`"etiqueta": "pensamento"`, `"teoria"`, `"anotação"`, `"filosofia"`, `"frase"`…) para organizar os posts |
 | Texto longo | O máximo possível em **1 imagem**, como nos outros modelos. Só se não couber com a letra mínima, vira uma **sequência de stories**, pela regra dos outros modelos (corte no fim de um parágrafo ou de uma frase) |
+| Conceito | **Pensamentos em construção:** anotações à mão em branco num caderno de esboços, fundo azul *blueprint* ou preto (veja [`referencias/LEIA.md`](referencias/LEIA.md)) |
+| Revisão do texto | Diferente dos outros modelos: **corrijo erros de ortografia e de gramática** direto, mudando o mínimo possível. Mudanças para melhorar o entendimento (trocar uma palavra ou frase de posição, por exemplo) eu **sugiro antes** de gerar o story, sem mudar o sentido, e só aplico se você aprovar |
 
 ## Perguntas em aberto
 
