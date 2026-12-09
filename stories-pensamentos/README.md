@@ -2,7 +2,7 @@
 
 Modelo para transformar minhas anotações, pensamentos, teorias, filosofias, frases e considerações em posts para o Instagram, o TikTok, o Pinterest e outras redes. Ele segue o mesmo processo dos modelos de **trechos de livros** (`stories-livros`) e de **trechos da Bíblia** (`stories-biblia`).
 
-**Fase atual: 1 · juntar as referências** (lotes 1, 2 e 3 guardados, 26 referências em 3 famílias; esperando mais referências e os primeiros pensamentos para testar). As referências ficam guardadas em [`referencias/`](referencias/), com o que eu gosto em cada uma anotado em [`referencias/LEIA.md`](referencias/LEIA.md).
+**Fase atual: 1 · juntar as referências** (26 referências organizadas nos 7 estilos; esperando mais referências e os primeiros pensamentos para testar). As referências ficam em [`referencias/`](referencias/), separadas por estilo e subcategoria, com o que aproveitar de cada uma em [`referencias/LEIA.md`](referencias/LEIA.md) e as miniaturas em [`referencias/indice.png`](referencias/indice.png).
 
 ## O que já vem pronto dos modelos anteriores
 
@@ -21,7 +21,7 @@ Modelo para transformar minhas anotações, pensamentos, teorias, filosofias, fr
 
 ## Como vamos chegar no modelo (o mesmo caminho da Bíblia)
 
-1. **Referências:** você manda, eu guardo em `referencias/` e anoto o que chama atenção em cada uma.
+1. **Referências:** você manda, eu guardo em `referencias/<estilo>/<subcategoria>/`, anoto o que chama atenção em cada uma e atualizo a folha de miniaturas (`python3 indice-referencias.py`).
 2. **Rascunhos:** 3 ou mais caminhos diferentes, lado a lado numa folha de comparação.
 3. **Escolha:** você escolhe um ou mais caminhos, e a gente ajusta cor, fonte, destaque e detalhes, com novas folhas de teste quando precisar.
 4. **Texto curto × texto longo:** como no "jeito B" da Bíblia, testamos o que acontece com uma frase de uma linha e com uma reflexão de vários parágrafos.
@@ -38,7 +38,8 @@ O histórico de cada etapa fica em `referencias/historico/`, como no modelo da B
 | Assinatura | **Nenhuma** por enquanto: sem nome e sem @ na imagem |
 | Etiqueta | **Só interna**, nunca na imagem: fica no pedido (`"etiqueta": "pensamento"`, `"teoria"`, `"anotação"`, `"filosofia"`, `"frase"`…) para organizar os posts |
 | Texto longo | O máximo possível em **1 imagem**, como nos outros modelos. Só se não couber com a letra mínima, vira uma **sequência de stories**, pela regra dos outros modelos (corte no fim de um parágrafo ou de uma frase) |
-| Conceito | **Pensamentos em construção:** anotações à mão em branco num caderno de esboços, fundo azul *blueprint* ou preto (veja [`referencias/LEIA.md`](referencias/LEIA.md)) |
+| Conceito | **Pensamentos em construção:** os textos como anotações num caderno de esboços ou numa prancha de projeto, como esboços de pensamentos ainda sendo desenhados |
+| Estilos | **7 estilos**, cada um vira uma versão do modelo: **1** blueprint tradicional (papel azul, escrita clara) · **2** papel preto, escrita clara · **3** caderno claro, tinta preta · **4** caderno claro, maioria preta com alguma cor · **5** caderno claro, caneta azul · **6** caderno claro, azul com detalhes em caneta Bic vermelha · **7** caderno claro, só caneta vermelha. Subcategorias e classificação em [`referencias/LEIA.md`](referencias/LEIA.md) |
 | Revisão do texto | Diferente dos outros modelos: **corrijo erros de ortografia e de gramática** direto, mudando o mínimo possível. Mudanças para melhorar o entendimento (trocar uma palavra ou frase de posição, por exemplo) eu **sugiro antes** de gerar o story, sem mudar o sentido, e só aplico se você aprovar |
 
 ## Perguntas em aberto
