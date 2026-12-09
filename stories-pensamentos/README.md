@@ -42,6 +42,13 @@ O motor é `gerar.js` + `modelo.html` + `desenhos.js` (Node.js + Playwright, com
 
 Cada estilo tem papel, tinta, fonte manuscrita e enfeites próprios: linhas-guia, cotas, eixo, cantos, pauta, sublinhados, elipses, caixas, colchetes e seta. Todos são desenhados à mão por código, com traço levemente tremido. A letra começa em 96 px e diminui até caber, multiplicada pela escala de cada estilo. O mínimo recomendado é 30 e o piso é 22. Abaixo do piso, o motor avisa para dividir em 2 stories.
 
+## Canva
+
+Dois caminhos testados em 09/12/2026, com o Canva conectado pelo Composio:
+
+- **Imagem pronta no Canva** (descartado): o motor gera o PNG, ele vai para as mídias do Canva e vira um design. As imagens ficam em `canva/`. No Canva o design fica "chapado", sem texto editável.
+- **Gerado pelo Canva** (o que você pediu): a IA do Canva cria o design a partir de uma descrição detalhada do estilo escolhido (blueprint, letra Caveat, esboço que conversa com a frase, carimbo). O resultado é um design editável no Canva.
+
 ## Como vamos chegar no modelo (o mesmo caminho da Bíblia)
 
 1. **Referências:** você manda, eu guardo em `referencias/<estilo>/<subcategoria>/`, anoto o que chama atenção em cada uma e atualizo a folha de miniaturas (`python3 indice-referencias.py`).
