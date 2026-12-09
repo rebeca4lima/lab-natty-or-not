@@ -1,0 +1,13 @@
+{
+  "texto": "<p>Não sabe o tamanho da minha <span class=\"d\">força</span>,</p><p>porque não sabe o tamanho da minha <span class=\"d\">luta</span>.</p>",
+  "estilo": 1,
+  "data": "14.03.2020",
+  "numero": "001",
+  "etiqueta": "frase",
+  "saida": "canva/2026-12-09-tamanho-da-forca-balanca.png",
+  "desenho": {
+    "tipo": "balanca",
+    "posicao": "baixo",
+    "altura": 440
+  }
+}
