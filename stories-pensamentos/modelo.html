@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Kalam:wght@300;400&family=Caveat:wght@500&family=Shadows+Into+Light+Two&family=Annie+Use+Your+Telescope&family=Over+the+Rainbow&family=Covered+By+Your+Grace&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<style>
+  /* ---------- variáveis de cada estilo ---------- */
+  :root { --papel: #F4EFE4; --tinta: #1E1B18; --decor: #1E1B18; --guia: rgba(0,0,0,.12); --fonte: 'Kalam'; --peso: 400;
+          --entrelinha: 1.6; --ruido: .22; --ruido-modo: multiply; }
+  /* 1 · blueprint tradicional */
+  .e1 { --papel: #0D3F8F; --tinta: #F3F1EA; --decor: #DCE7FA; --guia: rgba(220,232,255,.22); --fonte: 'Architects Daughter';
+        --entrelinha: 1.85; --ruido: .30; --ruido-modo: overlay; }
+  /* 2 · papel preto, caneta branca */
+  .e2 { --papel: #131313; --tinta: #F2EFE8; --decor: #E9E5DC; --guia: rgba(255,255,255,.13); --fonte: 'Caveat'; --peso: 500;
+        --entrelinha: 1.5; --ruido: .35; --ruido-modo: overlay; }
+  /* 3 · caderno claro, tinta preta */
+  .e3 { --papel: #F3EEE3; --tinta: #1C1A17; --decor: #1C1A17; --fonte: 'Kalam'; --peso: 300; }
+  /* 4 · caderno claro, preto com alguma cor (amarelo) */
+  .e4 { --papel: #F5F0E4; --tinta: #1B1B1B; --decor: #1B1B1B; --cor: rgba(255,205,0,.62); --fonte: 'Shadows Into Light Two'; --entrelinha: 1.55; }
+  /* 5 · caderno claro, caneta azul */
+  .e5 { --papel: #F4EEDF; --tinta: #1D2F8C; --decor: #1D2F8C; --fonte: 'Annie Use Your Telescope'; --entrelinha: 1.5; }
+  /* 6 · caderno claro, azul e detalhes em vermelho */
+  .e6 { --papel: #F6F3EC; --tinta: #1E3799; --decor: #C8102E; --guia: rgba(200,16,46,.32); --fonte: 'Over the Rainbow';
+        --entrelinha: 1.85; }
+  /* 7 · caderno claro, caneta vermelha */
+  .e7 { --papel: #F7F4EE; --tinta: #C8102E; --decor: #C8102E; --fonte: 'Covered By Your Grace'; --entrelinha: 1.4; }
+  /* 8 · caderno claro, várias cores */
+  .e8 { --papel: #EFE9DC; --tinta: #5A3B22; --decor: #2A2A2A; --c1: #1C7FB6; --c2: #2E8B57; --fonte: 'Kalam'; --entrelinha: 1.7; }
+  /* 9 · planta clara */
+  .e9 { --papel: #F6F8FA; --tinta: #1B4DA0; --decor: #1B4DA0; --guia: rgba(27,77,160,.18); --fonte: 'Share Tech Mono';
+        --entrelinha: 1.9; --ruido: .12; }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 1080px; height: 1920px; position: relative; overflow: hidden; background: var(--papel); color: var(--tinta); }
+
+  /* ---------- papel ---------- */
+  .papel, .ruido, svg.camada { position: absolute; inset: 0; width: 1080px; height: 1920px; }
+  .ruido { opacity: var(--ruido); mix-blend-mode: var(--ruido-modo); pointer-events: none;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='320'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"),
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1080' height='1920'><filter id='m'><feTurbulence type='fractalNoise' baseFrequency='.004' numOctaves='2' seed='7'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%' height='100%' filter='url(%23m)'/></svg>"); }
+  /* grade quadriculada (blueprint e planta clara) */
+  .e1 .papel { background:
+      linear-gradient(rgba(255,255,255,.13) 2px, transparent 2px) 0 0 / 200px 200px,
+      linear-gradient(90deg, rgba(255,255,255,.13) 2px, transparent 2px) 0 0 / 200px 200px,
+      linear-gradient(rgba(255,255,255,.06) 1px, transparent 1px) 0 0 / 40px 40px,
+      linear-gradient(90deg, rgba(255,255,255,.06) 1px, transparent 1px) 0 0 / 40px 40px,
+      radial-gradient(ellipse at 50% 45%, #1450A8 0%, #0D3F8F 55%, #092C68 100%); }
+  .e9 .papel { background:
+      linear-gradient(rgba(27,77,160,.20) 1.5px, transparent 1.5px) 0 0 / 100px 100px,
+      linear-gradient(90deg, rgba(27,77,160,.20) 1.5px, transparent 1.5px) 0 0 / 100px 100px,
+      linear-gradient(rgba(27,77,160,.08) 1px, transparent 1px) 0 0 / 20px 20px,
+      linear-gradient(90deg, rgba(27,77,160,.08) 1px, transparent 1px) 0 0 / 20px 20px; }
+  .e2 .papel { background: radial-gradient(ellipse at 50% 42%, #1E1E1E 0%, #131313 60%, #0B0B0B 100%); }
+  /* caderno pontilhado (tinta preta) */
+  .e3 .papel { background: radial-gradient(circle, rgba(40,30,20,.28) 1.6px, transparent 2.2px) 20px 20px / 45px 45px; }
+  /* caderno pautado (caneta azul): as linhas acompanham a entrelinha do texto (definidas no script) */
+  .e5 .papel { background: var(--pauta, none); }
+
+  /* ---------- áreas livres (imagem única: a área comum às 3 redes) ---------- */
+  .safe { position: absolute; top: 270px; bottom: 450px; left: 195px; right: 195px; display: flex; flex-direction: column; }
+  body.instagram .safe { top: 250px; bottom: 250px; left: 150px; right: 150px; }
+  body.tiktok .safe { top: 150px; bottom: 450px; left: 150px; right: 150px; }
+  body.pinterest-vertical .safe { top: 270px; bottom: 440px; left: 195px; right: 195px; }
+  .topo { height: 80px; flex-shrink: 0; position: relative; }
+  .area { flex: 1; min-height: 0; display: flex; align-items: center; }
+  .rodape { flex-shrink: 0; }
+
+  /* ---------- texto ---------- */
+  .bloco { width: 100%; padding: 0 18px; font-family: var(--fonte), cursive; font-weight: var(--peso);
+           line-height: var(--entrelinha); filter: url(#tinta); text-wrap: balance; }
+  .bloco p + p { margin-top: .35em; }
+  .e7 .bloco { text-transform: uppercase; letter-spacing: .02em; }
+  .e9 .bloco { text-transform: uppercase; letter-spacing: .06em; text-align: center; }
+  .w { display: inline-block; white-space: nowrap; }
+  .w i.b { display: inline-block; width: 0; height: 0; vertical-align: baseline; }
+  /* destaques */
+  .e4 .d { background: linear-gradient(transparent 52%, var(--cor) 52%, var(--cor) 88%, transparent 88%); }
+  .e8 .d1 { color: var(--c1); } .e8 .d2 { color: var(--c2); }
+  .envolve .d { margin: 0 .2em; }
+
+  /* ---------- data no canto ---------- */
+  .data { position: absolute; right: 0; top: 6px; font-family: var(--fonte), cursive; font-size: 34px; color: var(--decor);
+          transform: rotate(-3deg); filter: url(#tinta); opacity: .85; }
+  .e7 .data { text-transform: uppercase; }
+  .e8 .data { color: var(--c1); }
+
+  /* ---------- carimbo (blueprint e planta clara) ---------- */
+  .carimbo { margin-top: 30px; border: 2.5px solid var(--decor); display: grid; grid-template-columns: 1.3fr 1fr 1fr;
+             font-family: 'Share Tech Mono', monospace; color: var(--decor); filter: url(#tinta); }
+  .carimbo div { border: 1.2px solid var(--decor); padding: 8px 12px 9px; font-size: 24px; letter-spacing: .04em; line-height: 1.15; }
+  .carimbo small { display: block; font-size: 15px; opacity: .75; letter-spacing: .12em; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <filter id="tinta" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="1" seed="4" result="t"/>
+    <feDisplacementMap in="SourceGraphic" in2="t" scale="2.2" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</svg>
+<div class="papel"></div>
+<div class="ruido"></div>
+<svg class="camada" id="fundo" viewBox="0 0 1080 1920"></svg>
+<div class="safe">
+  <div class="topo"><div class="data" id="data"></div></div>
+  <div class="area"><div class="bloco" id="texto"></div></div>
+  <div class="rodape" id="rodape"></div>
+</div>
+<svg class="camada" id="frente" viewBox="0 0 1080 1920" style="filter:url(#tinta)"></svg>
+
+<script>
+// ---------- utilidades ----------
+function semente(str) { let h = 1779033703 ^ str.length; for (let i = 0; i < str.length; i++) { h = Math.imul(h ^ str.charCodeAt(i), 3432918353); h = h << 13 | h >>> 19; } return h >>> 0; }
+let rnd = Math.random;
+function aleatorio(s) { return () => { s |= 0; s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+const j = (a) => (rnd() * 2 - 1) * a;                      // tremido de mão
+const NS = 'http://www.w3.org/2000/svg';
+function el(svg, tag, at) { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); svg.appendChild(e); return e; }
+function traco(svg, d, cor, larg, extra = {}) { return el(svg, 'path', { d, fill: 'none', stroke: cor, 'stroke-width': larg, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', ...extra }); }
+
+// linha feita à mão: leve curva e pontas que passam um pouco
+function linha(x1, y1, x2, y2, t = 3) {
+  const mx = (x1 + x2) / 2 + j(t), my = (y1 + y2) / 2 + j(t);
+  return `M${x1 + j(t)},${y1 + j(t)} Q${mx},${my} ${x2 + j(t)},${y2 + j(t)}`;
+}
+// elipse feita à mão: mais de uma volta, raio irregular
+function elipse(cx, cy, rx, ry) {
+  const ini = rnd() * Math.PI * 2, voltas = 1.12 + rnd() * .1, n = 26, pts = [];
+  for (let i = 0; i <= n; i++) { const a = ini + voltas * Math.PI * 2 * i / n, f = 1 + j(.05) + i / n * .06;
+    pts.push([cx + Math.cos(a) * rx * f, cy + Math.sin(a) * ry * f]); }
+  let d = `M${pts[0][0]},${pts[0][1]}`;
+  for (let i = 1; i < pts.length - 1; i++) { const [x, y] = pts[i], [x2, y2] = pts[i + 1]; d += ` Q${x},${y} ${(x + x2) / 2},${(y + y2) / 2}`; }
+  return d;
+}
+// retângulo à mão (cantos passando do ponto)
+function caixa(x1, y1, x2, y2) {
+  return [linha(x1 - 8, y1, x2 + 10, y1 + j(2)), linha(x2, y1 - 8, x2 + j(2), y2 + 10), linha(x2 + 8, y2, x1 - 10, y2 + j(2)), linha(x1, y2 + 8, x1 + j(2), y1 - 10)].join(' ');
+}
+// seta: curva + ponta aberta
+function seta(svg, x1, y1, cx, x2, y2, cor, larg) {   // sai de (x1,y1), contorna por x≈cx e chega em (x2,y2)
+  traco(svg, `M${x1},${y1} C${cx},${y1 + j(6)} ${cx},${y2 + j(6)} ${x2},${y2}`, cor, larg);
+  const a = Math.atan2(j(.12) * Math.abs(x2 - cx), x2 - cx), L = 22;   // chega quase na horizontal
+  traco(svg, `M${x2 - L * Math.cos(a - .45)},${y2 - L * Math.sin(a - .45)} L${x2},${y2} L${x2 - L * Math.cos(a + .45)},${y2 - L * Math.sin(a + .45)}`, cor, larg);
+}
+// cota (linha de medida) com rótulo no meio
+function cota(svg, x1, x2, y, rotulo, cor, fs, fonte) {
+  const g = fs * .42, meio = (x1 + x2) / 2, larg = 2.2;
+  traco(svg, linha(x1, y, meio - g, y, 1), cor, larg);
+  traco(svg, linha(meio + g, y, x2, y, 1), cor, larg);
+  for (const x of [x1, x2]) { traco(svg, linha(x, y - fs * .42, x, y + fs * .16, 1), cor, 1.6);            // linha de chamada
+                              traco(svg, `M${x - 9},${y + 9} L${x + 9},${y - 9}`, cor, 2.4); }                 // tique de arquiteto
+  const t = el(svg, 'text', { x: meio, y: y + fs * .16, 'text-anchor': 'middle', fill: cor, 'font-family': fonte, 'font-size': fs * .5 });
+  t.textContent = rotulo;
+}
+
+// separa o texto em palavras, cada uma com um marcador da linha de base
+function embrulhar(raiz) {
+  const nos = []; const w = document.createTreeWalker(raiz, NodeFilter.SHOW_TEXT); while (w.nextNode()) nos.push(w.currentNode);
+  for (const n of nos) {
+    const frag = document.createDocumentFragment();
+    for (const parte of n.textContent.split(/(\s+)/)) {
+      if (!parte) continue;
+      if (/^\s+$/.test(parte)) { frag.appendChild(document.createTextNode(' ')); continue; }
+      const s = document.createElement('span'); s.className = 'w'; s.innerHTML = '<i class="b"></i>'; s.appendChild(document.createTextNode(parte)); frag.appendChild(s);
+    }
+    n.replaceWith(frag);
+  }
+}
+function linhasDoTexto() {
+  const ws = [...document.querySelectorAll('#texto .w')], ls = [];
+  for (const w of ws) { const r = w.getBoundingClientRect(), base = w.querySelector('i.b').getBoundingClientRect().top;
+    let l = ls.find(l => Math.abs(l.base - base) < 8); if (!l) ls.push(l = { base, esq: r.left, dir: r.right, topo: r.top });
+    l.esq = Math.min(l.esq, r.left); l.dir = Math.max(l.dir, r.right); l.topo = Math.min(l.topo, r.top); }
+  return ls.sort((a, b) => a.base - b.base);
+}
+const caixaDe = (els) => { const rs = els.map(e => e.getBoundingClientRect()); return { esq: Math.min(...rs.map(r => r.left)), dir: Math.max(...rs.map(r => r.right)), topo: Math.min(...rs.map(r => r.top)), base: Math.max(...rs.map(r => r.bottom)) }; };
+
+// ---------- montagem ----------
+const ESTILOS = {
+  1: { escala: 1.00, enfeites: ['guias-letreiro', 'cotas', 'eixo', 'cantos'], carimbo: true },
+  2: { escala: 1.30, enfeites: ['guias', 'elipse1', 'riscos'], data: true, envolve: true },
+  3: { escala: 1.05, enfeites: ['sublinhado'], data: true },
+  4: { escala: 1.15, enfeites: ['sublinhado2'], data: true },
+  5: { escala: 1.20, enfeites: ['pauta', 'sublinhado-duplo'], data: true },
+  6: { escala: 1.08, enfeites: ['guias', 'elipses', 'seta', 'eixo'], data: true, envolve: true },
+  7: { escala: 1.00, enfeites: ['sublinhado', 'caixas'], data: true, envolve: true },
+  8: { escala: 1.00, enfeites: ['caixa1', 'colchete2', 'seta'], data: true, envolve: true },
+  9: { escala: 0.80, enfeites: ['cotas', 'eixo', 'cantos'], carimbo: true },
+};
+
+window.montar = async function (cfg, MAX, MIN, PISO) {
+  const N = cfg.estilo || 1, E = ESTILOS[N];
+  document.body.className = `e${N} ${cfg.plataforma && cfg.plataforma !== 'universal' ? cfg.plataforma : ''}`;
+  rnd = aleatorio(semente((cfg.semente || '') + cfg.texto));
+  const texto = document.getElementById('texto'); texto.innerHTML = cfg.texto;
+  [...texto.querySelectorAll('.d')].forEach((d, i) => { d.classList.add('d' + (i + 1));
+    const n = d.nextSibling, m = n && n.nodeType === 3 && n.textContent.match(/^[,.;:!?…»”"')]+/);
+    if (E.envolve && m) { d.append(m[0]); n.textContent = n.textContent.slice(m[0].length); } });
+  if (E.envolve) document.body.classList.add('envolve');
+  embrulhar(texto);
+  for (const w of texto.querySelectorAll('.w')) w.style.transform = `rotate(${j(.7)}deg) translateY(${j(1.5)}px)`;
+  if (cfg.alinhar) texto.style.textAlign = cfg.alinhar;
+
+  const data = document.getElementById('data');
+  if (E.data && cfg.data && cfg.mostrarData !== false) data.textContent = cfg.data;
+  const rod = document.getElementById('rodape');
+  if (E.carimbo && cfg.carimbo !== false) {
+    rod.innerHTML = `<div class="carimbo">
+      <div><small>FOLHA</small>${cfg.numero || '001'}</div><div><small>REVISÃO</small>${cfg.revisao || 'A'}</div><div><small>ESCALA</small>1:1</div>
+      <div><small>DATA</small>${cfg.data || '—'}</div><div><small>UNIDADE</small>—</div><div><small>DESENHO</small>—</div></div>`;
+  }
+  await document.fonts.ready;
+
+  // letra: começa grande e diminui até caber
+  const area = document.querySelector('.area');
+  let s = MAX; const aplica = v => texto.style.fontSize = (v * E.escala) + 'px';
+  const transborda = () => texto.scrollHeight > area.clientHeight - 30 || texto.scrollWidth > texto.clientWidth + 2;
+  aplica(s); while (transborda() && s > MIN) aplica(--s); while (transborda() && s > PISO) aplica(--s);
+  const fs = s * E.escala, resultado = { fonte: s, cabe: !transborda() };
+
+  // ---------- enfeites ----------
+  const fundo = document.getElementById('fundo'), frente = document.getElementById('frente');
+  const css = getComputedStyle(document.body), decor = css.getPropertyValue('--decor').trim(), guia = css.getPropertyValue('--guia').trim();
+  const fonte = css.getPropertyValue('--fonte').trim();
+  const ls = linhasDoTexto(), bl = caixaDe([...texto.querySelectorAll('.w')]);
+  const safe = document.querySelector('.safe').getBoundingClientRect();
+  const ds = [...texto.querySelectorAll('.d')].map(d => caixaDe([...d.querySelectorAll('.w')]));
+  const tem = k => E.enfeites.includes(k);
+  const cap = fs * .68, larg = Math.max(2.2, fs * .045);
+
+  if (tem('pauta')) {   // linhas do caderno alinhadas com a linha de base do texto
+    const passo = parseFloat(getComputedStyle(texto).lineHeight), base0 = ls[0].base + 6;
+    document.body.style.setProperty('--pauta', `linear-gradient(transparent ${passo - 2}px, rgba(70,100,170,.30) ${passo - 2}px, rgba(70,100,170,.30) ${passo}px) 0 ${base0 % passo}px / 100% ${passo}px`);
+  }
+  if (tem('guias-letreiro')) for (const l of ls) for (const y of [l.base, l.base - cap]) {
+    const x1 = bl.esq - 40 - rnd() * 30, x2 = Math.max(bl.dir, safe.right) + 30 + rnd() * 60;
+    traco(fundo, linha(x1, y, x2, y + j(1), .8), guia, 1.5);
+  }
+  if (tem('guias')) for (const l of ls) traco(fundo, linha(l.esq - 30 - rnd() * 40, l.base + 2, l.dir + 40 + rnd() * 80, l.base + 2 + j(2), 1), guia, 1.6);
+  if (tem('eixo')) { const x = (safe.left + safe.right) / 2; traco(fundo, `M${x},${bl.topo - 120} L${x},${bl.base + 120}`, guia || decor, 1.6, { 'stroke-dasharray': '34 10 6 10' }); }
+  if (tem('cantos')) for (const [x, y] of [[60, 60], [1020, 60], [60, 1860], [1020, 1860]]) {
+    traco(frente, `M${x - 26},${y} L${x + 26},${y} M${x},${y - 26} L${x},${y + 26}`, decor, 2); }
+  if (tem('riscos')) for (let i = 0; i < 3; i++) {   // linhas de construção soltas, de esboço
+    const y = bl.topo - 60 - i * 26 - rnd() * 20; traco(fundo, linha(safe.left - 60 - rnd() * 80, y, safe.right + 40 + rnd() * 90, y - 40 + j(20), 2), guia, 1.4); }
+
+  const D = ds.length ? ds : [];
+  if (tem('cotas')) D.forEach(r => cota(frente, r.esq, r.dir, r.base + fs * (N === 9 ? .06 : .0), '?', decor, fs, fonte));
+  if (tem('elipses')) D.forEach(r => traco(frente, elipse((r.esq + r.dir) / 2, (r.topo + r.base) / 2, (r.dir - r.esq) / 2 + fs * .32, (r.base - r.topo) / 2 + fs * .05), decor, larg * .8));
+  if (tem('elipse1') && D[0]) { const r = D[0]; traco(frente, elipse((r.esq + r.dir) / 2, (r.topo + r.base) / 2, (r.dir - r.esq) / 2 + fs * .3, (r.base - r.topo) / 2 + fs * .02), decor, larg * .8); }
+  const sub = (r, dy, l) => traco(frente, linha(r.esq - 6, r.base + dy, r.dir + 14, r.base + dy + j(3), 2), decor, l);
+  if (tem('sublinhado')) D.forEach(r => sub(r, -fs * .12, larg));
+  if (tem('sublinhado2')) D.forEach(r => sub(r, -fs * .1, larg * .9));
+  if (tem('sublinhado-duplo')) D.forEach(r => { sub(r, -fs * .14, larg * .8); sub(r, -fs * .02, larg * .8); });
+  if (tem('caixas')) D.forEach(r => traco(frente, caixa(r.esq - 14, r.topo + fs * .12, r.dir + 14, r.base - fs * .02), decor, larg * .7));
+  if (tem('caixa1') && D[0]) { const r = D[0]; traco(frente, caixa(r.esq - 14, r.topo + fs * .2, r.dir + 14, r.base - fs * .05), css.getPropertyValue('--c1'), larg * .9); }
+  if (tem('colchete2') && D[1]) { const r = D[1], c = css.getPropertyValue('--c2'), t = r.topo + fs * .2, b = r.base - fs * .05;
+    traco(frente, `M${r.esq + 4},${t} L${r.esq - 10},${t} L${r.esq - 10 + j(2)},${b} L${r.esq + 4},${b}`, c, larg * .9);
+    traco(frente, `M${r.dir - 4},${t} L${r.dir + 10},${t} L${r.dir + 10 + j(2)},${b} L${r.dir - 4},${b}`, c, larg * .9); }
+  if (tem('seta') && D.length > 1) {   // da segunda palavra destacada para a primeira, contornando o texto por fora
+    const a = D[1], b = D[0], folga = fs * .35;
+    const entre = ls.filter(l => l.base > Math.min(a.topo, b.topo) && l.topo < Math.max(a.base, b.base));   // linhas no caminho
+    const dirMax = Math.max(a.dir, b.dir, ...entre.map(l => l.dir)), esqMin = Math.min(a.esq, b.esq, ...entre.map(l => l.esq));
+    const ladoDir = dirMax + folga + 60 < 1080 - 30 || (1080 - dirMax) > esqMin;
+    const xOut = ladoDir ? Math.min(dirMax + folga + 30, 1080 - 40) : Math.max(esqMin - folga - 30, 40);
+    const x1 = ladoDir ? a.dir + folga * .5 : a.esq - folga * .5, x2 = ladoDir ? b.dir + folga * .5 : b.esq - folga * .5;
+    const cx = (xOut - .125 * (x1 + x2)) / .75;   // o ponto mais afastado da curva fica em xOut
+    seta(frente, x1, (a.topo + a.base) / 2, cx, x2, (b.topo + b.base) / 2 + fs * .08, decor, larg * .8);
+  }
+  resultado.linhas = ls.length;
+  return resultado;
+};
+</script>
+</body>
+</html>

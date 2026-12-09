@@ -2,7 +2,7 @@
 
 Modelo para transformar minhas anotações, pensamentos, teorias, filosofias, frases e considerações em posts para o Instagram, o TikTok, o Pinterest e outras redes. Ele segue o mesmo processo dos modelos de **trechos de livros** (`stories-livros`) e de **trechos da Bíblia** (`stories-biblia`).
 
-**Fase atual: 1 · juntar as referências** (78 referências organizadas em 9 estilos, todos com referências; esperando mais referências e os primeiros pensamentos para testar). As referências ficam em [`referencias/`](referencias/), separadas por estilo e subcategoria, com o que aproveitar de cada uma em [`referencias/LEIA.md`](referencias/LEIA.md) e as miniaturas em [`referencias/indice.png`](referencias/indice.png).
+**Fase atual: 2 · rascunhos.** O motor já desenha os 9 estilos. A primeira folha de comparação é [`referencias/historico/rascunhos-v1-forca-e-luta.png`](referencias/historico/rascunhos-v1-forca-e-luta.png): um pensamento curto desenhado nos 9 estilos. Os pensamentos para testar e a revisão de cada um ficam em [`pensamentos.md`](pensamentos.md). A fase 1 (referências) continua aberta: são 78 referências em 9 estilos. As referências ficam em [`referencias/`](referencias/), separadas por estilo e subcategoria, com o que aproveitar de cada uma em [`referencias/LEIA.md`](referencias/LEIA.md) e as miniaturas em [`referencias/indice.png`](referencias/indice.png).
 
 ## O que já vem pronto dos modelos anteriores
 
@@ -18,6 +18,28 @@ Modelo para transformar minhas anotações, pensamentos, teorias, filosofias, fr
 | Texto fiel | livros e Bíblia | Sem mudar as palavras (aqui com revisão de ortografia e gramática: veja as decisões abaixo) |
 | Versões por rede | livros e Bíblia | Sufixos `-1-instagram`, `-2-pinterest-vertical`, `-3-tiktok` |
 | Folha de comparação | Bíblia | Rascunhos lado a lado em uma imagem só, para escolher |
+
+## Motor
+
+```
+node gerar.js pedidos/<post>.json [outro.json …]     # gera o PNG 1080 × 1920 em saida/
+python3 folha.py SAIDA.png "Título" a.png "legenda" b.png "legenda" …   # folha de comparação
+```
+
+O motor é `gerar.js` + `modelo.html` (Node.js + Playwright, como nos outros modelos). Cada post é um pedido em JSON:
+
+| Campo | O que faz |
+|---|---|
+| `texto` | O texto em HTML: um `<p>` por parágrafo. Destaque: `<span class="d">…</span>` (só quando você pedir) |
+| `estilo` | 1 a 9 |
+| `data` | Data do pensamento (ex.: `"14.03.2020"`). Aparece no canto, ou no carimbo nos estilos 1 e 9. `"mostrarData": false` esconde |
+| `numero`, `revisao`, `carimbo` | Só nos estilos 1 e 9: número da folha e revisão do carimbo. `"carimbo": false` tira o carimbo |
+| `etiqueta` | Interna, nunca aparece na imagem |
+| `plataforma` | `universal` (padrão: a área comum às 3 redes), `instagram`, `tiktok` ou `pinterest-vertical` |
+| `alinhar`, `semente` | Alinhamento do texto. A semente muda o "tremido de mão" dos traços sem mudar o resto |
+| `saida` | Caminho do PNG |
+
+Cada estilo tem papel, tinta, fonte manuscrita e enfeites próprios: linhas-guia, cotas, eixo, cantos, pauta, sublinhados, elipses, caixas, colchetes e seta. Todos são desenhados à mão por código, com traço levemente tremido. A letra começa em 96 px e diminui até caber, multiplicada pela escala de cada estilo. O mínimo recomendado é 30 e o piso é 22. Abaixo do piso, o motor avisa para dividir em 2 stories.
 
 ## Como vamos chegar no modelo (o mesmo caminho da Bíblia)
 
@@ -44,4 +66,7 @@ O histórico de cada etapa fica em `referencias/historico/`, como no modelo da B
 
 ## Perguntas em aberto
 
+- [ ] **Quais estilos seguem** depois da folha de rascunhos v1.
+- [ ] **Tamanho da letra:** os outros modelos vão de 50 a 24 px. Aqui o motor vai de 96 a 30 (piso 22), porque os pensamentos costumam ser curtos e a letra manuscrita pede tamanho maior. Confirmar.
+- [ ] **O que fica nos rascunhos:** destaques nas palavras-chave, cotas com "?", data no canto e carimbo foram colocados para mostrar cada estilo. Todos são opcionais.
 - [ ] As que surgirem das referências.
