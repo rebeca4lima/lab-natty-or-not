@@ -17,12 +17,12 @@ Os estilos 1 a 7 são os que você definiu. O **8** eu criei no lote 4, e o **9*
 | **3 · Caderno, tinta preta** | Claro | Preta | `3-caderno-claro-tinta-preta/` | 3A, 3B | 3 |
 | **4 · Caderno, preto com cor** | Claro | Maioria preta, com alguma cor | `4-caderno-claro-preto-e-cor/` | 4A a 4C | 11 |
 | **5 · Caderno, caneta azul** | Claro | Azul, como caneta | `5-caderno-claro-caneta-azul/` | 5A a 5C | 7 |
-| **6 · Caderno, azul e vermelho** | Claro | Azul, com detalhes em caneta Bic vermelha | `6-caderno-claro-azul-e-vermelho/` | — | **0** |
-| **7 · Caderno, caneta vermelha** | Claro | Só caneta vermelha | `7-caderno-claro-caneta-vermelha/` | 7A, 7B | 3 |
+| **6 · Caderno, azul e vermelho** | Claro | Azul, com detalhes em caneta Bic vermelha | `6-caderno-claro-azul-e-vermelho/` | 6A a 6D | 10 |
+| **7 · Caderno, caneta vermelha** | Claro | Só caneta vermelha | `7-caderno-claro-caneta-vermelha/` | 7A, 7B | 4 |
 | **8 · Caderno, várias cores** (novo) | Claro | Várias canetas coloridas, sem uma cor principal | `8-caderno-claro-varias-cores/` | 8A | 1 |
 | **9 · Planta clara** (novo) | Claro (branco, às vezes quadriculado) | Linhas azuis técnicas, como uma planta impressa | `9-planta-clara/` | 9A, 9B | 3 |
 
-A pasta do estilo 6 é criada quando chegar a primeira referência dele.
+Todos os estilos já têm referências.
 
 ## Como eu classifico
 
@@ -217,7 +217,45 @@ Tinta marrom em vez de preta: mais quente e mais antiga.
 
 ## Estilo 6 · Caderno claro, azul e vermelho
 
-Ainda sem referências. As mais próximas são as de preto e vermelho (4A) e a de azul com marca-texto (65).
+Separei pelo **papel do vermelho** no desenho.
+
+### 6A · Vermelho como construção (`6-caderno-claro-azul-e-vermelho/6A-vermelho-como-construcao/`)
+
+O azul é o desenho; o vermelho são as **linhas de construção**: eixos, guias, setas de direção. **É o "pensamento em construção" mais literal de todas as referências:** o texto em azul e o "andaime" do pensamento em vermelho.
+
+| Nº | Arquivo | Linguagem | Apresentação | O que vamos usar |
+|---|---|---|---|---|
+| 77 | [ref-77](6-caderno-claro-azul-e-vermelho/6A-vermelho-como-construcao/ref-77-respingos-bic-azul-linhas-vermelhas.jpg) | Mista | Fotografada (folha com as duas Bic, azul e vermelha) | Estudos de respingos em Bic azul; **eixos, elipses e setas em Bic vermelha** mostrando como cada forma foi construída. Mandada duas vezes (**reforçada**) |
+| 78 | [ref-78](6-caderno-claro-azul-e-vermelho/6A-vermelho-como-construcao/ref-78-trem-azul-linhas-vermelhas.jpg) | À mão | Chapada | Azul em massa (hachura forte) e **riscos vermelhos rápidos e longos** passando do ponto, dando movimento |
+
+### 6B · Hachura em duas canetas (`6-caderno-claro-azul-e-vermelho/6B-hachura-em-duas-canetas/`)
+
+As duas canetas se misturam na sombra e no volume.
+
+| Nº | Arquivo | Linguagem | Apresentação | O que vamos usar |
+|---|---|---|---|---|
+| 70 | [ref-70](6-caderno-claro-azul-e-vermelho/6B-hachura-em-duas-canetas/ref-70-gato-bic-azul-e-vermelha-dia-338.jpg) | À mão | Chapada | Moldura desenhada à mão em azul, fundo hachurado em vermelho, **data e contador à mão: "09.09.2025 · Dia 338"**: ideia de numerar a série de pensamentos |
+| 71 | [ref-71](6-caderno-claro-azul-e-vermelho/6B-hachura-em-duas-canetas/ref-71-rosto-metade-azul-metade-vermelho.jpg) | À mão | Chapada | **Metade azul, metade vermelha**: dois lados de uma mesma ideia (tem uma faixa de propaganda no pé, é só referência) |
+| 72 | [ref-72](6-caderno-claro-azul-e-vermelho/6B-hachura-em-duas-canetas/ref-72-rosto-hachura-azul-e-vermelha.jpg) | Mista | Chapada | Hachura cruzada nas duas cores, **símbolos geométricos** soltos (△ □ ○, pontinhos, linhas com bolinha na ponta, um "+") |
+
+### 6C · Caderno de rua (`6-caderno-claro-azul-e-vermelho/6C-caderno-de-rua/`)
+
+Esboço rápido no caderno, fotografado onde foi feito.
+
+| Nº | Arquivo | Linguagem | Apresentação | O que vamos usar |
+|---|---|---|---|---|
+| 69 | [ref-69](6-caderno-claro-azul-e-vermelho/6C-caderno-de-rua/ref-69-flores-lapis-bicolor-vermelho-e-azul.jpg) | À mão | Fotografada (caderno aberto, a caixa do lápis) | **Lápis bicolor** vermelho e azul: o traço granulado de lápis, não de caneta. Anotações à mão no alto da página |
+| 73 | [ref-73](6-caderno-claro-azul-e-vermelho/6C-caderno-de-rua/ref-73-predios-caderno-na-mesa-azul-e-vermelho.jpg) | Mista | Fotografada (mesa de café ao sol, canetas, xícara) | Hachura em grade nas duas cores, **anotação em preto no canto de cima** (data, onde e como foi feito), com palavra riscada |
+| 75 | [ref-75](6-caderno-claro-azul-e-vermelho/6C-caderno-de-rua/ref-75-casa-e-antenas-caderno-azul-e-vermelho.jpg) | Mista | Fotografada (mesa de café, garrafa e copo) | Mesma artista da 73: desenho pequeno no meio da página, **muito branco em volta**, nota no canto |
+
+### 6D · Rabisco emaranhado (`6-caderno-claro-azul-e-vermelho/6D-rabisco-emaranhado/`)
+
+Linhas soltas e emaranhadas que, juntas, formam a imagem.
+
+| Nº | Arquivo | Linguagem | Apresentação | O que vamos usar |
+|---|---|---|---|---|
+| 68 | [ref-68](6-caderno-claro-azul-e-vermelho/6D-rabisco-emaranhado/ref-68-florenca-rabisco-azul-e-vermelho.jpg) | À mão | Chapada | Rabisco azul-claro no céu e vermelho nos telhados; o emaranhado vira **fundo de textura**: bom para um pensamento confuso que se organiza |
+| 74 | [ref-74](6-caderno-claro-azul-e-vermelho/6D-rabisco-emaranhado/ref-74-retrato-rabisco-azul-e-vermelho.jpg) | À mão | Chapada | Retrato só de rabiscos sobrepostos, vermelho por fora e azul no centro |
 
 ## Estilo 7 · Caderno claro, caneta vermelha
 
@@ -226,6 +264,7 @@ Ainda sem referências. As mais próximas são as de preto e vermelho (4A) e a d
 | Nº | Arquivo | Linguagem | Apresentação | O que vamos usar |
 |---|---|---|---|---|
 | 66 | [ref-66](7-caderno-claro-caneta-vermelha/7A-caneta-vermelha/ref-66-caderno-caneta-vermelha-engenharia.jpg) | Mista | Fotografada (caneta vermelha ao lado) | Texto todo em **caixa alta vermelha** à mão, setas; os desenhos têm um pouco de preto |
+| 76 | [ref-76](7-caderno-claro-caneta-vermelha/7A-caneta-vermelha/ref-76-panorama-caneta-vermelha-na-mao.jpg) | À mão | Fotografada (caderno na mão, caneta vermelha, fundo cinza liso) | Caderno horizontal de duas páginas cheio de desenho em vermelho, papel creme, assinatura e data miúdas nos cantos |
 
 ### 7B · Vermelho sobre foto (`7-caderno-claro-caneta-vermelha/7B-vermelho-sobre-foto/`)
 
@@ -284,6 +323,13 @@ A planta tomada por anotações manuscritas em volta, como um projeto ainda send
 - Lista com **pontilhado** entre rótulo e valor, como na 22.
 - **Conclusão à mão em cor quente**, como na 23.
 
+**Ideias do lote 5:**
+- **Texto em azul, construção em vermelho**, como na 77: eixos, guias e setas vermelhas mostrando como o pensamento foi montado.
+- **Contador da série**, como na 70 ("Dia 338"): "Pensamento nº 12" escrito à mão. É uma numeração, não uma assinatura.
+- **Nota no canto da página** com data e contexto, e uma palavra riscada, como nas 73 e 75.
+- **Dois lados de uma ideia**, metade azul e metade vermelha, como na 71.
+- **Rabisco emaranhado de fundo** que vai se organizando até virar texto, como na 68.
+
 **Ideias do lote 4:**
 - **Palavras-chave empilhadas com pergunta**, como na 31 ("light / void / movement / connection?").
 - **Texto contornando um esboço**, como nas 34, 38 e 53.
@@ -305,6 +351,7 @@ A planta tomada por anotações manuscritas em volta, como um projeto ainda send
 | — | 09/12/2026 | — | Você definiu os 7 estilos; as referências foram reorganizadas por estilo e subcategoria |
 | 4 | 09/12/2026 | 27 a 67 | 41 referências misturadas, enviadas em 3 partes. Criados o **estilo 8** (várias cores), as subcategorias 2B a 2E, 3A, 3B, 4A a 4C, 5A a 5D, 7A e 7B, e a apresentação **sobre foto** |
 | — | 09/12/2026 | — | A planta clara (antiga 5B: 27, 53, 62) virou o **estilo 9**, com 9A técnica e 9B com anotações à mão. No estilo 5, a 5C (colagem) virou 5B e a 5D (marca-texto) virou 5C |
+| 5 | 09/12/2026 | 68 a 78 | Primeiras referências do **estilo 6** (10), divididas em 6A a 6D pelo papel do vermelho, e uma do 7A. A dos respingos veio duas vezes (77, reforçada) |
 
 ## Decisões tiradas das referências
 

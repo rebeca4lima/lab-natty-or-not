@@ -32,6 +32,8 @@ SUBCATEGORIAS = {
     "3A": "3A · Tinta preta", "3B": "3B · Tinta sépia",
     "4A": "4A · Preto e vermelho", "4B": "4B · Preto e amarelo", "4C": "4C · Preto e aquarela / cores",
     "5A": "5A · Caneta azul", "5B": "5B · Azul com colagem", "5C": "5C · Azul com marca-texto",
+    "6A": "6A · Vermelho como construção", "6B": "6B · Hachura em duas canetas",
+    "6C": "6C · Caderno de rua", "6D": "6D · Rabisco emaranhado",
     "7A": "7A · Caneta vermelha", "7B": "7B · Vermelho sobre foto",
     "8A": "8A · Canetas coloridas",
     "9A": "9A · Técnica", "9B": "9B · Com anotações à mão",
