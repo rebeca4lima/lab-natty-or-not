@@ -6,9 +6,9 @@ Cada referência tem um número fixo (`ref-NN`) e fica na pasta do seu **estilo*
 
 Folha com as miniaturas de tudo, já separadas: [indice.png](indice.png)
 
-## Os 8 estilos
+## Os 9 estilos
 
-Os estilos 1 a 7 são os que você definiu. O **8** eu criei no lote 4 (veja abaixo).
+Os estilos 1 a 7 são os que você definiu. O **8** eu criei no lote 4, e o **9** saiu do estilo 5 a seu pedido (era a subcategoria 5B).
 
 | Estilo | Papel | Escrita | Pasta | Subcategorias | Referências |
 |---|---|---|---|---|---|
@@ -16,10 +16,11 @@ Os estilos 1 a 7 são os que você definiu. O **8** eu criei no lote 4 (veja aba
 | **2 · Papel preto** | Preto / grafite | Clara | `2-papel-preto/` | 2A a 2E | 14 |
 | **3 · Caderno, tinta preta** | Claro | Preta | `3-caderno-claro-tinta-preta/` | 3A, 3B | 3 |
 | **4 · Caderno, preto com cor** | Claro | Maioria preta, com alguma cor | `4-caderno-claro-preto-e-cor/` | 4A a 4C | 11 |
-| **5 · Caderno, caneta azul** | Claro | Azul, como caneta | `5-caderno-claro-caneta-azul/` | 5A a 5D | 10 |
+| **5 · Caderno, caneta azul** | Claro | Azul, como caneta | `5-caderno-claro-caneta-azul/` | 5A a 5C | 7 |
 | **6 · Caderno, azul e vermelho** | Claro | Azul, com detalhes em caneta Bic vermelha | `6-caderno-claro-azul-e-vermelho/` | — | **0** |
 | **7 · Caderno, caneta vermelha** | Claro | Só caneta vermelha | `7-caderno-claro-caneta-vermelha/` | 7A, 7B | 3 |
 | **8 · Caderno, várias cores** (novo) | Claro | Várias canetas coloridas, sem uma cor principal | `8-caderno-claro-varias-cores/` | 8A | 1 |
+| **9 · Planta clara** (novo) | Claro (branco, às vezes quadriculado) | Linhas azuis técnicas, como uma planta impressa | `9-planta-clara/` | 9A, 9B | 3 |
 
 A pasta do estilo 6 é criada quando chegar a primeira referência dele.
 
@@ -201,28 +202,18 @@ Tinta marrom em vez de preta: mais quente e mais antiga.
 | 59 | [ref-59](5-caderno-claro-caneta-azul/5A-caneta-azul/ref-59-menina-com-fones-caneta-azul.jpg) | À mão | Chapada | Ilustrações com clima (chuva, noite, lua), molduras redondas e quadradas: combina com pensamento introspectivo |
 | 60 | [ref-60](5-caderno-claro-caneta-azul/5A-caneta-azul/ref-60-cidade-caneta-azul.jpg) | À mão | Chapada | Mesma linha da 59, painéis de tamanhos diferentes |
 
-### 5B · Planta clara: técnica azul no papel claro (`5-caderno-claro-caneta-azul/5B-planta-clara-tecnica/`)
-
-**Subcategoria nova:** é o blueprint ao contrário (papel branco, linhas azuis), como as antigas cópias heliográficas. Não é caneta, mas é azul no papel claro, por isso ficou no 5.
+### 5B · Azul com colagem (`5-caderno-claro-caneta-azul/5B-azul-com-colagem/`)
 
 | Nº | Arquivo | Linguagem | Apresentação | O que vamos usar |
 |---|---|---|---|---|
-| 27 | [ref-27](5-caderno-claro-caneta-azul/5B-planta-clara-tecnica/ref-27-poster-arquitetura-azul-no-papel-claro.jpg) | Técnica | Chapada | Título enorme condensado em marinho e azul vivo, cotas com letra à mão inclinada, carimbo de projeto, ícones em círculos |
-| 53 | [ref-53](5-caderno-claro-caneta-azul/5B-planta-clara-tecnica/ref-53-navio-planta-azul-com-anotacoes.jpg) | Mista | Chapada | Desenho azul com **muita anotação à mão** em volta, linhas-guia e rosa dos ventos (a imagem vem deitada) |
-| 62 | [ref-62](5-caderno-claro-caneta-azul/5B-planta-clara-tecnica/ref-62-garrafa-planta-azul-quadriculado.jpg) | Técnica | Chapada | Papel branco quadriculado, cotas, vistas, carimbo, cantoneiras nos cantos |
+| 57 | [ref-57](5-caderno-claro-caneta-azul/5B-azul-com-colagem/ref-57-recortes-e-texturas-azuis.jpg) | À mão | Chapada | Papel rasgado, texturas de caneta, fita adesiva |
+| 58 | [ref-58](5-caderno-claro-caneta-azul/5B-azul-com-colagem/ref-58-flor-e-fitas-azuis-colagem.jpg) | À mão | Chapada | Fitas listradas e de bolinha, papel costurado e amassado: **pedaços de papel colados onde dá para escrever uma frase** |
 
-### 5C · Azul com colagem (`5-caderno-claro-caneta-azul/5C-azul-com-colagem/`)
-
-| Nº | Arquivo | Linguagem | Apresentação | O que vamos usar |
-|---|---|---|---|---|
-| 57 | [ref-57](5-caderno-claro-caneta-azul/5C-azul-com-colagem/ref-57-recortes-e-texturas-azuis.jpg) | À mão | Chapada | Papel rasgado, texturas de caneta, fita adesiva |
-| 58 | [ref-58](5-caderno-claro-caneta-azul/5C-azul-com-colagem/ref-58-flor-e-fitas-azuis-colagem.jpg) | À mão | Chapada | Fitas listradas e de bolinha, papel costurado e amassado: **pedaços de papel colados onde dá para escrever uma frase** |
-
-### 5D · Azul com marca-texto (`5-caderno-claro-caneta-azul/5D-azul-com-marca-texto/`)
+### 5C · Azul com marca-texto (`5-caderno-claro-caneta-azul/5C-azul-com-marca-texto/`)
 
 | Nº | Arquivo | Linguagem | Apresentação | O que vamos usar |
 |---|---|---|---|---|
-| 65 | [ref-65](5-caderno-claro-caneta-azul/5D-azul-com-marca-texto/ref-65-caderno-caneta-azul-marca-texto-verde.jpg) | Mista | Chapada (caderno aberto) | Caneta azul com **marca-texto verde-água** nas frases importantes (o destaque dos outros modelos, feito à mão), títulos em caixinha, setas |
+| 65 | [ref-65](5-caderno-claro-caneta-azul/5C-azul-com-marca-texto/ref-65-caderno-caneta-azul-marca-texto-verde.jpg) | Mista | Chapada (caderno aberto) | Caneta azul com **marca-texto verde-água** nas frases importantes (o destaque dos outros modelos, feito à mão), títulos em caixinha, setas |
 
 ## Estilo 6 · Caderno claro, azul e vermelho
 
@@ -254,6 +245,27 @@ Criado porque a 64 não tem uma cor principal: mistura azul, marrom, preto e ver
 | Nº | Arquivo | Linguagem | Apresentação | O que vamos usar |
 |---|---|---|---|---|
 | 64 | [ref-64](8-caderno-claro-varias-cores/8A-canetas-coloridas/ref-64-anotacoes-coloridas-ideia-e-pensamento.jpg) | À mão | Fotografada | **A mais próxima do tema de todas:** anotações sobre a própria ideia ("La idea siempre es perfecta", "IDEA → PENSAMIENTO → ACCIÓN → PRESENCIA", "el pensamiento y todo lo que sigue lo hace imperfecto"). Palavras em caixinhas e colchetes, setas, bonequinhos, texto em diagonal |
+
+## Estilo 9 · Planta clara (novo)
+
+O blueprint ao contrário: papel claro com linhas azuis técnicas, como as antigas cópias de planta em papel branco. Era a subcategoria 5B; virou estilo próprio porque não tem cara de caneta, e sim de planta impressa.
+
+### 9A · Técnica (`9-planta-clara/9A-tecnica/`)
+
+Desenho e letra de projeto: cotas, vistas, carimbo.
+
+| Nº | Arquivo | Linguagem | Apresentação | O que vamos usar |
+|---|---|---|---|---|
+| 27 | [ref-27](9-planta-clara/9A-tecnica/ref-27-poster-arquitetura-azul-no-papel-claro.jpg) | Técnica | Chapada | Título enorme condensado em marinho e azul vivo, cotas com letra à mão inclinada, carimbo de projeto, ícones em círculos |
+| 62 | [ref-62](9-planta-clara/9A-tecnica/ref-62-garrafa-planta-azul-quadriculado.jpg) | Técnica | Chapada | Papel branco quadriculado, cotas, vistas, carimbo, cantoneiras nos cantos |
+
+### 9B · Com anotações à mão (`9-planta-clara/9B-com-anotacoes-a-mao/`)
+
+A planta tomada por anotações manuscritas em volta, como um projeto ainda sendo pensado.
+
+| Nº | Arquivo | Linguagem | Apresentação | O que vamos usar |
+|---|---|---|---|---|
+| 53 | [ref-53](9-planta-clara/9B-com-anotacoes-a-mao/ref-53-navio-planta-azul-com-anotacoes.jpg) | Mista | Chapada | Desenho azul com **muita anotação à mão** em volta, linhas-guia e rosa dos ventos (a imagem vem deitada) |
 
 ## Elementos para testar nos rascunhos
 
@@ -292,6 +304,7 @@ Criado porque a 64 não tem uma cor principal: mistura azul, marrom, preto e ver
 | 3 | 09/12/2026 | 22 a 26 | 20 e 21 vieram de novo (reforçadas) |
 | — | 09/12/2026 | — | Você definiu os 7 estilos; as referências foram reorganizadas por estilo e subcategoria |
 | 4 | 09/12/2026 | 27 a 67 | 41 referências misturadas, enviadas em 3 partes. Criados o **estilo 8** (várias cores), as subcategorias 2B a 2E, 3A, 3B, 4A a 4C, 5A a 5D, 7A e 7B, e a apresentação **sobre foto** |
+| — | 09/12/2026 | — | A planta clara (antiga 5B: 27, 53, 62) virou o **estilo 9**, com 9A técnica e 9B com anotações à mão. No estilo 5, a 5C (colagem) virou 5B e a 5D (marca-texto) virou 5C |
 
 ## Decisões tiradas das referências
 

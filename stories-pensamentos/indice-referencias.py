@@ -21,6 +21,7 @@ ESTILOS = {
     "6": "6 · Caderno claro, azul e detalhes em vermelho",
     "7": "7 · Caderno claro, caneta vermelha",
     "8": "8 · Caderno claro, várias canetas coloridas",
+    "9": "9 · Planta clara (papel claro, linhas azuis técnicas)",
 }
 SUBCATEGORIAS = {
     "1A": "1A · Azul royal", "1B": "1B · Azul vivo", "1C": "1C · Azul-noite",
@@ -30,10 +31,10 @@ SUBCATEGORIAS = {
     "2E": "2E · Preto com alguma cor",
     "3A": "3A · Tinta preta", "3B": "3B · Tinta sépia",
     "4A": "4A · Preto e vermelho", "4B": "4B · Preto e amarelo", "4C": "4C · Preto e aquarela / cores",
-    "5A": "5A · Caneta azul", "5B": "5B · Planta clara (técnica azul no papel claro)",
-    "5C": "5C · Azul com colagem", "5D": "5D · Azul com marca-texto",
+    "5A": "5A · Caneta azul", "5B": "5B · Azul com colagem", "5C": "5C · Azul com marca-texto",
     "7A": "7A · Caneta vermelha", "7B": "7B · Vermelho sobre foto",
     "8A": "8A · Canetas coloridas",
+    "9A": "9A · Técnica", "9B": "9B · Com anotações à mão",
 }
 
 LARG = 1600          # largura da folha

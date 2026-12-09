@@ -2,7 +2,7 @@
 
 Modelo para transformar minhas anotações, pensamentos, teorias, filosofias, frases e considerações em posts para o Instagram, o TikTok, o Pinterest e outras redes. Ele segue o mesmo processo dos modelos de **trechos de livros** (`stories-livros`) e de **trechos da Bíblia** (`stories-biblia`).
 
-**Fase atual: 1 · juntar as referências** (67 referências organizadas em 8 estilos; esperando mais referências e os primeiros pensamentos para testar). As referências ficam em [`referencias/`](referencias/), separadas por estilo e subcategoria, com o que aproveitar de cada uma em [`referencias/LEIA.md`](referencias/LEIA.md) e as miniaturas em [`referencias/indice.png`](referencias/indice.png).
+**Fase atual: 1 · juntar as referências** (67 referências organizadas em 9 estilos; esperando mais referências e os primeiros pensamentos para testar). As referências ficam em [`referencias/`](referencias/), separadas por estilo e subcategoria, com o que aproveitar de cada uma em [`referencias/LEIA.md`](referencias/LEIA.md) e as miniaturas em [`referencias/indice.png`](referencias/indice.png).
 
 ## O que já vem pronto dos modelos anteriores
 
@@ -39,7 +39,7 @@ O histórico de cada etapa fica em `referencias/historico/`, como no modelo da B
 | Etiqueta | **Só interna**, nunca na imagem: fica no pedido (`"etiqueta": "pensamento"`, `"teoria"`, `"anotação"`, `"filosofia"`, `"frase"`…) para organizar os posts |
 | Texto longo | O máximo possível em **1 imagem**, como nos outros modelos. Só se não couber com a letra mínima, vira uma **sequência de stories**, pela regra dos outros modelos (corte no fim de um parágrafo ou de uma frase) |
 | Conceito | **Pensamentos em construção:** os textos como anotações num caderno de esboços ou numa prancha de projeto, como esboços de pensamentos ainda sendo desenhados |
-| Estilos | **8 estilos**, cada um vira uma versão do modelo: **1** blueprint tradicional (papel azul, escrita clara) · **2** papel preto, escrita clara · **3** caderno claro, tinta preta · **4** caderno claro, maioria preta com alguma cor · **5** caderno claro, caneta azul · **6** caderno claro, azul com detalhes em caneta Bic vermelha · **7** caderno claro, só caneta vermelha · **8** caderno claro, várias canetas coloridas (criado a partir das referências). Subcategorias e classificação em [`referencias/LEIA.md`](referencias/LEIA.md) |
+| Estilos | **9 estilos**, cada um vira uma versão do modelo: **1** blueprint tradicional (papel azul, escrita clara) · **2** papel preto, escrita clara · **3** caderno claro, tinta preta · **4** caderno claro, maioria preta com alguma cor · **5** caderno claro, caneta azul · **6** caderno claro, azul com detalhes em caneta Bic vermelha · **7** caderno claro, só caneta vermelha · **8** caderno claro, várias canetas coloridas (criado a partir das referências) · **9** planta clara: papel claro com linhas azuis técnicas (era a subcategoria 5B). Subcategorias e classificação em [`referencias/LEIA.md`](referencias/LEIA.md) |
 | Revisão do texto | Diferente dos outros modelos: **corrijo erros de ortografia e de gramática** direto, mudando o mínimo possível. Mudanças para melhorar o entendimento (trocar uma palavra ou frase de posição, por exemplo) eu **sugiro antes** de gerar o story, sem mudar o sentido, e só aplico se você aprovar |
 
 ## Perguntas em aberto
