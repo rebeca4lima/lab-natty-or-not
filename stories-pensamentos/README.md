@@ -2,7 +2,7 @@
 
 Modelo para transformar minhas anotações, pensamentos, teorias, filosofias, frases e considerações em posts para o Instagram, o TikTok, o Pinterest e outras redes. Ele segue o mesmo processo dos modelos de **trechos de livros** (`stories-livros`) e de **trechos da Bíblia** (`stories-biblia`).
 
-**Fase atual: 2 · rascunhos.** O motor já desenha os 9 estilos. Folhas de comparação: [v1](referencias/historico/rascunhos-v1-forca-e-luta.png), um pensamento curto nos 9 estilos, e [v2](referencias/historico/rascunhos-v2-forca-e-luta-desenhos.png), o mesmo pensamento com um desenho em cada estilo que conversa com o texto. Os pensamentos para testar e a revisão de cada um ficam em [`pensamentos.md`](pensamentos.md). A fase 1 (referências) continua aberta: são 78 referências em 9 estilos. As referências ficam em [`referencias/`](referencias/), separadas por estilo e subcategoria, com o que aproveitar de cada uma em [`referencias/LEIA.md`](referencias/LEIA.md) e as miniaturas em [`referencias/indice.png`](referencias/indice.png).
+**Fase atual: 3 · escolha.** Primeiro modelo escolhido: **estilo 1 (blueprint azul) com a letra Caveat, sem desenho** ([comparação](referencias/historico/rascunhos-v2b-estilo-1-letra-do-estilo-2.png), imagem "depois, sem desenho"). O primeiro post já saiu nele: `pedidos/2026-12-09-tamanho-da-forca.json`. O motor desenha os 9 estilos. Folhas de comparação: [v1](referencias/historico/rascunhos-v1-forca-e-luta.png), um pensamento curto nos 9 estilos, e [v2](referencias/historico/rascunhos-v2-forca-e-luta-desenhos.png), o mesmo pensamento com um desenho em cada estilo que conversa com o texto. Os pensamentos para testar e a revisão de cada um ficam em [`pensamentos.md`](pensamentos.md). A fase 1 (referências) continua aberta: são 78 referências em 9 estilos. As referências ficam em [`referencias/`](referencias/), separadas por estilo e subcategoria, com o que aproveitar de cada uma em [`referencias/LEIA.md`](referencias/LEIA.md) e as miniaturas em [`referencias/indice.png`](referencias/indice.png).
 
 ## O que já vem pronto dos modelos anteriores
 
@@ -63,12 +63,13 @@ O histórico de cada etapa fica em `referencias/historico/`, como no modelo da B
 | Texto longo | O máximo possível em **1 imagem**, como nos outros modelos. Só se não couber com a letra mínima, vira uma **sequência de stories**, pela regra dos outros modelos (corte no fim de um parágrafo ou de uma frase) |
 | Conceito | **Pensamentos em construção:** os textos como anotações num caderno de esboços ou numa prancha de projeto, como esboços de pensamentos ainda sendo desenhados |
 | Estilos | **9 estilos**, cada um vira uma versão do modelo: **1** blueprint tradicional (papel azul, escrita clara) · **2** papel preto, escrita clara · **3** caderno claro, tinta preta · **4** caderno claro, maioria preta com alguma cor · **5** caderno claro, caneta azul · **6** caderno claro, azul com detalhes em caneta Bic vermelha · **7** caderno claro, só caneta vermelha · **8** caderno claro, várias canetas coloridas (criado a partir das referências) · **9** planta clara: papel claro com linhas azuis técnicas (era a subcategoria 5B). Subcategorias e classificação em [`referencias/LEIA.md`](referencias/LEIA.md) |
+| Modelo escolhido | **Estilo 1, blueprint azul**, com a letra **Caveat** (a mesma do estilo 2, papel preto), **sem desenho**. Vem com o que aparece na imagem escolhida: linhas-guia de letreiro, eixo tracejado, cruzes nos cantos, cotas com "?" embaixo das palavras destacadas e carimbo com a data original do pensamento. Escolhido em 09/12/2026 |
 | Revisão do texto | Diferente dos outros modelos: **corrijo erros de ortografia e de gramática** direto, mudando o mínimo possível. Mudanças para melhorar o entendimento (trocar uma palavra ou frase de posição, por exemplo) eu **sugiro antes** de gerar o story, sem mudar o sentido, e só aplico se você aprovar |
 
 ## Perguntas em aberto
 
-- [ ] **Quais estilos seguem** depois da folha de rascunhos v1.
+- [x] **Quais estilos seguem:** o estilo 1, com a letra Caveat e sem desenho (09/12/2026). Os outros 8 continuam no motor, caso você queira usá-los depois.
 - [ ] **Tamanho da letra:** os outros modelos vão de 50 a 24 px. Aqui o motor vai de 96 a 30 (piso 22), porque os pensamentos costumam ser curtos e a letra manuscrita pede tamanho maior. Confirmar.
-- [ ] **Desenhos:** quais ficam, se entram em todo post ou só quando combinar com o texto, e se os rótulos com palavras do texto ("força", "luta") ficam.
+- [x] **Desenhos:** o modelo escolhido é sem desenho. Os desenhos continuam disponíveis no pedido (`desenho`), se algum dia você pedir.
 - [ ] **O que fica nos rascunhos:** destaques nas palavras-chave, cotas com "?", data no canto e carimbo foram colocados para mostrar cada estilo. Todos são opcionais.
 - [ ] As que surgirem das referências.

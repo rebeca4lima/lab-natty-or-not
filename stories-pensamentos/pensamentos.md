@@ -40,7 +40,7 @@ Etiquetas são só internas (não aparecem na imagem).
 
 - **Data original:** 14.03.2020
 - **Etiqueta:** frase (sugerida)
-- **Situação:** sem erros, usado nos rascunhos v1
+- **Situação:** sem erros. **Post pronto:** `pedidos/2026-12-09-tamanho-da-forca.json`, no estilo 1 com a letra Caveat e sem desenho
 
 **Original:**
 
