@@ -64,6 +64,7 @@
   .topo { height: 80px; flex-shrink: 0; position: relative; }
   .area { flex: 1; min-height: 0; display: flex; align-items: center; }
   .rodape { flex-shrink: 0; }
+  .ilustra { flex-shrink: 0; height: 0; }   /* espaço reservado para o desenho (altura vem do pedido) */
 
   /* ---------- texto ---------- */
   .bloco { width: 100%; padding: 0 18px; font-family: var(--fonte), cursive; font-weight: var(--peso);
@@ -104,6 +105,7 @@
 <div class="safe">
   <div class="topo"><div class="data" id="data"></div></div>
   <div class="area"><div class="bloco" id="texto"></div></div>
+  <div class="ilustra" id="ilustra"></div>
   <div class="rodape" id="rodape"></div>
 </div>
 <svg class="camada" id="frente" viewBox="0 0 1080 1920" style="filter:url(#tinta)"></svg>
@@ -211,8 +213,12 @@ window.montar = async function (cfg, MAX, MIN, PISO) {
   }
   await document.fonts.ready;
 
+  // desenho: reserva o espaço (em cima ou embaixo do texto) antes de ajustar a letra
+  const area = document.querySelector('.area'), il = document.getElementById('ilustra'), des = cfg.desenho;
+  if (des) { il.style.height = (des.altura || 500) + 'px'; if (des.posicao === 'cima') area.before(il);
+    if (des.respiro !== undefined) il.style[des.posicao === 'cima' ? 'marginBottom' : 'marginTop'] = des.respiro + 'px'; }
+
   // letra: começa grande e diminui até caber
-  const area = document.querySelector('.area');
   let s = MAX; const aplica = v => texto.style.fontSize = (v * E.escala) + 'px';
   const transborda = () => texto.scrollHeight > area.clientHeight - 30 || texto.scrollWidth > texto.clientWidth + 2;
   aplica(s); while (transborda() && s > MIN) aplica(--s); while (transborda() && s > PISO) aplica(--s);
@@ -266,9 +272,18 @@ window.montar = async function (cfg, MAX, MIN, PISO) {
     const cx = (xOut - .125 * (x1 + x2)) / .75;   // o ponto mais afastado da curva fica em xOut
     seta(frente, x1, (a.topo + a.base) / 2, cx, x2, (b.topo + b.base) / 2 + fs * .08, decor, larg * .8);
   }
+  if (des && DESENHOS[des.tipo]) {   // o desenho, encaixado no espaço reservado
+    const r = il.getBoundingClientRect(), [W, H] = DESENHOS[des.tipo].tela || [640, 500], k = Math.min(r.width / W, r.height / H);
+    const g = el(frente, 'g', { transform: `translate(${r.left + (r.width - W * k) / 2},${r.top + (r.height - H * k) / 2}) scale(${k})` });
+    const P = { tinta: css.getPropertyValue('--tinta').trim(), decor, guia, fonte, cor: css.getPropertyValue('--cor').trim(),
+                c1: css.getPropertyValue('--c1').trim(), c2: css.getPropertyValue('--c2').trim(), caixaAlta: N === 7 || N === 9 };
+    DESENHOS[des.tipo](g, P, des.rotulos !== false);
+    resultado.desenho = des.tipo;
+  }
   resultado.linhas = ls.length;
   return resultado;
 };
 </script>
+<script src="desenhos.js"></script>
 </body>
 </html>

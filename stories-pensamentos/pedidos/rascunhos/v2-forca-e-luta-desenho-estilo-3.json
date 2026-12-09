@@ -1,0 +1,13 @@
+{
+ "texto": "<p>Não sabe o tamanho da minha <span class=\"d\">força</span>,</p><p>porque não sabe o tamanho da minha <span class=\"d\">luta</span>.</p>",
+ "estilo": 3,
+ "data": "14.03.2020",
+ "numero": "001",
+ "etiqueta": "frase",
+ "saida": "saida/rascunhos/v2-forca-e-luta-desenho-estilo-3.png",
+ "desenho": {
+  "tipo": "balanca",
+  "posicao": "baixo",
+  "altura": 480
+ }
+}

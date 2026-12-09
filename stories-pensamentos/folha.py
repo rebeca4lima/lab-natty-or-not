@@ -11,6 +11,15 @@ FONTE = "/usr/share/fonts/truetype/dejavu/DejaVuSans{}.ttf"
 FUNDO, TINTA, SUAVE = (24, 26, 30), (240, 236, 228), (165, 165, 175)
 
 
+def quebrar(texto, fonte, largura):
+    linhas, atual = [], ""
+    for p in texto.split(" "):
+        teste = (atual + " " + p).strip()
+        if fonte.getlength(teste) <= largura or not atual: atual = teste
+        else: linhas.append(atual); atual = p
+    return linhas + [atual]
+
+
 def main(args):
     colunas, largura = 3, 400
     while args and args[0].startswith("--"):
@@ -18,9 +27,8 @@ def main(args):
         if opc == "--colunas": colunas = valor
         elif opc == "--largura": largura = valor
     saida, titulo, pares = args[0], args[1], list(zip(args[2::2], args[3::2]))
-    f_tit = ImageFont.truetype(FONTE.format("-Bold"), 34)
     f_leg = ImageFont.truetype(FONTE.format("-Bold"), 22)
-    vao, margem, alt_leg = 26, 40, 46
+    vao, margem = 26, 40
     minis = []
     for arq, leg in pares:
         im = Image.open(arq).convert("RGB")
@@ -28,6 +36,11 @@ def main(args):
     alt_mini = max(m.height for m, _ in minis)
     linhas = (len(minis) + colunas - 1) // colunas
     W = margem * 2 + colunas * largura + (colunas - 1) * vao
+    tam = 34   # o título diminui até caber na largura
+    while ImageFont.truetype(FONTE.format("-Bold"), tam).getlength(titulo) > W - 2 * margem and tam > 16: tam -= 1
+    f_tit = ImageFont.truetype(FONTE.format("-Bold"), tam)
+    minis = [(m, quebrar(leg, f_leg, largura)) for m, leg in minis]   # legenda longa vira 2 linhas
+    alt_leg = 16 + 28 * max(len(l) for _, l in minis)
     H = margem + 70 + linhas * (alt_mini + alt_leg + vao) + margem
     folha = Image.new("RGB", (W, H), FUNDO)
     d = ImageDraw.Draw(folha)
@@ -36,7 +49,7 @@ def main(args):
         x = margem + (i % colunas) * (largura + vao)
         y = margem + 70 + (i // colunas) * (alt_mini + alt_leg + vao)
         folha.paste(m, (x, y))
-        d.text((x, y + m.height + 10), leg, font=f_leg, fill=SUAVE)
+        for k, t in enumerate(leg): d.text((x, y + m.height + 10 + 28 * k), t, font=f_leg, fill=SUAVE)
     folha.save(saida, optimize=True)
     print(saida, folha.size)
 
