@@ -79,7 +79,7 @@
   .transparencia { position: absolute; inset: 0; z-index: 1; transform: scaleX(-1) translateY(.65em); opacity: .03; filter: blur(1.2px); pointer-events: none; }
   .transparencia .colunas { padding: 2.4em 1.9em 0 2.6em; }
   /* marca-texto: riscos com borda irregular, por cima do texto (multiplica) */
-  .marcas { position: absolute; inset: 0; z-index: 3; pointer-events: none; mix-blend-mode: multiply; filter: url(#aspero); }
+  .marcas { position: absolute; inset: 0; z-index: 3; pointer-events: none; mix-blend-mode: multiply; filter: url(#aspero); overflow: hidden; }   /* grifo que passe da borda da página não derruba a camada */
   .traco-margem { position: absolute; background: rgba(122,20,38,.85); border-radius: 999px; }
   .risco { position: absolute; background: var(--mt); border-radius: .18em .32em .26em .2em; }
   .risco::after { content: ""; position: absolute; right: -.05em; top: 8%; bottom: 8%; width: .38em; border-radius: 50%; background: var(--mt-borda); filter: blur(1.5px); }
