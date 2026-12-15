@@ -78,6 +78,7 @@
   .e4 .d { background: linear-gradient(transparent 52%, var(--cor) 52%, var(--cor) 88%, transparent 88%); }
   .e8 .d1 { color: var(--c1); } .e8 .d2 { color: var(--c2); }
   .envolve .d { margin: 0 .2em; }
+  body.sujo .d { margin: 0 .2em 0 .34em; }   /* a letra inclinada pede mais espaço à esquerda do laço */
 
   /* ---------- data no canto ---------- */
   .data { position: absolute; right: 0; top: 6px; font-family: var(--fonte), cursive; font-size: 34px; color: var(--decor);
@@ -197,8 +198,9 @@ window.montar = async function (cfg, MAX, MIN, PISO) {
   const texto = document.getElementById('texto'); texto.innerHTML = cfg.texto;
   [...texto.querySelectorAll('.d')].forEach((d, i) => { d.classList.add('d' + (i + 1));
     const n = d.nextSibling, m = n && n.nodeType === 3 && n.textContent.match(/^[,.;:!?…»”"')]+/);
-    if (E.envolve && m) { d.append(m[0]); n.textContent = n.textContent.slice(m[0].length); } });
-  if (E.envolve) document.body.classList.add('envolve');
+    if ((E.envolve || cfg.sujo) && m) { d.append(m[0]); n.textContent = n.textContent.slice(m[0].length); } });
+  if (E.envolve || cfg.sujo) document.body.classList.add('envolve');
+  if (cfg.sujo) document.body.classList.add('sujo');   // espaço em volta das palavras destacadas
   embrulhar(texto);
   for (const w of texto.querySelectorAll('.w')) w.style.transform = `rotate(${j(.7)}deg) translateY(${j(1.5)}px)`;
   if (cfg.alinhar) texto.style.textAlign = cfg.alinhar;
@@ -252,7 +254,7 @@ window.montar = async function (cfg, MAX, MIN, PISO) {
     const y = bl.topo - 60 - i * 26 - rnd() * 20; traco(fundo, linha(safe.left - 60 - rnd() * 80, y, safe.right + 40 + rnd() * 90, y - 40 + j(20), 2), guia, 1.4); }
 
   const D = ds.length ? ds : [];
-  if (tem('cotas')) D.forEach(r => cota(frente, r.esq, r.dir, r.base + fs * (N === 9 ? .06 : .0), '?', decor, fs, fonte));
+  if (tem('cotas') && !cfg.sujo) D.forEach(r => cota(frente, r.esq, r.dir, r.base + fs * (N === 9 ? .06 : .0), '?', decor, fs, fonte));
   if (tem('elipses')) D.forEach(r => traco(frente, elipse((r.esq + r.dir) / 2, (r.topo + r.base) / 2, (r.dir - r.esq) / 2 + fs * .32, (r.base - r.topo) / 2 + fs * .05), decor, larg * .8));
   if (tem('elipse1') && D[0]) { const r = D[0]; traco(frente, elipse((r.esq + r.dir) / 2, (r.topo + r.base) / 2, (r.dir - r.esq) / 2 + fs * .3, (r.base - r.topo) / 2 + fs * .02), decor, larg * .8); }
   const sub = (r, dy, l) => traco(frente, linha(r.esq - 6, r.base + dy, r.dir + 14, r.base + dy + j(3), 2), decor, l);
@@ -282,10 +284,15 @@ window.montar = async function (cfg, MAX, MIN, PISO) {
     DESENHOS[des.tipo](g, P, des.rotulos !== false);
     resultado.desenho = des.tipo;
   }
+  if (cfg.sujo && window.sujar) {   // esboço sujo (sujo.js): laços, sublinhados, setas, números, miúdos
+    const sj = window.sujar(cfg, { fundo, frente, texto, ls, bl, fs, cap, decor, guia, fonte });
+    if (sj.avisos.length) resultado.avisos = sj.avisos;
+  }
   resultado.linhas = ls.length;
   return resultado;
 };
 </script>
 <script src="desenhos.js"></script>
+<script src="sujo.js"></script>
 </body>
 </html>

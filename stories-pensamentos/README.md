@@ -2,7 +2,7 @@
 
 Modelo para transformar minhas anotações, pensamentos, teorias, filosofias, frases e considerações em posts para o Instagram, o TikTok, o Pinterest e outras redes. Ele segue o mesmo processo dos modelos de **trechos de livros** (`stories-livros`) e de **trechos da Bíblia** (`stories-biblia`).
 
-**Fase atual: 3 · escolha.** Primeiro modelo escolhido: **estilo 1 (blueprint azul) com a letra Caveat, sem desenho** ([comparação](referencias/historico/rascunhos-v2b-estilo-1-letra-do-estilo-2.png), imagem "depois, sem desenho"). O primeiro post já saiu nele: `pedidos/2026-12-09-tamanho-da-forca.json`. O motor desenha os 9 estilos. Folhas de comparação: [v1](referencias/historico/rascunhos-v1-forca-e-luta.png), um pensamento curto nos 9 estilos, e [v2](referencias/historico/rascunhos-v2-forca-e-luta-desenhos.png), o mesmo pensamento com um desenho em cada estilo que conversa com o texto. Os pensamentos para testar e a revisão de cada um ficam em [`pensamentos.md`](pensamentos.md). A fase 1 (referências) continua aberta: são 78 referências em 9 estilos. As referências ficam em [`referencias/`](referencias/), separadas por estilo e subcategoria, com o que aproveitar de cada uma em [`referencias/LEIA.md`](referencias/LEIA.md) e as miniaturas em [`referencias/indice.png`](referencias/indice.png).
+**Fase atual: 3 · escolha.** Primeiro modelo escolhido: **estilo 1 (blueprint azul) com a letra Caveat, sem desenho** ([comparação](referencias/historico/rascunhos-v2b-estilo-1-letra-do-estilo-2.png), imagem "depois, sem desenho"). O primeiro post já saiu nele: `pedidos/2026-12-09-tamanho-da-forca.json`. **Desde 15/12/2026 tudo é feito só pelo motor daqui**, sem o Canva (veja [Canva](#canva-deixado-de-lado)). O motor ganhou o **esboço sujo** (`"sujo": true`), que faz no próprio motor o que antes era testado no Canva. O motor desenha os 9 estilos. Folhas de comparação: [v1](referencias/historico/rascunhos-v1-forca-e-luta.png), um pensamento curto nos 9 estilos, e [v2](referencias/historico/rascunhos-v2-forca-e-luta-desenhos.png), o mesmo pensamento com um desenho em cada estilo que conversa com o texto. Os pensamentos para testar e a revisão de cada um ficam em [`pensamentos.md`](pensamentos.md). A fase 1 (referências) continua aberta: são 78 referências em 9 estilos. As referências ficam em [`referencias/`](referencias/), separadas por estilo e subcategoria, com o que aproveitar de cada uma em [`referencias/LEIA.md`](referencias/LEIA.md) e as miniaturas em [`referencias/indice.png`](referencias/indice.png).
 
 ## O que já vem pronto dos modelos anteriores
 
@@ -30,10 +30,12 @@ O motor é `gerar.js` + `modelo.html` + `desenhos.js` (Node.js + Playwright, com
 
 | Campo | O que faz |
 |---|---|
-| `texto` | O texto em HTML: um `<p>` por parágrafo. Destaque: `<span class="d">…</span>` (só quando você pedir) |
+| `texto` | O texto em HTML: um `<p>` por parágrafo. Destaque: `<span class="d">…</span>` (só quando você pedir). No esboço sujo, o destaque `d` vira palavra circulada, e `<span class="s">…</span>` sublinha. O tipo do sublinhado vai em `data-s`: `duplo` (padrão), `onda`, `leve` ou `seta` (sai do texto e solta faíscas na ponta) |
 | `estilo` | 1 a 9 |
 | `data` | Data do pensamento (ex.: `"14.03.2020"`). Aparece no canto, ou no carimbo nos estilos 1 e 9. `"mostrarData": false` esconde |
 | `numero`, `revisao`, `carimbo` | Só nos estilos 1 e 9: número da folha e revisão do carimbo. `"carimbo": false` tira o carimbo |
+| `sujo` | Opcional. `true` liga o **esboço sujo, sem desenho**: palavras circuladas e sublinhadas, setas entre palavras, números nos parágrafos, cota "?" na margem, setinhas soltas, estrelinhas, cruzes, hachuras, linhas de construção, traços apagados e manchas de borracha. Tudo é posto em volta do texto, sem cobrir nenhuma letra. `{"numeros": false}` tira os números, `{"cota": false}` tira a cota e `{"miudos": 1.5}` aumenta os miúdos (o padrão é 1). Fica em `sujo.js` |
+| `setas` | Opcional, com o `sujo`. Setas tracejadas entre duas palavras do texto, pela margem: `[["emoção", "ação"], ["exercitar", "exercitamos"]]`. `"amor#2"` é a segunda vez que a palavra aparece |
 | `desenho` | Opcional. Um desenho à mão que conversa com o texto: `{"tipo": "arvore", "posicao": "baixo", "altura": 500}`. A posição pode ser `cima` ou `baixo`. `"rotulos": false` tira as palavras do desenho. Tipos prontos: `iceberg`, `arvore`, `balanca`, `broto`, `montanha`, `diamante`, `corrente`, `peso`, `pilar` |
 | `etiqueta` | Interna, nunca aparece na imagem |
 | `plataforma` | `universal` (padrão: a área comum às 3 redes), `instagram`, `tiktok` ou `pinterest-vertical` |
@@ -42,7 +44,9 @@ O motor é `gerar.js` + `modelo.html` + `desenhos.js` (Node.js + Playwright, com
 
 Cada estilo tem papel, tinta, fonte manuscrita e enfeites próprios: linhas-guia, cotas, eixo, cantos, pauta, sublinhados, elipses, caixas, colchetes e seta. Todos são desenhados à mão por código, com traço levemente tremido. A letra começa em 96 px e diminui até caber, multiplicada pela escala de cada estilo. O mínimo recomendado é 30 e o piso é 22. Abaixo do piso, o motor avisa para dividir em 2 stories.
 
-## Canva
+## Canva (deixado de lado)
+
+**Decisão de 15/12/2026:** não criamos mais no Canva. Os posts saem só do motor daqui, porque os resultados ficaram melhores. Fica aqui o registro do que foi testado. O material está em `canva/` e em `referencias/historico/canva-ia-*`.
 
 Dois caminhos testados em 09/12/2026, com o Canva conectado pelo Composio:
 
@@ -55,6 +59,8 @@ Teste do esboço "sujo" (09/12/2026, *Amor é ação*, composição "mapa de ide
 - **A IA errou 4 coisas:** escreveu "algeém" (2 vezes), "algueúm" e "exercitar..". Corrigi na própria imagem, usando letras que já estavam nela (`canva/correcoes/amor-e-acao-v3.py`). O antes e depois está em `referencias/historico/canva-ia-v3-amor-correcoes.png`, e a versão corrigida em `referencias/historico/canva-ia-v3-amor-esboco-sujo.png`. O design no Canva continua com os erros até você aprovar a troca.
 - **Cota:** a IA do Canva tem um limite de gerações. Depois desta, a segunda composição ("página de projeto") falhou com "cota de geração excedida".
 - **Carimbo:** o Canva o pôs embaixo, entre 1680 e 1835 px de altura, na faixa que a barra de resposta do Instagram cobre.
+
+O esboço sujo agora sai do próprio motor (`"sujo": true`), com o texto sempre exato e sem limite de gerações.
 
 ## Como vamos chegar no modelo (o mesmo caminho da Bíblia)
 
@@ -78,6 +84,7 @@ O histórico de cada etapa fica em `referencias/historico/`, como no modelo da B
 | Conceito | **Pensamentos em construção:** os textos como anotações num caderno de esboços ou numa prancha de projeto, como esboços de pensamentos ainda sendo desenhados |
 | Estilos | **9 estilos**, cada um vira uma versão do modelo: **1** blueprint tradicional (papel azul, escrita clara) · **2** papel preto, escrita clara · **3** caderno claro, tinta preta · **4** caderno claro, maioria preta com alguma cor · **5** caderno claro, caneta azul · **6** caderno claro, azul com detalhes em caneta Bic vermelha · **7** caderno claro, só caneta vermelha · **8** caderno claro, várias canetas coloridas (criado a partir das referências) · **9** planta clara: papel claro com linhas azuis técnicas (era a subcategoria 5B). Subcategorias e classificação em [`referencias/LEIA.md`](referencias/LEIA.md) |
 | Modelo escolhido | **Estilo 1, blueprint azul**, com a letra **Caveat** (a mesma do estilo 2, papel preto), **sem desenho**. Vem com o que aparece na imagem escolhida: linhas-guia de letreiro, eixo tracejado, cruzes nos cantos, cotas com "?" embaixo das palavras destacadas e carimbo com a data original do pensamento. Escolhido em 09/12/2026 |
+| Ferramenta | **Só o motor daqui** (`node gerar.js`), sem o Canva. Os resultados do motor ficaram melhores que os da IA do Canva. Decidido em 15/12/2026 |
 | Revisão do texto | Diferente dos outros modelos: **corrijo erros de ortografia e de gramática** direto, mudando o mínimo possível. Mudanças para melhorar o entendimento (trocar uma palavra ou frase de posição, por exemplo) eu **sugiro antes** de gerar o story, sem mudar o sentido, e só aplico se você aprovar |
 
 ## Perguntas em aberto

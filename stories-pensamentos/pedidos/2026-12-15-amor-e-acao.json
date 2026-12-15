@@ -1,0 +1,9 @@
+{
+  "texto": "<p>O <span class=\"d\">amor</span> não é só uma emoção, não é só um sentimento: o amor é uma <span class=\"d\">ação</span>.</p><p>Amar, muito mais que um sentir, é um <span class=\"s\">fazer</span>. É um <span class=\"d\">exercitar</span>. Muitos pensam que amam quando sentem amor dentro de si, mas na verdade amamos quando o exercitamos. Quando <span class=\"s\" data-s=\"leve\">demonstramos</span> amor. Quando a nossa <span class=\"s\" data-s=\"onda\">atitude</span> é de amor.</p><p>Amar é uma capacidade de fazer o bem a alguém, de investir sua vida em alguém. O amor é uma <span class=\"d\">potência</span> que é transformada em <span class=\"d\">energia</span> quando você o <span class=\"s\" data-s=\"seta\">transmite</span>.</p>",
+  "estilo": 1,
+  "numero": "002",
+  "sujo": true,
+  "setas": [["emoção", "ação"], ["exercitar", "exercitamos"]],
+  "etiqueta": "filosofia",
+  "saida": "saida/2026-12-15-amor-e-acao.png"
+}

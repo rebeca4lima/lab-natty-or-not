@@ -37,7 +37,7 @@ Etiquetas são só internas (não aparecem na imagem).
 
 - **Data original:** sem data na captura
 - **Etiqueta:** filosofia (sugerida)
-- **Situação:** revisão aprovada em 09/12/2026 (correções + sugestões 2A a 2D). Gerado no Canva pela IA do Canva, no modelo escolhido (FOLHA 002). Versão "esboço sujo" com 7 desenhos (mapa de ideias), com 4 erros de escrita da IA corrigidos na imagem: `referencias/historico/canva-ia-v3-amor-esboco-sujo.png`
+- **Situação:** revisão aprovada em 09/12/2026 (correções + sugestões 2A a 2D). **Post no motor (15/12/2026):** `pedidos/2026-12-15-amor-e-acao.json`, estilo 1 com a letra Caveat, sem desenho, em **esboço sujo** (FOLHA 002), esperando sua aprovação. Antes foi testado na IA do Canva, que errou 4 palavras (`referencias/historico/canva-ia-v3-amor-esboco-sujo.png`)
 
 **Original:**
 

@@ -1,5 +1,7 @@
 # Descrição-modelo para a IA do Canva
 
+> **Arquivado em 15/12/2026:** não criamos mais no Canva. O esboço sujo agora sai do motor (`"sujo": true` no pedido). Este arquivo fica só como registro.
+
 Usada para gerar os pensamentos pelo próprio Canva (ferramenta *create design* do conector `canva_mcp`, conectado pelo Composio). Troque só o que está entre `<…>`.
 
 Formato pedido: `Instagram Story (vertical 1080x1920)`. Duas composições: **mapa de ideias** (texto no centro, desenhos em volta) e **página de projeto** (texto em cima, cena desenhada embaixo).
