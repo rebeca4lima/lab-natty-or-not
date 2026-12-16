@@ -84,6 +84,7 @@ As cartas na manga combinam: "em 2 stories com traço" faz cada imagem no jeito 
 | "sem traço" / "com traço" | Tira ou põe o traço na margem |
 | "sem caixinha" | Só a foto, sem a referência |
 | "grifo cereja / castanho / vermelho" | Grifo nessa cor |
+| "grife [trecho 1] e [trecho 2] de cores diferentes" | Cada grifo na sua cor: vinho, cereja, castanho, vermelho, **rosa** ou **laranja** (como no app). No pedido: `<span class="mt" data-cor="rosa">` |
 | "em couro" / "em madeira" | Troca o veludo pela superfície pedida |
 | "só até [palavra]" / "começa em [palavra]" | Corto o trecho onde você indicar |
 

@@ -161,6 +161,11 @@
 <script>
 // Gerador pseudoaleatório fixo (o mesmo pedido gera sempre a mesma imagem)
 function rnd(seed) { let s = seed >>> 0 || 1; return () => (s = (s * 1664525 + 1013904223) >>> 0) / 4294967296; }
+const CORES_GRIFO = {
+  vinho: ['rgba(140,20,45,.44)', 'rgba(110,10,35,.5)'], cereja: ['rgba(210,36,70,.40)', 'rgba(180,20,55,.45)'],
+  castanho: ['rgba(168,70,40,.42)', 'rgba(140,52,28,.45)'], vermelho: ['rgba(225,45,45,.38)', 'rgba(195,25,30,.42)'],
+  rosa: ['rgba(236,100,190,.46)', 'rgba(205,60,160,.5)'], laranja: ['rgba(245,160,45,.55)', 'rgba(225,125,20,.55)'],
+};
 const semMarcas = h => h.replace(/ class="(mt-anterior|traco-anterior)"/g, '');
 const senhor = h => h.replace(/\bSENHOR\b/g, '<span class="sc">Senhor</span>').replace(/\bDEUS\b/g, '<span class="sc">Deus</span>');
 
@@ -260,6 +265,7 @@ window.montar = async (cfg, MAX, MIN, PISO) => {
     const rs = mts().flatMap(m => [...m.getClientRects()]);
     const ra = alvos().flatMap(m => [...m.getClientRects()]);
     const rg = grifos().flatMap(m => [...m.getClientRects()]);
+    const cores = [...grifos(), ...grifosAnt()].flatMap(e => [...e.getClientRects()].map(() => e.dataset.cor || ''));   // cor de cada pedaço de grifo
     const rga = grifosAnt().flatMap(e => [...e.getClientRects()]), rta = Object.values(tracosAnt().reduce((acc, e, i) => { const k = e.dataset.g || ('_' + i); (acc[k] = acc[k] || []).push(...e.getClientRects()); return acc; }, {}));   // medidos com a página reta
     const x0 = Math.min(...ra.map(r => r.left)), x1 = Math.max(...ra.map(r => r.right));
     const y0 = Math.min(...ra.map(r => r.top)), y1 = Math.max(...ra.map(r => r.bottom));
@@ -271,7 +277,7 @@ window.montar = async (cfg, MAX, MIN, PISO) => {
     const bx = alvos().map(m => m.getBoundingClientRect());
     const b = { l: Math.min(...bx.map(r => r.left)), r: Math.max(...bx.map(r => r.right)), t: Math.min(...bx.map(r => r.top)), b: Math.max(...bx.map(r => r.bottom)) };
     const loc = r => ({ l: r.left - P.left, t: r.top - P.top, w: r.width, h: r.height });
-    return { rs: [...rg, ...rga].map(loc), rf: rs.map(loc), textoEsq, b,
+    return { rs: [...rg, ...rga].map(loc), cores, rf: rs.map(loc), textoEsq, b,
              tracosAnt: rta.map(rr => rr.map(loc)),
              cabe: b.l >= safe.left - 2 && b.r <= safe.right + 2 && b.t >= safe.top - 2 && b.b <= safe.bottom + 2 };
   };
@@ -307,11 +313,12 @@ window.montar = async (cfg, MAX, MIN, PISO) => {
   const R = rnd([...cfg.texto].reduce((a, c) => a * 31 + c.charCodeAt(0), 7));
   const mk = document.querySelector('.marcas'); mk.innerHTML = '';
   const linhas = [];
-  for (const r of m.rs) { const l = linhas.find(x => Math.abs(x.t - r.t) < r.h * .5 && r.l <= x.r + f * 1.5 && r.l + r.w >= x.l - f * 1.5); if (l) { l.r = Math.max(l.r, r.l + r.w); l.l = Math.min(l.l, r.l); } else linhas.push({ l: r.l, r: r.l + r.w, t: r.t, h: r.h }); }
+  m.rs.forEach((r, i) => { const cor = m.cores[i] || ''; const l = linhas.find(x => x.cor === cor && Math.abs(x.t - r.t) < r.h * .5 && r.l <= x.r + f * 1.5 && r.l + r.w >= x.l - f * 1.5); if (l) { l.r = Math.max(l.r, r.l + r.w); l.l = Math.min(l.l, r.l); } else linhas.push({ l: r.l, r: r.l + r.w, t: r.t, h: r.h, cor }); });
   for (const l of linhas) {
     const d = document.createElement('div'); d.className = 'risco';
     const ex = f * (.08 + R() * .12), al = l.h * .80;
     d.style.cssText = `left:${l.l - f * .1}px;top:${l.t + (l.h - al) * .62}px;width:${l.r - l.l + f * .1 + ex}px;height:${al}px;transform:rotate(${(R() - .5) * .7}deg)`;
+    if (l.cor && CORES_GRIFO[l.cor]) { d.style.setProperty('--mt', CORES_GRIFO[l.cor][0]); d.style.setProperty('--mt-borda', CORES_GRIFO[l.cor][1]); }
     mk.appendChild(d);
   }
 
