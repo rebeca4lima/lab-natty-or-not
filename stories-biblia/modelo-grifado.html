@@ -464,6 +464,11 @@ function desenharCitacao() {
     // testa todos os tamanhos (40 a 28) e escolhe o melhor lugar; letra menor tem uma pequena penalidade
     // padrão: para no primeiro tamanho que cabe; com "etiquetaAcima", testa todos e aceita letra menor para descer
     // letra da caixinha: no máximo 32 (tamanho aprovado), diminuindo até 28 se o veludo não tiver espaço
+    // ponta estimada da seta (ao lado do trecho, no veludo): a caixinha evita lugares de onde a seta cruzaria a página
+    const ytEst = bb0.t + (bb0.b - bb0.t) * (F.setaAltura ?? .32), exEst = bordaDireita(ytEst);
+    const tipEst = isFinite(exEst) ? { x: exEst + (F.setaFolga ?? 46), y: ytEst } : null;
+    const cruzaPagina = r => { if (!tipEst) return false; const a = { x: (r.l + r.r) / 2, y: r.b + 14 };
+      for (let k = 1; k < 12; k++) { const t = k / 12, px = a.x + (tipEst.x - a.x) * t, py = a.y + (tipEst.y - a.y) * t; if (dentro(px, py)) return true; } return false; };
     const todos = F.etiquetaAcima != null || F.tipTopo;
     for (let fs = F.letraCaixinha; fs >= 28 && (todos || !(melhor && melhor.pts < 3000)); fs -= 2) {
       if (!todos) melhor = null;
@@ -481,6 +486,7 @@ function desenharCitacao() {
           if (F.plataforma === 'universal' && naZonaBotoes(r)) pts += 3000;
         } else {
         if (F.etiquetaAcima != null) pts += Math.abs(((T.t + T.b) / 2 - (y + h / 2)) - F.etiquetaAcima) * 1.5;   // caixinha mais alta ou mais baixa
+        if (cruzaPagina(r)) pts += 600;   // seta passaria por cima da Bíblia
         if (F.etiquetaAcima != null) pts += (F.letraCaixinha - fs) * 22;   // prefere letra maior
         }
         if (!melhor || pts < melhor.pts) melhor = { pts, x, y, fs };
