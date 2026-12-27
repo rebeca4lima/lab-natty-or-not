@@ -10,7 +10,7 @@
   /* 1 · blueprint tradicional */
   /* azul: escuro (padrão desde 27/12/2026, mais contraste) · medio · classico (o de antes); escolha com "azul" no pedido */
   .e1 { --az1: #0A2152; --az2: #06173C; --az3: #020B20; --grade: .09; --gradefina: .04;
-        --papel: var(--az2); --tinta: #F3F1EA; --decor: #DCE7FA; --guia: rgba(220,232,255,.22); --fonte: 'Caveat'; --peso: 500;
+        --papel: var(--az2); --tinta: #F3F1EA; --decor: #DCE7FA; --guia: rgba(220,232,255,.22); --fonte: 'Patrick Hand'; --peso: 400;
         --entrelinha: 1.5; --ruido: .30; --ruido-modo: overlay; }
   /* 2 · papel preto, caneta branca */
   .e2 { --papel: #131313; --tinta: #F2EFE8; --decor: #E9E5DC; --guia: rgba(255,255,255,.13); --fonte: 'Caveat'; --peso: 500;
@@ -68,6 +68,7 @@
   .topo { height: 80px; flex-shrink: 0; position: relative; }
   .area { flex: 1; min-height: 0; display: flex; align-items: center; }
   .rodape { flex-shrink: 0; }
+  body.com-imagem .bloco { text-shadow: 0 0 3px var(--papel), 0 0 9px var(--papel), 0 0 18px var(--papel); }   /* halo: o texto se destaca da ilustração */
   #imagens img { position: absolute; mix-blend-mode: screen; transform-origin: center; }   /* preto da imagem some no papel */
   .ilustra { flex-shrink: 0; height: 0; }   /* espaço reservado para o desenho (altura vem do pedido) */
 
@@ -214,6 +215,9 @@ window.montar = async function (cfg, MAX, MIN, PISO) {
   [...texto.querySelectorAll('.d')].forEach((d, i) => { d.classList.add('d' + (i + 1));
     const n = d.nextSibling, m = n && n.nodeType === 3 && n.textContent.match(/^[,.;:!?…»”"')]+/);
     if ((E.envolve || cfg.sujo) && m) { d.append(m[0]); n.textContent = n.textContent.slice(m[0].length); } });
+  if (cfg.sujo) texto.querySelectorAll('.s').forEach(s => {   // a pontuação fica junto do sublinhado (não cai sozinha na outra linha)
+    const n = s.nextSibling, m = n && n.nodeType === 3 && n.textContent.match(/^[,.;:!?…»”"')]+/);
+    if (m) { s.append(m[0]); s.normalize(); n.textContent = n.textContent.slice(m[0].length); } });   // normalize: palavra e vírgula num pedaço só
   if (E.envolve || cfg.sujo) document.body.classList.add('envolve');   // espaço em volta das palavras destacadas
   if (cfg.sujo) document.body.classList.add('sujo');
   if (cfg.azul && cfg.azul !== 'escuro') document.body.classList.add('azul-' + cfg.azul);
@@ -303,6 +307,7 @@ window.montar = async function (cfg, MAX, MIN, PISO) {
     resultado.desenho = des.tipo;
   }
   // imagens prontas (pasta ilustracoes/): "lugar": "fundo" (posição livre, atrás do texto) ou "cima"/"baixo" (no espaço reservado)
+  if ((cfg.imagens || []).length) document.body.classList.add('com-imagem');
   for (const im of cfg.imagens || []) {
     const img = new Image(); img.src = 'ilustracoes/' + im.arquivo;
     try { await img.decode(); } catch (e) { (resultado.avisos ||= []).push(`imagem não abriu: ${im.arquivo}`); continue; }

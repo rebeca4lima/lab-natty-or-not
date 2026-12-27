@@ -1,0 +1,19 @@
+{
+ "estilo": 1,
+ "etiqueta": "reflexão",
+ "sujo": {
+  "miudos": 0.4
+ },
+ "numero": "005 1/2",
+ "texto": "<p>Nos dias de hoje o problema tem sido muito <span class=\"s\" data-s=\"onda\">pior</span> do que não querer agir certo.</p><p>As pessoas simplesmente não <span class=\"s\">sabem</span> como agir de forma correta.</p><p>Não sabem como querer o bem, porque isso nem existe em seu <span class=\"d\">repertório</span>.</p><p>A injustiça virou <span class=\"d\">hábito</span>. “Não sabem agir com retidão” é mais grave do que “não querem”: de tanto praticar o <span class=\"s\" data-s=\"leve\">erro</span>, perderam a noção do que é certo.</p>",
+ "imagens": [
+  {
+   "arquivo": "cerebro-1.jpg",
+   "lugar": "fundo",
+   "largura": 1200,
+   "y": 330,
+   "opacidade": 0.5
+  }
+ ],
+ "saida": "saida/2026-12-27-o-bem-assusta-1.png"
+}

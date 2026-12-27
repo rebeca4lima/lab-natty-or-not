@@ -92,7 +92,7 @@ Etiquetas são só internas (não aparecem na imagem).
 
 - **Data original:** sem data no texto (enviado em 27/12/2026)
 - **Etiqueta:** reflexão (sugerida)
-- **Situação:** correções feitas, sugestões 5A a 5E esperando sua aprovação
+- **Situação:** post no motor (27/12/2026) em **2 stories**: `pedidos/2026-12-27-o-bem-assusta-1.json` (FOLHA 005 1/2, com o cérebro) e `pedidos/2026-12-27-o-bem-assusta-2.json` (FOLHA 005 2/2, com o neurônio), letra Patrick Hand, esperando sua aprovação. Os stories usam só as correções; as sugestões 5A a 5E ainda não foram respondidas
 
 **Original:**
 
