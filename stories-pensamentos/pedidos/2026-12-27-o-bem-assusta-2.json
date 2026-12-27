@@ -5,13 +5,7 @@
   "miudos": 0.4
  },
  "numero": "005 2/2",
- "texto": "<p>Se assustam quando alguém age de forma correta com elas.</p><p>A justiça é estranha, a delicadeza e gentileza é fraqueza, o amor e o cuidado são insuportáveis. Por isso, dão um jeito de se livrar de quem os distribui o quanto antes. Está no seu <span class=\"d\">inconsciente</span>: não conseguem controlar. O cérebro delas não tem <span class=\"d\">repertório</span> para reagir ao bem, quanto mais para praticá-lo. Reagem somente à violência, à arrogância, à devassidão, porque foi isso que aprenderam. Só existe isso em suas mentes; nunca aprenderam o bem. O mal é <span class=\"s\">familiar</span> e confortável, o bem <span class=\"s\" data-s=\"onda\">assusta</span> porque é novo e estranho.</p>",
- "setas": [
-  [
-   "assustam",
-   "assusta"
-  ]
- ],
+ "texto": "<p>Assustam-se quando alguém age de forma correta com elas. A justiça é estranha, a delicadeza e a gentileza são fraqueza, o amor e o cuidado são insuportáveis. Por isso, dão um jeito de se livrar o quanto antes de quem os distribui. Isso está no <span class=\"d\">inconsciente</span> delas: não conseguem controlar.</p><p>O cérebro delas não tem <span class=\"d\">repertório</span> para reagir ao bem, quanto mais para praticá-lo. Reagem somente à violência, à arrogância, à devassidão, porque foi isso que aprenderam. Só existe isso em suas mentes; nunca aprenderam o bem.</p><p>O mal é <span class=\"s\">familiar</span> e confortável, o bem <span class=\"s\" data-s=\"onda\">assusta</span> porque é novo e estranho.</p>",
  "imagens": [
   {
    "arquivo": "neuronio-1.jpg",
@@ -21,5 +15,11 @@
    "opacidade": 0.4
   }
  ],
- "saida": "saida/2026-12-27-o-bem-assusta-2.png"
+ "saida": "saida/2026-12-27-o-bem-assusta-2.png",
+ "setas": [
+  [
+   "Assustam-se",
+   "assusta"
+  ]
+ ]
 }

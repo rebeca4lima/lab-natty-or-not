@@ -37,7 +37,7 @@ Etiquetas são só internas (não aparecem na imagem).
 
 - **Data original:** sem data na captura
 - **Etiqueta:** filosofia (sugerida)
-- **Situação:** revisão aprovada em 09/12/2026 (correções + sugestões 2A a 2D). **Post no motor (15/12/2026):** `pedidos/2026-12-15-amor-e-acao.json`, estilo 1 com a letra Caveat, sem desenho, em **esboço sujo** (FOLHA 002), esperando sua aprovação. Antes foi testado na IA do Canva, que errou 4 palavras (`referencias/historico/canva-ia-v3-amor-esboco-sujo.png`)
+- **Situação:** revisão aprovada em 09/12/2026 (correções + sugestões 2A a 2D). **Post no motor (15/12/2026):** `pedidos/2026-12-15-amor-e-acao.json`, estilo 1, sem desenho, em **esboço sujo** (FOLHA 002). Refeito em 27/12/2026 com a letra Patrick Hand, o azul-marinho e o espaço maior entre parágrafos, e **aprovado** em 27/12/2026. Antes foi testado na IA do Canva, que errou 4 palavras (`referencias/historico/canva-ia-v3-amor-esboco-sujo.png`)
 
 **Original:**
 
@@ -92,7 +92,7 @@ Etiquetas são só internas (não aparecem na imagem).
 
 - **Data original:** sem data no texto (enviado em 27/12/2026)
 - **Etiqueta:** reflexão (sugerida)
-- **Situação:** post no motor (27/12/2026) em **2 stories**: `pedidos/2026-12-27-o-bem-assusta-1.json` (FOLHA 005 1/2, com o cérebro) e `pedidos/2026-12-27-o-bem-assusta-2.json` (FOLHA 005 2/2, com o neurônio), letra Patrick Hand, esperando sua aprovação. Os stories usam só as correções; as sugestões 5A a 5E ainda não foram respondidas
+- **Situação:** **aprovado** em 27/12/2026, com as sugestões 5A a 5E. Post em **2 stories**: `pedidos/2026-12-27-o-bem-assusta-1.json` (FOLHA 005 1/2, com o cérebro) e `pedidos/2026-12-27-o-bem-assusta-2.json` (FOLHA 005 2/2, com o neurônio)
 
 **Original:**
 
@@ -132,7 +132,7 @@ Etiquetas são só internas (não aparecem na imagem).
 >
 > A justiça é estranha, a delicadeza e gentileza é fraqueza, o amor e o cuidado são insuportáveis. Por isso, dão um jeito de se livrar de quem os distribui o quanto antes. Está no seu inconsciente: não conseguem controlar. O cérebro delas não tem repertório para reagir ao bem, quanto mais para praticá-lo. Reagem somente à violência, à arrogância, à devassidão, porque foi isso que aprenderam. Só existe isso em suas mentes; nunca aprenderam o bem. O mal é familiar e confortável, o bem assusta porque é novo e estranho.
 
-**Sugestões (só entram se você aprovar):**
+**Sugestões (todas aprovadas em 27/12/2026):**
 
 - **5A.** "Se assustam" → "Assustam-se". Pela norma culta, a frase não começa com "se". "Se assustam" é comum no Brasil e pode ficar, se você preferir.
 - **5B.** "a delicadeza e gentileza é fraqueza" → "a delicadeza e a gentileza são fraqueza", no mesmo passo de "o amor e o cuidado são insuportáveis". O singular também está certo, porque as duas palavras quase são sinônimas.
@@ -141,3 +141,15 @@ Etiquetas são só internas (não aparecem na imagem).
 - **5E.** Parágrafos: juntar as 3 primeiras frases num parágrafo só, começar um parágrafo novo em "O cérebro delas" e deixar "O mal é familiar e confortável, o bem assusta porque é novo e estranho." sozinha, como fecho. Ficam 5 parágrafos em vez de 6, sem mudar nenhuma palavra.
 
 **Tamanho:** 167 palavras. Cabe em 1 imagem com letra 23 (6 parágrafos) ou 25 (com a 5E), abaixo dos 30 recomendados e acima do piso de 22. Em 2 stories, cortando no fim do 2º parágrafo (com a 5E), fica com letra 39 e 31.
+
+**Versão aprovada:**
+
+> Nos dias de hoje o problema tem sido muito pior do que não querer agir certo. As pessoas simplesmente não sabem como agir de forma correta. Não sabem como querer o bem, porque isso nem existe em seu repertório.
+>
+> A injustiça virou hábito. “Não sabem agir com retidão” é mais grave do que “não querem”: de tanto praticar o erro, perderam a noção do que é certo.
+>
+> Assustam-se quando alguém age de forma correta com elas. A justiça é estranha, a delicadeza e a gentileza são fraqueza, o amor e o cuidado são insuportáveis. Por isso, dão um jeito de se livrar o quanto antes de quem os distribui. Isso está no inconsciente delas: não conseguem controlar.
+>
+> O cérebro delas não tem repertório para reagir ao bem, quanto mais para praticá-lo. Reagem somente à violência, à arrogância, à devassidão, porque foi isso que aprenderam. Só existe isso em suas mentes; nunca aprenderam o bem.
+>
+> O mal é familiar e confortável, o bem assusta porque é novo e estranho.
