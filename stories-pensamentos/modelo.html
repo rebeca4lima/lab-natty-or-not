@@ -68,6 +68,7 @@
   .topo { height: 80px; flex-shrink: 0; position: relative; }
   .area { flex: 1; min-height: 0; display: flex; align-items: center; }
   .rodape { flex-shrink: 0; }
+  #imagens img { position: absolute; mix-blend-mode: screen; transform-origin: center; }   /* preto da imagem some no papel */
   .ilustra { flex-shrink: 0; height: 0; }   /* espaço reservado para o desenho (altura vem do pedido) */
 
   /* ---------- texto ---------- */
@@ -108,6 +109,7 @@
 <div class="papel"></div>
 <div class="ruido"></div>
 <svg class="camada" id="fundo" viewBox="0 0 1080 1920"></svg>
+<div class="camada" id="imagens"></div>
 <div class="safe">
   <div class="topo"><div class="data" id="data"></div></div>
   <div class="area"><div class="bloco" id="texto"></div></div>
@@ -230,7 +232,9 @@ window.montar = async function (cfg, MAX, MIN, PISO) {
   await document.fonts.ready;
 
   // desenho: reserva o espaço (em cima ou embaixo do texto) antes de ajustar a letra
-  const area = document.querySelector('.area'), il = document.getElementById('ilustra'), des = cfg.desenho;
+  const area = document.querySelector('.area'), il = document.getElementById('ilustra');
+  const reserva = (cfg.imagens || []).find(i => i.lugar === 'cima' || i.lugar === 'baixo');
+  const des = cfg.desenho || (reserva && { posicao: reserva.lugar, altura: reserva.altura || 600, respiro: reserva.respiro ?? 30 });
   if (des) { il.style.height = (des.altura || 500) + 'px'; if (des.posicao === 'cima') area.before(il);
     if (des.respiro !== undefined) il.style[des.posicao === 'cima' ? 'marginBottom' : 'marginTop'] = des.respiro + 'px'; }
 
@@ -297,6 +301,18 @@ window.montar = async function (cfg, MAX, MIN, PISO) {
                 c1: css.getPropertyValue('--c1').trim(), c2: css.getPropertyValue('--c2').trim(), caixaAlta: N === 7 || N === 9 };
     DESENHOS[des.tipo](g, P, des.rotulos !== false);
     resultado.desenho = des.tipo;
+  }
+  // imagens prontas (pasta ilustracoes/): "lugar": "fundo" (posição livre, atrás do texto) ou "cima"/"baixo" (no espaço reservado)
+  for (const im of cfg.imagens || []) {
+    const img = new Image(); img.src = 'ilustracoes/' + im.arquivo;
+    try { await img.decode(); } catch (e) { (resultado.avisos ||= []).push(`imagem não abriu: ${im.arquivo}`); continue; }
+    let x, y, w;
+    if (im.lugar === 'cima' || im.lugar === 'baixo') { const r = il.getBoundingClientRect(), k = (im.zoom || 1);
+      w = Math.min(r.width * 1.25, r.height * img.naturalWidth / img.naturalHeight) * k; x = 540 - w / 2 + (im.x || 0);
+      y = r.top + (r.height - w * img.naturalHeight / img.naturalWidth) / 2 + (im.y || 0); }
+    else { w = im.largura || 1000; x = im.x ?? (540 - w / 2); y = im.y ?? (960 - w * img.naturalHeight / img.naturalWidth / 2); }
+    Object.assign(img.style, { left: x + 'px', top: y + 'px', width: w + 'px', opacity: im.opacidade ?? 1, transform: `rotate(${im.girar || 0}deg)` });
+    document.getElementById('imagens').append(img);
   }
   // ilustrações de blueprint (ilustracoes.js): no fundo, atrás do texto, e em volta da página
   const extras = [], PI = { decor, fonte, mono: "'Share Tech Mono', monospace" };
