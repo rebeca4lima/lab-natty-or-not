@@ -2,13 +2,15 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Kalam:wght@300;400&family=Caveat:wght@500&family=Shadows+Into+Light+Two&family=Annie+Use+Your+Telescope&family=Over+the+Rainbow&family=Covered+By+Your+Grace&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Kalam:wght@300;400&family=Caveat:wght@500&family=Shadows+Into+Light+Two&family=Annie+Use+Your+Telescope&family=Over+the+Rainbow&family=Covered+By+Your+Grace&family=Share+Tech+Mono&family=Patrick+Hand&family=Shantell+Sans:wght@400;500&display=swap" rel="stylesheet">
 <style>
   /* ---------- variáveis de cada estilo ---------- */
   :root { --papel: #F4EFE4; --tinta: #1E1B18; --decor: #1E1B18; --guia: rgba(0,0,0,.12); --fonte: 'Kalam'; --peso: 400;
           --entrelinha: 1.6; --ruido: .22; --ruido-modo: multiply; }
   /* 1 · blueprint tradicional */
-  .e1 { --papel: #0D3F8F; --tinta: #F3F1EA; --decor: #DCE7FA; --guia: rgba(220,232,255,.22); --fonte: 'Caveat'; --peso: 500;
+  /* azul: escuro (padrão desde 27/12/2026, mais contraste) · medio · classico (o de antes); escolha com "azul" no pedido */
+  .e1 { --az1: #0A2152; --az2: #06173C; --az3: #020B20; --grade: .09; --gradefina: .04;
+        --papel: var(--az2); --tinta: #F3F1EA; --decor: #DCE7FA; --guia: rgba(220,232,255,.22); --fonte: 'Caveat'; --peso: 500;
         --entrelinha: 1.5; --ruido: .30; --ruido-modo: overlay; }
   /* 2 · papel preto, caneta branca */
   .e2 { --papel: #131313; --tinta: #F2EFE8; --decor: #E9E5DC; --guia: rgba(255,255,255,.13); --fonte: 'Caveat'; --peso: 500;
@@ -40,11 +42,13 @@
       url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1080' height='1920'><filter id='m'><feTurbulence type='fractalNoise' baseFrequency='.004' numOctaves='2' seed='7'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%' height='100%' filter='url(%23m)'/></svg>"); }
   /* grade quadriculada (blueprint e planta clara) */
   .e1 .papel { background:
-      linear-gradient(rgba(255,255,255,.13) 2px, transparent 2px) 0 0 / 200px 200px,
-      linear-gradient(90deg, rgba(255,255,255,.13) 2px, transparent 2px) 0 0 / 200px 200px,
-      linear-gradient(rgba(255,255,255,.06) 1px, transparent 1px) 0 0 / 40px 40px,
-      linear-gradient(90deg, rgba(255,255,255,.06) 1px, transparent 1px) 0 0 / 40px 40px,
-      radial-gradient(ellipse at 50% 45%, #1450A8 0%, #0D3F8F 55%, #092C68 100%); }
+      linear-gradient(rgba(255,255,255,var(--grade)) 2px, transparent 2px) 0 0 / 200px 200px,
+      linear-gradient(90deg, rgba(255,255,255,var(--grade)) 2px, transparent 2px) 0 0 / 200px 200px,
+      linear-gradient(rgba(255,255,255,var(--gradefina)) 1px, transparent 1px) 0 0 / 40px 40px,
+      linear-gradient(90deg, rgba(255,255,255,var(--gradefina)) 1px, transparent 1px) 0 0 / 40px 40px,
+      radial-gradient(ellipse at 50% 45%, var(--az1) 0%, var(--az2) 55%, var(--az3) 100%); }
+  .e1.azul-medio { --az1: #0F2F66; --az2: #0A2350; --az3: #05142F; --grade: .10; --gradefina: .045; }
+  .e1.azul-classico { --az1: #1450A8; --az2: #0D3F8F; --az3: #092C68; --grade: .13; --gradefina: .06; }
   .e9 .papel { background:
       linear-gradient(rgba(27,77,160,.20) 1.5px, transparent 1.5px) 0 0 / 100px 100px,
       linear-gradient(90deg, rgba(27,77,160,.20) 1.5px, transparent 1.5px) 0 0 / 100px 100px,
@@ -69,7 +73,8 @@
   /* ---------- texto ---------- */
   .bloco { width: 100%; padding: 0 18px; font-family: var(--fonte), cursive; font-weight: var(--peso);
            line-height: var(--entrelinha); filter: url(#tinta); text-wrap: balance; }
-  .bloco p + p { margin-top: .35em; }
+  .bloco p + p { margin-top: var(--esp-par, .35em); }
+  .bloco p.frase { margin-top: var(--esp-frase, .25em); }   /* "frases": cada frase começa numa linha nova */
   .e7 .bloco { text-transform: uppercase; letter-spacing: .02em; }
   .e9 .bloco { text-transform: uppercase; letter-spacing: .06em; text-align: center; }
   .w { display: inline-block; white-space: nowrap; }
@@ -195,12 +200,21 @@ window.montar = async function (cfg, MAX, MIN, PISO) {
   const N = cfg.estilo || 1, E = ESTILOS[N];
   document.body.className = `e${N} ${cfg.plataforma && cfg.plataforma !== 'universal' ? cfg.plataforma : ''}`;
   rnd = aleatorio(semente((cfg.semente || '') + cfg.texto));
-  const texto = document.getElementById('texto'); texto.innerHTML = cfg.texto;
+  const texto = document.getElementById('texto');
+  let html = cfg.texto;   // "frases": cada frase do parágrafo começa numa linha nova (as palavras não mudam)
+  if (cfg.frases) html = html.replace(/<p>([\s\S]*?)<\/p>/g, (_, c) => '<p>' + c.replace(/([.!?…](?:<\/span>)?["”»]?)\s+(?=(?:<[^>]+>)*[A-ZÀ-ÖØ-Ý“"«])/g, '$1</p><p class="frase">') + '</p>');
+  texto.innerHTML = html;
+  if (cfg.fonte) { document.body.style.setProperty('--fonte', `'${cfg.fonte}'`); if (cfg.peso) document.body.style.setProperty('--peso', cfg.peso);
+    await document.fonts.load(`${cfg.peso || 400} 60px '${cfg.fonte}'`); }
+  if (cfg.espaco !== undefined) texto.style.setProperty('--esp-par', cfg.espaco + 'em');
+  if (cfg.espacoFrase !== undefined) texto.style.setProperty('--esp-frase', cfg.espacoFrase + 'em');
+  if (cfg.entrelinha) texto.style.lineHeight = cfg.entrelinha;
   [...texto.querySelectorAll('.d')].forEach((d, i) => { d.classList.add('d' + (i + 1));
     const n = d.nextSibling, m = n && n.nodeType === 3 && n.textContent.match(/^[,.;:!?…»”"')]+/);
     if ((E.envolve || cfg.sujo) && m) { d.append(m[0]); n.textContent = n.textContent.slice(m[0].length); } });
-  if (E.envolve || cfg.sujo) document.body.classList.add('envolve');
-  if (cfg.sujo) document.body.classList.add('sujo');   // espaço em volta das palavras destacadas
+  if (E.envolve || cfg.sujo) document.body.classList.add('envolve');   // espaço em volta das palavras destacadas
+  if (cfg.sujo) document.body.classList.add('sujo');
+  if (cfg.azul && cfg.azul !== 'escuro') document.body.classList.add('azul-' + cfg.azul);
   embrulhar(texto);
   for (const w of texto.querySelectorAll('.w')) w.style.transform = `rotate(${j(.7)}deg) translateY(${j(1.5)}px)`;
   if (cfg.alinhar) texto.style.textAlign = cfg.alinhar;
@@ -284,9 +298,17 @@ window.montar = async function (cfg, MAX, MIN, PISO) {
     DESENHOS[des.tipo](g, P, des.rotulos !== false);
     resultado.desenho = des.tipo;
   }
+  // ilustrações de blueprint (ilustracoes.js): no fundo, atrás do texto, e em volta da página
+  const extras = [], PI = { decor, fonte, mono: "'Share Tech Mono', monospace" };
+  if (cfg.fundo) { const f = typeof cfg.fundo === 'string' ? { tipo: cfg.fundo } : cfg.fundo;
+    if (window.FUNDOS[f.tipo]) { const g = el(fundo, 'g', { opacity: f.opacidade ?? .22, filter: 'url(#tinta)' }); window.FUNDOS[f.tipo](g, PI, { bl, fs, ...f }); }
+    else (resultado.avisos ||= []).push(`fundo desconhecido: ${f.tipo}`); }
+  if (cfg.moldura) { const m = typeof cfg.moldura === 'string' ? { tipo: cfg.moldura } : cfg.moldura;
+    if (window.MOLDURAS[m.tipo]) { const g = el(fundo, 'g', { opacity: m.opacidade ?? .7, filter: 'url(#tinta)' }); extras.push(...window.MOLDURAS[m.tipo](g, PI, { bl, fs, ...m })); }
+    else (resultado.avisos ||= []).push(`moldura desconhecida: ${m.tipo}`); }
   if (cfg.sujo && window.sujar) {   // esboço sujo (sujo.js): laços, sublinhados, setas, números, miúdos
-    const sj = window.sujar(cfg, { fundo, frente, texto, ls, bl, fs, cap, decor, guia, fonte });
-    if (sj.avisos.length) resultado.avisos = sj.avisos;
+    const sj = window.sujar(cfg, { fundo, frente, texto, ls, bl, fs, cap, decor, guia, fonte, extras });
+    if (sj.avisos.length) (resultado.avisos ||= []).push(...sj.avisos);
   }
   resultado.linhas = ls.length;
   return resultado;
@@ -294,5 +316,6 @@ window.montar = async function (cfg, MAX, MIN, PISO) {
 </script>
 <script src="desenhos.js"></script>
 <script src="sujo.js"></script>
+<script src="ilustracoes.js"></script>
 </body>
 </html>

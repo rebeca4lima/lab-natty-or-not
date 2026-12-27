@@ -36,6 +36,12 @@ O motor é `gerar.js` + `modelo.html` + `desenhos.js` (Node.js + Playwright, com
 | `numero`, `revisao`, `carimbo` | Só nos estilos 1 e 9: número da folha e revisão do carimbo. `"carimbo": false` tira o carimbo |
 | `sujo` | Opcional. `true` liga o **esboço sujo, sem desenho**: palavras circuladas e sublinhadas, setas entre palavras, números nos parágrafos, cota "?" na margem, setinhas soltas, estrelinhas, cruzes, hachuras, linhas de construção, traços apagados e manchas de borracha. Tudo é posto em volta do texto, sem cobrir nenhuma letra. `{"numeros": false}` tira os números, `{"cota": false}` tira a cota e `{"miudos": 1.5}` aumenta os miúdos (o padrão é 1). Fica em `sujo.js` |
 | `setas` | Opcional, com o `sujo`. Setas tracejadas entre duas palavras do texto, pela margem: `[["emoção", "ação"], ["exercitar", "exercitamos"]]`. `"amor#2"` é a segunda vez que a palavra aparece |
+| `fonte` | Opcional. Troca a letra, por exemplo `"Patrick Hand"`, `"Kalam"`, `"Architects Daughter"` ou `"Shantell Sans"`. `peso` muda a grossura (400, 500). Sem ela, vale a letra do estilo (Caveat no estilo 1) |
+| `espaco` | Opcional. Espaço entre os parágrafos, em tamanhos de letra (o de hoje é `0.35`; `0.9` separa bem mais) |
+| `frases` | Opcional. `true` começa cada frase numa linha nova, sem mudar nenhuma palavra. `espacoFrase` dá o espaço entre elas (padrão `0.25`) |
+| `azul` | Opcional, no estilo 1. `escuro` (padrão desde 27/12/2026, azul-marinho, o branco aparece mais), `medio` ou `classico` (o azul de antes) |
+| `fundo` | Opcional. Desenho técnico grande e apagado atrás do texto: `"coracao"` (coração traçado como peça, com eixos, raios e cota "?"). `{"tipo": "coracao", "opacidade": 0.3}` deixa mais forte (padrão 0.22). Fica em `ilustracoes.js` |
+| `moldura` | Opcional. Desenhos em volta da página, fora do texto: `"instrumentos"` (régua, compasso, esquadro e transferidor). Os miúdos do esboço sujo desviam deles |
 | `desenho` | Opcional. Um desenho à mão que conversa com o texto: `{"tipo": "arvore", "posicao": "baixo", "altura": 500}`. A posição pode ser `cima` ou `baixo`. `"rotulos": false` tira as palavras do desenho. Tipos prontos: `iceberg`, `arvore`, `balanca`, `broto`, `montanha`, `diamante`, `corrente`, `peso`, `pilar` |
 | `etiqueta` | Interna, nunca aparece na imagem |
 | `plataforma` | `universal` (padrão: a área comum às 3 redes), `instagram`, `tiktok` ou `pinterest-vertical` |

@@ -34,6 +34,7 @@ window.sujar = function (cfg, C) {
   palavras.forEach(p => ocupado.push([p.esq - 8, p.topo - 8, p.dir + 8, p.fundo + 10]));
   const rod = document.getElementById('rodape').getBoundingClientRect();
   if (rod.height) ocupado.push([rod.left - 20, rod.top - 20, rod.right + 20, rod.bottom + 20]);
+  (C.extras || []).forEach(r => ocupado.push(r));   // ilustrações em volta da página
 
   // ---------- laço feito à mão (entre elipse e retângulo, para abraçar palavras compridas) ----------
   function laco(cx, cy, a, b, n = 2.6, voltas = 1.14) {
@@ -118,7 +119,8 @@ window.sujar = function (cfg, C) {
   });
 
   // ---------- números dos parágrafos, com setinha ----------
-  const pars = [...texto.querySelectorAll('p')].map(p => { const ls = [...p.querySelectorAll('.w')].map(w => daPalavra(w).li); return [Math.min(...ls), Math.max(...ls)]; });
+  const blocos = []; texto.querySelectorAll('p').forEach(p => p.classList.contains('frase') && blocos.length ? blocos[blocos.length - 1].push(p) : blocos.push([p]));
+  const pars = blocos.map(ps => { const ls = ps.flatMap(p => [...p.querySelectorAll('.w')].map(w => daPalavra(w).li)); return [Math.min(...ls), Math.max(...ls)]; });
   if (op.numeros !== false && pars.length > 1) pars.forEach(([i0], k) => {
     const l = L[i0], r = fs * .46, cx = bl.esq - fs * 1.75, cy = (l.gTopo + l.base) / 2 + fs * .05;
     duas(frente, () => laco(cx, cy, r, r * .94, 2.2, 1.18), decor, lg * .8);
