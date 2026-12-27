@@ -85,3 +85,59 @@ Etiquetas são só internas (não aparecem na imagem).
 > Ser feliz apesar das suas experiências negativas é o verdadeiro desafio!
 >
 > Se você depender de experiências positivas pra se sentir feliz, pode ser que nunca seja uma pessoa feliz, e sim alguém circunstancialmente feliz. Mas se você for feliz apesar de qualquer circunstância negativa, então nunca ficará triste.
+
+---
+
+## 5 · O bem assusta
+
+- **Data original:** sem data no texto (enviado em 27/12/2026)
+- **Etiqueta:** reflexão (sugerida)
+- **Situação:** correções feitas, sugestões 5A a 5E esperando sua aprovação
+
+**Original:**
+
+> Nós dias de hoje o problema tem sido muito pior do que não querer agir certo
+>
+> As pessoas simplesmente não sabem como agir de forma correta
+>
+> Não sabem como querer o bem, porque isso nem existe em seu repertório
+>
+> A injustiça virou hábito. "Não sabem agir com retidão" é mais grave do que "não querem": de tanto praticar o erro, perderam a noção do que é certo
+>
+> Se assustam quando alguém age de forma correta com elas
+>
+> A justiça é estranha, a delicadeza e gentileza é fraqueza, o amor é o cuidado é insuportável por isso dão um jeito de se livrar de quem o distribui o quanto antes, está no seu inconsciente, não conseguem controlar. o cérebro delas não tem repertório para reagir ao bem, quanto mais para pratica-lo. Reagem somente a violência, a arrogância  a devassidão, porque foi isso que aprenderam, só existe isso em suas mentes, nunca aprenderam o bem. O mal é familiar e confortável, o bem  assusta porque é novo e estranho.
+
+
+**Correções feitas (ortografia e gramática):**
+
+- "Nós dias de hoje" → "**Nos** dias de hoje"
+- "o amor **é** o cuidado **é** insuportável" → "o amor **e** o cuidado **são insuportáveis**" e "quem **o** distribui" → "quem **os** distribui" ("e" de soma; plural porque são duas coisas)
+- "pratica-lo" → "prati**cá**-lo"
+- "Reagem somente **a** violência, **a** arrogância  **a** devassidão" → "Reagem somente **à** violência, **à** arrogância, **à** devassidão" (crase: reagir a + a violência; a vírgula que faltava)
+- "o cérebro delas" → "**O** cérebro delas" (começo de frase)
+- Pontuação: ponto final nas frases que não tinham; frases emendadas com vírgula separadas por ponto, dois-pontos ou ponto e vírgula; aspas curvas; espaços duplos tirados
+
+**Versão corrigida:**
+
+> Nos dias de hoje o problema tem sido muito pior do que não querer agir certo.
+>
+> As pessoas simplesmente não sabem como agir de forma correta.
+>
+> Não sabem como querer o bem, porque isso nem existe em seu repertório.
+>
+> A injustiça virou hábito. “Não sabem agir com retidão” é mais grave do que “não querem”: de tanto praticar o erro, perderam a noção do que é certo.
+>
+> Se assustam quando alguém age de forma correta com elas.
+>
+> A justiça é estranha, a delicadeza e gentileza é fraqueza, o amor e o cuidado são insuportáveis. Por isso, dão um jeito de se livrar de quem os distribui o quanto antes. Está no seu inconsciente: não conseguem controlar. O cérebro delas não tem repertório para reagir ao bem, quanto mais para praticá-lo. Reagem somente à violência, à arrogância, à devassidão, porque foi isso que aprenderam. Só existe isso em suas mentes; nunca aprenderam o bem. O mal é familiar e confortável, o bem assusta porque é novo e estranho.
+
+**Sugestões (só entram se você aprovar):**
+
+- **5A.** "Se assustam" → "Assustam-se". Pela norma culta, a frase não começa com "se". "Se assustam" é comum no Brasil e pode ficar, se você preferir.
+- **5B.** "a delicadeza e gentileza é fraqueza" → "a delicadeza e a gentileza são fraqueza", no mesmo passo de "o amor e o cuidado são insuportáveis". O singular também está certo, porque as duas palavras quase são sinônimas.
+- **5C.** "dão um jeito de se livrar de quem os distribui o quanto antes" → "dão um jeito de se livrar o quanto antes de quem os distribui", com "o quanto antes" perto de "se livrar", que é o que ele explica.
+- **5D.** "Está no seu inconsciente" → "Isso está no inconsciente delas". "Seu" pode ser lido como o inconsciente de quem distribui o amor.
+- **5E.** Parágrafos: juntar as 3 primeiras frases num parágrafo só, começar um parágrafo novo em "O cérebro delas" e deixar "O mal é familiar e confortável, o bem assusta porque é novo e estranho." sozinha, como fecho. Ficam 5 parágrafos em vez de 6, sem mudar nenhuma palavra.
+
+**Tamanho:** 167 palavras. Cabe em 1 imagem com letra 23 (6 parágrafos) ou 25 (com a 5E), abaixo dos 30 recomendados e acima do piso de 22. Em 2 stories, cortando no fim do 2º parágrafo (com a 5E), fica com letra 39 e 31.
