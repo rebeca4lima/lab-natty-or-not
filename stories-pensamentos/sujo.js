@@ -5,6 +5,7 @@
 //   <span class="d">palavra</span>   palavra circulada (laço passado duas vezes)
 //   <span class="s">palavra</span>   palavra sublinhada. Tipo em data-s: "duplo" (padrão), "onda", "leve" ou "seta"
 //                                     ("seta" estica o sublinhado para fora do texto e solta faíscas na ponta)
+//   data-cor="vermelho" (em .d ou .s)  a marca sai em vermelho brilhando, como os caminhos das ilustrações
 // No pedido:
 //   "setas": [["de", "para"], ...]   setas entre duas palavras do texto, pela margem. "amor#2" = a 2ª vez que "amor" aparece
 //   "sujo": { "numeros": false, "cota": false, "miudos": 1 }   desliga os números dos parágrafos ou a cota "?" da margem;
@@ -18,6 +19,10 @@ window.sujar = function (cfg, C) {
   const L = C.ls.map(l => ({ ...l, gTopo: l.base - cap * 1.05, gBase: l.base + fs * .2 }));
   const naLinha = base => L.reduce((m, l, i) => Math.abs(l.base - base) < Math.abs(L[m].base - base) ? i : m, 0);
   const norm = s => s.normalize('NFC').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+  const CORES = { vermelho: '#FF7A5C' }, BRILHO = { vermelho: '#FF3B1F' };
+  const corDe = sp => CORES[sp.dataset.cor] || sp.dataset.cor || decor;
+  const brilha = (sp, n0) => { const b = BRILHO[sp.dataset.cor]; if (!b) return;   // brilho só nas marcas que acabaram de ser feitas
+    [...frente.childNodes].slice(n0).forEach(e => e.style.filter = `drop-shadow(0 0 ${fs * .12}px ${b}) drop-shadow(0 0 ${fs * .3}px ${b}88)`); };
   const palavras = [...texto.querySelectorAll('.w')].map(w => {
     const tn = [...w.childNodes].find(n => n.nodeType === 3), s = tn.textContent;
     const m = s.match(/^([«“"'(¿¡]*)(.*?)([,.;:!?…»”"')]*)$/u), r = document.createRange();
@@ -56,15 +61,17 @@ window.sujar = function (cfg, C) {
     k.esq = Math.min(...rs.map(r => r.left)); k.dir = Math.max(...rs.map(r => r.right));
     const hw = (k.dir - k.esq) / 2, hh = (k.fundo - k.topo) / 2, cx = (k.esq + k.dir) / 2, cy = (k.topo + k.fundo) / 2;
     const b = hh + fs * .26, n = 2.7, a = Math.max(hw / (1 - (hh / b) ** n) ** (1 / n), hw + fs * .08);
-    traco(frente, laco(cx, cy, a, b, n), decor, lg);
-    traco(frente, laco(cx + j(1.5), cy + j(1.5), a * 1.025, b * 1.08, n), decor, lg * .55, { opacity: .55 });
+    const cor = corDe(sp), n1 = frente.childNodes.length;
+    traco(frente, laco(cx, cy, a, b, n), cor, lg);
+    traco(frente, laco(cx + j(1.5), cy + j(1.5), a * 1.025, b * 1.08, n), cor, lg * .55, { opacity: .55 });
+    brilha(sp, n1);
     const m = { esq: cx - a * 1.025, dir: cx + a * 1.025, topo: cy - b * 1.08, fundo: cy + b * 1.08, cx, cy, li: k.li };
     ps.forEach(p => marca.set(p, m));
   }));
 
   // ---------- palavras sublinhadas ----------
   texto.querySelectorAll('.s').forEach(sp => grupos(sp).forEach(ps => {
-    const k = juntar(ps), tipo = sp.dataset.s || 'duplo', y = k.base + fs * .15, x1 = k.esq - 4, x2 = k.dir + 6;
+    const k = juntar(ps), tipo = sp.dataset.s || 'duplo', y = k.base + fs * .15, x1 = k.esq - 4, x2 = k.dir + 6, decor = corDe(sp), n1 = frente.childNodes.length;
     if (tipo === 'duplo') { traco(frente, linha(x1, y, x2, y + j(2), 1.5), decor, lg * .85); traco(frente, linha(x1 + 8, y + fs * .12, x2 - 2, y + fs * .12 + j(2), 1.5), decor, lg * .7); }
     else if (tipo === 'onda') { const amp = fs * .055, passo = fs * .3; let d = `M${x1},${y}`;
       for (let x = x1, s = 1; x < x2; x += passo, s = -s) d += ` Q${x + passo / 2},${y + s * amp * 2 + j(1)} ${Math.min(x + passo, x2)},${y + j(.8)}`;
@@ -77,6 +84,7 @@ window.sujar = function (cfg, C) {
       for (const ang of [-.75, 0, .75]) { const r1 = fs * .3, r2 = fs * .62, a = ang + j(.12);
         traco(frente, linha(xf + Math.cos(a) * r1, y - fs * .05 + Math.sin(a) * r1, xf + Math.cos(a) * r2, y - fs * .05 + Math.sin(a) * r2, 1), decor, lg * .6); }
     }
+    brilha(sp, n1);
     ps.forEach(p => marca.has(p) || marca.set(p, { esq: p.esq, dir: p.dir, topo: p.topo, fundo: y + fs * .2, cx: (p.esq + p.dir) / 2, cy: (p.topo + p.fundo) / 2, li: p.li }));
   }));
 

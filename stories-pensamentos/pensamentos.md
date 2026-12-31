@@ -153,3 +153,47 @@ Etiquetas são só internas (não aparecem na imagem).
 > O cérebro delas não tem repertório para reagir ao bem, quanto mais para praticá-lo. Reagem somente à violência, à arrogância, à devassidão, porque foi isso que aprenderam. Só existe isso em suas mentes; nunca aprenderam o bem.
 >
 > O mal é familiar e confortável, o bem assusta porque é novo e estranho.
+
+## 6 · Conexão com a fonte
+
+- **Data original:** sem data no texto (enviado em 31/12/2026)
+- **Etiqueta:** fé (sugerida)
+- **Imagem:** feita pela autora em outra IA e limpa para o nosso estilo (`ilustracoes/conexao-*.jpg`)
+- **Situação:** **aguardando aprovação**. Post em **2 stories**: `pedidos/2026-12-31-conexao-1.json` (FOLHA 006 1/2, o pensamento, com a cena conectada) e `pedidos/2026-12-31-conexao-2.json` (FOLHA 006 2/2, a citação bíblica, com o homem desconectado)
+
+**Original:**
+
+> As palavras só terão resultados e poder na sua boca se você tiver conexão com aquele que as falou, se não passaram de palavras ao vento.
+> A maior prova de poder e maturidade que alguém pode dar é o amor.
+> Sem amor até o resultado é inútil.
+> “Ainda que eu falasse as línguas dos homens e dos anjos e não tivesse amor, seria como o metal que soa ou como o sino que tine. E ainda que tivesse o dom de profecia, e conhecesse todos os mistérios e toda a ciência, e ainda que tivesse toda a fé, de maneira tal que transportasse os montes, e não tivesse amor, nada seria. O amor nunca falha; mas, havendo profecias, serão aniquiladas; havendo línguas, cessarão; havendo ciência, desaparecerá;”
+> “Mas, quando vier o que é perfeito, então, o que o é em parte será aniquilado.”
+> 1Coríntios 13:1-2, 10 ARC
+
+**Correções feitas (ortografia e gramática):**
+
+- "as falou, **se não passaram** de palavras ao vento" → "as falou; **senão, não passarão** de palavras ao vento". "Senão" junto quer dizer "caso contrário". "Passarão" fica no futuro, como "terão". O "não" que entrou é o da expressão "não passar de" (= ser só isso). Sem ele, "passar de" quer dizer "ir além de", o contrário
+- "Sem amor até o resultado" → "Sem amor**,** até o resultado"
+- Referência: "1Coríntios 13:1-2, 10 ARC" → "1 Coríntios 13:1-2, **8**, 10 (ARC)". O trecho "O amor nunca falha…" é o versículo 8. Também tirei caracteres invisíveis que vieram na cópia
+- O texto bíblico ficou **exatamente** como você colou. Algumas edições da ARC trazem "caridade" no lugar de "amor"; mantive "amor", como você mandou
+
+**Versão corrigida (a que está nos stories):**
+
+> As palavras só terão resultados e poder na sua boca se você tiver conexão com aquele que as falou; senão, não passarão de palavras ao vento.
+>
+> A maior prova de poder e maturidade que alguém pode dar é o amor.
+>
+> Sem amor, até o resultado é inútil.
+>
+> “Ainda que eu falasse as línguas dos homens e dos anjos e não tivesse amor, seria como o metal que soa ou como o sino que tine. E ainda que tivesse o dom de profecia, e conhecesse todos os mistérios e toda a ciência, e ainda que tivesse toda a fé, de maneira tal que transportasse os montes, e não tivesse amor, nada seria. O amor nunca falha; mas, havendo profecias, serão aniquiladas; havendo línguas, cessarão; havendo ciência, desaparecerá;”
+>
+> “Mas, quando vier o que é perfeito, então, o que o é em parte será aniquilado.”
+>
+> 1 Coríntios 13:1-2, 8, 10 (ARC)
+
+**Sugestões (aguardando aprovação):**
+
+- **6A.** "desaparecerá;”" → "desaparecerá…”". O versículo 8 continua depois do ";", e as reticências mostram que a citação foi cortada ali.
+- **6B.** "aquele que as falou" → "**A**quele que as falou", com A maiúsculo, para ficar claro que é Deus.
+
+**Tamanho:** 149 palavras. O pensamento (3 parágrafos) e a citação não cabem juntos com a letra mínima de 30. Em 2 stories: o pensamento fica com letra 32 e a citação com 31.

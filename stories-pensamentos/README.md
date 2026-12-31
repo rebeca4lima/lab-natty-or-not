@@ -30,7 +30,7 @@ O motor é `gerar.js` + `modelo.html` + `desenhos.js` (Node.js + Playwright, com
 
 | Campo | O que faz |
 |---|---|
-| `texto` | O texto em HTML: um `<p>` por parágrafo. Destaque: `<span class="d">…</span>` (só quando você pedir). No esboço sujo, o destaque `d` vira palavra circulada, e `<span class="s">…</span>` sublinha. O tipo do sublinhado vai em `data-s`: `duplo` (padrão), `onda`, `leve` ou `seta` (sai do texto e solta faíscas na ponta) |
+| `texto` | O texto em HTML: um `<p>` por parágrafo. Destaque: `<span class="d">…</span>` (só quando você pedir). No esboço sujo, o destaque `d` vira palavra circulada, e `<span class="s">…</span>` sublinha. O tipo do sublinhado vai em `data-s`: `duplo` (padrão), `onda`, `leve` ou `seta` (sai do texto e solta faíscas na ponta). Com `data-cor="vermelho"`, a marca (laço ou sublinhado) sai em vermelho brilhando, como os caminhos das ilustrações |
 | `estilo` | 1 a 9 |
 | `data` | Data do pensamento (ex.: `"14.03.2020"`). Aparece no canto, ou no carimbo nos estilos 1 e 9. `"mostrarData": false` esconde |
 | `numero`, `revisao`, `carimbo` | Só nos estilos 1 e 9: número da folha e revisão do carimbo. `"carimbo": false` tira o carimbo |

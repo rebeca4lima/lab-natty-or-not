@@ -1,0 +1,26 @@
+{
+ "estilo": 1,
+ "etiqueta": "fé",
+ "sujo": {
+  "miudos": 0.4
+ },
+ "numero": "006 1/2",
+ "texto": "<p>As palavras só terão resultados e poder na sua boca se você tiver <span class=\"d\">conexão</span> com aquele que as falou; senão, não passarão de <span class=\"s\" data-s=\"onda\">palavras ao vento</span>.</p><p>A maior prova de poder e <span class=\"s\" data-s=\"leve\">maturidade</span> que alguém pode dar é o <span class=\"d\" data-cor=\"vermelho\">amor</span>.</p><p>Sem amor, até o resultado é <span class=\"s\">inútil</span>.</p>",
+ "setas": [
+  [
+   "conexão",
+   "amor"
+  ]
+ ],
+ "imagens": [
+  {
+   "arquivo": "conexao-ligado.jpg",
+   "lugar": "cima",
+   "altura": 400,
+   "respiro": 10,
+   "zoom": 1.35,
+   "y": -70
+  }
+ ],
+ "saida": "saida/2026-12-31-conexao-1.png"
+}
