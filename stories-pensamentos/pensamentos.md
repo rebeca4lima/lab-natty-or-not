@@ -158,8 +158,8 @@ Etiquetas são só internas (não aparecem na imagem).
 
 - **Data original:** sem data no texto (enviado em 31/12/2026)
 - **Etiqueta:** fé (sugerida)
-- **Imagem:** feita pela autora em outra IA e limpa para o nosso estilo (`ilustracoes/conexao-*.jpg`)
-- **Situação:** **aguardando aprovação**. Post em **2 stories**: `pedidos/2026-12-31-conexao-1.json` (FOLHA 006 1/2, o pensamento, com a cena conectada) e `pedidos/2026-12-31-conexao-2.json` (FOLHA 006 2/2, a citação bíblica, com o homem desconectado)
+- **Imagens:** duas, feitas pela autora em outra IA e limpas para o nosso estilo: a da tomada (`ilustracoes/conexao-*.jpg`) e a do arco (`ilustracoes/arco*.jpg`)
+- **Situação:** stories aprovados em 31/12/2026 com mudança nas imagens, refeitos e aguardando a aprovação final. As sugestões 6A e 6B ainda não foram respondidas. Post em **2 stories**: `pedidos/2026-12-31-conexao-1.json` (FOLHA 006 1/2, o pensamento, com a cena conectada embaixo do texto e o homem desconectado na lateral) e `pedidos/2026-12-31-conexao-2.json` (FOLHA 006 2/2, a citação bíblica, com o arco)
 
 **Original:**
 
@@ -196,4 +196,4 @@ Etiquetas são só internas (não aparecem na imagem).
 - **6A.** "desaparecerá;”" → "desaparecerá…”". O versículo 8 continua depois do ";", e as reticências mostram que a citação foi cortada ali.
 - **6B.** "aquele que as falou" → "**A**quele que as falou", com A maiúsculo, para ficar claro que é Deus.
 
-**Tamanho:** 149 palavras. O pensamento (3 parágrafos) e a citação não cabem juntos com a letra mínima de 30. Em 2 stories: o pensamento fica com letra 32 e a citação com 31.
+**Tamanho:** 149 palavras. O pensamento (3 parágrafos) e a citação não cabem juntos com a letra mínima de 30. Em 2 stories: o pensamento fica com letra 30 e a citação com 31.

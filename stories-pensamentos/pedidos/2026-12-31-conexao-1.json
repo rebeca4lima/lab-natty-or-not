@@ -14,13 +14,22 @@
  ],
  "imagens": [
   {
+   "arquivo": "conexao-desligado.jpg",
+   "lugar": "fundo",
+   "largura": 820,
+   "x": 327,
+   "y": 234,
+   "opacidade": 0.38
+  },
+  {
    "arquivo": "conexao-ligado.jpg",
-   "lugar": "cima",
-   "altura": 400,
-   "respiro": 10,
-   "zoom": 1.35,
-   "y": -70
+   "lugar": "baixo",
+   "altura": 420,
+   "respiro": 20,
+   "zoom": 1.15,
+   "x": -170
   }
  ],
- "saida": "saida/2026-12-31-conexao-1.png"
+ "saida": "saida/2026-12-31-conexao-1.png",
+ "carimbo": "solido"
 }

@@ -8,13 +8,20 @@
  "texto": "<p>“Ainda que eu falasse as línguas dos homens e dos anjos e não tivesse amor, seria como o metal que soa ou como o sino que tine. E ainda que tivesse o dom de profecia, e conhecesse todos os mistérios e toda a ciência, e ainda que tivesse toda a fé, de maneira tal que transportasse os montes, e não tivesse amor, <span class=\"s\">nada seria</span>. O <span class=\"d\" data-cor=\"vermelho\">amor</span> nunca falha; mas, havendo profecias, serão aniquiladas; havendo línguas, cessarão; havendo ciência, desaparecerá;”</p><p>“Mas, quando vier o que é <span class=\"s\" data-s=\"leve\">perfeito</span>, então, o que o é em parte será aniquilado.”</p><p>1 Coríntios 13:1-2, 8, 10 (ARC)</p>",
  "imagens": [
   {
-   "arquivo": "conexao-desligado.jpg",
+   "arquivo": "arco.jpg",
    "lugar": "fundo",
-   "largura": 892,
-   "x": 252,
-   "y": 167,
-   "opacidade": 0.38
+   "largura": 1100,
+   "y": 614,
+   "opacidade": 0.32
+  },
+  {
+   "arquivo": "arco-vermelho.jpg",
+   "lugar": "fundo",
+   "largura": 1100,
+   "y": 614,
+   "opacidade": 0.45
   }
  ],
- "saida": "saida/2026-12-31-conexao-2.png"
+ "saida": "saida/2026-12-31-conexao-2.png",
+ "carimbo": "solido"
 }

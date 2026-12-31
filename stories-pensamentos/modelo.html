@@ -97,6 +97,7 @@
   .carimbo { margin-top: 30px; border: 2.5px solid var(--decor); display: grid; grid-template-columns: 1.3fr 1fr 1fr;
              font-family: 'Share Tech Mono', monospace; color: var(--decor); filter: url(#tinta); }
   .carimbo div { border: 1.2px solid var(--decor); padding: 8px 12px 9px; font-size: 24px; letter-spacing: .04em; line-height: 1.15; }
+  body.carimbo-solido .carimbo { background: var(--papel); }   /* "carimbo": "solido": a ilustração passa por trás sem aparecer dentro */
   .carimbo small { display: block; font-size: 15px; opacity: .75; letter-spacing: .12em; }
 </style>
 </head>
@@ -232,6 +233,7 @@ window.montar = async function (cfg, MAX, MIN, PISO) {
     rod.innerHTML = `<div class="carimbo">
       <div><small>FOLHA</small>${cfg.numero || '001'}</div><div><small>REVISÃO</small>${cfg.revisao || 'A'}</div><div><small>ESCALA</small>1:1</div>
       <div><small>DATA</small>${cfg.data || '—'}</div><div><small>UNIDADE</small>—</div><div><small>DESENHO</small>—</div></div>`;
+    if (cfg.carimbo === 'solido') document.body.classList.add('carimbo-solido');
   }
   await document.fonts.ready;
 
